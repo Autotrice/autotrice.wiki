@@ -70,7 +70,7 @@ Rebuilt 2026-12-05. Finished work is in the Open PRs table above or in the Log; 
 | COMMAND-SEED: command zone from the decklist's flagged commanders (partners, backgrounds), desktop Moxfield flag | cockatrice-command-seed / command-seed | PR #210 open, agent still finishing |
 | ETB-COUNTERS: enters with N counters (generic etbCounter) | cockatrice-etb-counters / etb-counters | done: PR #212 open (etbCounter parsed 226 -> 395 of 479) |
 | TARGETS-NONE-2: untargeted Defined forms of Fight, GainControl, SetState, TargetOnly | cockatrice-targets-none-2 / targets-none-2 | running |
-| AUTO-PASS: step auto-advance (draw -> main 1, attackers -> blockers -> damage -> end of combat -> main 2); automation on only, halts at stops and pending offers | cockatrice-auto-pass / auto-pass | PR #213 open; decision pending on draw-step hand draws |
+| AUTO-PASS: step auto-advance (draw -> main 1, attackers -> blockers -> damage -> end of combat -> main 2); automation on only, halts at stops and pending offers | cockatrice-auto-pass / auto-pass | PR #213 open; agent applying Dan's draw rule (turn draw or any draw no effect caused) |
 | TOKEN-ATTACKING: tokens enter tapped and attacking (TokenAttacking$ True/Remembered/TriggeredDefender; Adeline, Ainok) | cockatrice-token-attacking / token-attacking | running |
 
 Held until a merge:
