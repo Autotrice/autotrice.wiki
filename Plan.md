@@ -53,7 +53,7 @@ Rebuilt 2026-12-05 evening (wave 6n). Worktrees live under C:/Users/Dan/projects
 | WEB-LIBRARY-VIEW: webatrice #148 (wrong card from top-N view) then #149 (bottom/graveyard/exile moves) | webatrice-library-view / web-library-top, web-library-moves | PRs webatrice #152 (f40fec473, fixes #148), #154 (a445d7501, fixes #149) |
 
 | AERID-LIVE: Aerid {6} live: no Heartwood, no pump, ability on stack fires enters triggers (webatrice #120); live server 8fa7cfd99 has #196/#200 | aerid-live / web-aerid-live | PRs #218 (d608b57e1), webatrice #155 (6f22a9a3a) |
-| TOKEN-ETB: tokens created by resolving effects offer enters triggers | cockatrice-token-etb / token-etb | running |
+| TOKEN-ETB: tokens created by resolving effects offer enters triggers | cockatrice-token-etb / token-etb | PR #224 e93b5a113 (open) |
 | TOKEN-IDENTITY: wrong tokens (plain Human made as a lifelink Human; Smothering Tithe makes a Dinosaur annotated as Treasure) | cockatrice-token-identity, webatrice-token-identity | running |
 
 Not claimed: webatrice #141-#146 (tasogare's issues; #141 command zone was covered by server #210). I-007 (do not claim).
