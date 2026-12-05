@@ -191,6 +191,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [shelved: Dan 2026-12-05, no lockdown for now; config-only options 1-3 in issues/I-005.md if signups become a problem] I-005 server|webatrice: restrict account creation and login to prevent random signups (GH webatrice#24). Client `RespRegistrationRequired` display fixed in webatrice PR #35; awaiting Decision #4 on server lockdown model (existing Servatrice SQL/regonly config vs optional invite code). Details in `issues/I-005.md`. Reported by Dan 2026-12-04.
 
 ## Log
+- 2026-12-05: PANHARMONICON #238 open (Mode$ Panharmonicon, entering-the-battlefield form: Entered triggers offered once more per matching static; other ValidModes stay manual).
 - 2026-12-05: COUNTER-REPLACE #237 open (AddCounter replacement lines: +1, doubling, -1; 22 of 36 applied). Builds: parallel again (8 slots); new slices get worktrees from recycle-worktree.sh (reuses a merged worktree's build for incremental builds); clean-builds.sh deletes build folders of merged worktrees beyond a pool of 4.
 - PANHARMONICON claimed (branch panharmonicon): static:Panharmonicon entering form read generically; offerTriggers offers a matching Entered trigger one extra time per static. Other ValidModes stay manual.
 - 2026-12-05: COPY-SPELL #236 open (CopySpellAbility: copies keep original targets, undoable; api:CopySpellAbility no longer blocks, 177 faces). CHANGE-TARGETS starts when it merges.
