@@ -52,6 +52,8 @@ Rebuilt 2026-12-05 evening (wave 6n). Worktrees live under C:/Users/Dan/projects
 | WEB-ENTERED-ATTACKING: render NoticeType 63, mark token attacking | webatrice-entered-attacking / web-entered-attacking | running |
 | WEB-LIBRARY-VIEW: webatrice #148 (wrong card from top-N view) then #149 (bottom/graveyard/exile moves) | webatrice-library-view / web-library-top, web-library-moves | running |
 
+| AERID-LIVE: Aerid {6} live: no Heartwood, no pump, ability on stack fires enters triggers (webatrice #120); live server 8fa7cfd99 has #196/#200 | aerid-live / web-aerid-live | running (debugging) |
+
 Not claimed: webatrice #141-#146 (tasogare's issues; #141 command zone was covered by server #210). I-007 (do not claim).
 
 ## Plans written, slices still queued
