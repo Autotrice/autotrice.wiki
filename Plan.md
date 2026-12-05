@@ -1,4 +1,4 @@
-﻿# Cockatrice rules: shared plan (started 2026-12-04)
+# Cockatrice rules: shared plan (started 2026-12-04)
 
 This is the shared coordination doc for every Claude session and agent working on the Cockatrice rules. Read it before starting work and update it when you start, finish or change direction.
 
@@ -26,6 +26,7 @@ This is the shared coordination doc for every Claude session and agent working o
 | rules-loop session (Opus) and its workers | see "In implementation" below | all branches listed there | 2026-12-04 |
 | Antigravity session | webatrice #28 feat/stack-rework (`C:\Users\Dan\projects\webatrice`) | client stack UI, SharedStackPanel, TurnBar (PR #28 open, verified) | 2026-12-04 |
 | other session | server #10 / webatrice #26 partial-resolve-warning | notice 13, partial-resolve UI | before 2026-12-04 |
+| PR-SWEEP (tasogare-digitalily's session) | review worktree `cockatrice-commander-saga-creature` (review-<n> branches) | reviewing and merging open PRs on both repos in the plan's merge order; pushes only merge-with-base and review fixes to PR branches | 2026-12-05 |
 
 ## Open PRs (waiting on review/merge)
 
@@ -231,6 +232,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [shelved: Dan 2026-12-05, no lockdown for now; config-only options 1-3 in issues/I-005.md if signups become a problem] I-005 server|webatrice: restrict account creation and login to prevent random signups (GH webatrice#24). Client `RespRegistrationRequired` display fixed in webatrice PR #35; awaiting Decision #4 on server lockdown model (existing Servatrice SQL/regonly config vs optional invite code). Details in `issues/I-005.md`. Reported by Dan 2026-12-04.
 
 ## Log
+- 2026-12-05 PR-SWEEP (tasogare-digitalily's session): reviewing and merging the open PRs on both repos. Order: server #196 -> #201 -> #200; #190 before webatrice #139; webatrice #137/#138 after #201; #131 vs #135 vendor bumps sequenced; #189 coverage regen last. Merged so far: #203 (GCC -Werror fix: PromptOption::zoneName default; the Arch job failed on every PR), #198, #195. Each PR is merged with current commander-rules locally and the full server ctest run before merging. #202 carries a stray root file `1` (coverage output), which gets removed. Webatrice vendor pins get re-pointed to the squash-merged server commits.
 - 2026-12-05 WHEELS opened #206 (63234b325): Discard Mode Hand, Windfall RememberDiscarded count, UnlessPayer TriggeredActivator in SpellCast triggers. Wheel of Fortune, Magus, Windfall, Reforge, Rhystic Study, Mystic Remora full. Left: Gamble (random discard), Return of the Wildspeaker, Disciple of Freyalise. TOKEN-ATTACKING held until #200 merges (token code).
 - 2026-12-05 REPEAT-EACH opened #205 (d69bafaf1): RepeatEach over players, PlayerCountRemembered per player; Heartless Hidetsugu full. Left: RepeatCards/DefinedCards (Rakdos Charm, Sylvan Library), ChooseOrder, nested. Queued: REPEAT-CARDS (after #205), TOKEN-ATTACKING (Adeline, Ainok), LifeLostThisTurn/Monarch counts.
 - 2026-12-05 PW-LOYALTY opened #204 (ba2247c7c): loyalty costs as counter moves, one loyalty ability per permanent per turn, starting loyalty on enter, 0-loyalty advisory only. Left: X loyalty, ChangeZone planeswalkers. Starting ETB-COUNTERS.
