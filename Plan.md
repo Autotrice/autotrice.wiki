@@ -215,6 +215,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [shelved: Dan 2026-12-05, no lockdown for now; config-only options 1-3 in issues/I-005.md if signups become a problem] I-005 server|webatrice: restrict account creation and login to prevent random signups (GH webatrice#24). Client `RespRegistrationRequired` display fixed in webatrice PR #35; awaiting Decision #4 on server lockdown model (existing Servatrice SQL/regonly config vs optional invite code). Details in `issues/I-005.md`. Reported by Dan 2026-12-04.
 
 ## Log
+- 2026-12-05 PR-WATCH: merged webatrice #143 web-kicker (squash 08e5e31ef); webatrice specs 25/25 + 20/20, sockatrice payCost 10/10. Note: chooseServerKicker preview race.
 - 2026-12-05 PR-WATCH: merged server #207 RAMP-SEARCH (936cbb9ab) after rebasing onto #205/#206/#208 (union conflicts in effect_handler.h/effect_registry kept both sides); follow-ups noted on the PR: Remember-mode search never shuffles, UntapRemembered counts only the controller's table without ConditionDefined, one LIBRARY_SEARCHED notice per remembered move.
 - 2026-12-05 PR-WATCH: merged server #208 ALT-COST (14c4ffa1e); proto PayCost 9/18 as registered; registry conflict with ABILITY-MARK kept both lines.
 - 2026-12-05 PR-WATCH: merged server #206 WHEELS (3edd90573) with a count_expr.h comment-placement fix.
