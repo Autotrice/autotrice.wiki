@@ -44,7 +44,7 @@ Rebuilt 2026-12-05 evening (wave 6n). Worktrees live under C:/Users/Dan/projects
 | Work | Worktree / branch | Status |
 |---|---|---|
 | TAP-DEFINED: Tap/Untap Defined incl. untap-self (Devoted Druid, Grim Monolith, Staffs) | cockatrice-tap-defined / tap-defined | PR #222 (861534272) |
-| COUNTERS-DEFINED: PutCounter/RemoveCounter Defined, Adapt, Monstrosity, counter-type choice | cockatrice-counters-defined / counters-defined | running |
+| COUNTERS-DEFINED: PutCounter/RemoveCounter Defined, Adapt, Monstrosity, counter-type choice | cockatrice-counters-defined / counters-defined | PR #223 (72ed2412b) |
 | DEFINED-MORE: &-combined Defined, TriggeredCard/ChosenCard/Imprinted | cockatrice-defined-more / defined-more | PR #221 (b5e5dc4ec) |
 | REPEAT-CARDS: RepeatEach RepeatCards/DefinedCards, ChooseOrder (Rakdos Charm) | cockatrice-repeat-cards / repeat-cards | PR #219 (4d9f60491) |
 | ALT-COST-PICK: ExileFromHand, Sac, Return, GainLife alt costs (Force of Negation, Force of Vigor, Invigorate) | cockatrice-alt-cost-pick / alt-cost-pick | PR #220 (b5d77e35f) |
