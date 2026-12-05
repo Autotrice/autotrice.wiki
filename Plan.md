@@ -54,7 +54,7 @@ Rebuilt 2026-12-05 evening (wave 6n). Worktrees live under C:/Users/Dan/projects
 
 | AERID-LIVE: Aerid {6} live: no Heartwood, no pump, ability on stack fires enters triggers (webatrice #120); live server 8fa7cfd99 has #196/#200 | aerid-live / web-aerid-live | PRs #218 (d608b57e1), webatrice #155 (6f22a9a3a) |
 | TOKEN-ETB: tokens created by resolving effects offer enters triggers | cockatrice-token-etb / token-etb | PR #224 e93b5a113 (open) |
-| COUNTER-UNLESS: Counter UnlessCost (Mana Leak, Arcane Denial shape) via UNLESS_PAY prompt | cockatrice-counter-unless / counter-unless | started 2026-12-05 |
+| COUNTER-UNLESS: Counter UnlessCost (Mana Leak, Arcane Denial shape) via UNLESS_PAY prompt | cockatrice-counter-unless / counter-unless | PR #235 (fac9294bf) |
 | TOKEN-IDENTITY: wrong tokens (plain Human made as a lifelink Human; Smothering Tithe makes a Dinosaur annotated as Treasure) | cockatrice-token-identity, webatrice-token-identity | webatrice PR #158 ea8b5647a (open); no server change |
 
 Not claimed: webatrice #141-#146 (tasogare's issues; #141 command zone was covered by server #210). I-007 (do not claim).
