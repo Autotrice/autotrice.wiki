@@ -215,6 +215,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [shelved: Dan 2026-12-05, no lockdown for now; config-only options 1-3 in issues/I-005.md if signups become a problem] I-005 server|webatrice: restrict account creation and login to prevent random signups (GH webatrice#24). Client `RespRegistrationRequired` display fixed in webatrice PR #35; awaiting Decision #4 on server lockdown model (existing Servatrice SQL/regonly config vs optional invite code). Details in `issues/I-005.md`. Reported by Dan 2026-12-04.
 
 ## Log
+- 2026-12-05 Decision (Dan): AUTO-PASS advances from the draw step only after the turn draw or a draw no spell/ability/trigger caused; effect draws stay manual. Sent back to the AUTO-PASS agent for #213.
 - 2026-12-05 TOKEN-ATTACKING launched (worktree cockatrice-token-attacking): parse TokenAttacking$ on Token (91 scripts), tokens join combat attacking the resolved defender, no attack triggers. TARGETS-NONE-2 still running.
 - 2026-12-05 orchestrator: ETB-COUNTERS -> server #212 (9293bb766): etbCounter on every enter path, CountExpr counts, CheckSVar conditions, TimesKicked works without #202; etbCounter parsed 226 -> 395 of 479. Counters-Defined/Adapt/Monstrosity slice still held until #212 merges.
 - AUTO-PASS: PR #213 (a38692480) auto-advance draw/attackers/blockers/damage/end-of-combat via Server_Game::autoPassSteps; no proto
