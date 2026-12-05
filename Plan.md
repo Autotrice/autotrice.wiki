@@ -48,7 +48,7 @@ Rebuilt 2026-12-05 evening (wave 6n). Worktrees live under C:/Users/Dan/projects
 | DEFINED-MORE: &-combined Defined, TriggeredCard/ChosenCard/Imprinted | cockatrice-defined-more / defined-more | running |
 | REPEAT-CARDS: RepeatEach RepeatCards/DefinedCards, ChooseOrder (Rakdos Charm) | cockatrice-repeat-cards / repeat-cards | running |
 | ALT-COST-PICK: ExileFromHand, Sac, Return, GainLife alt costs (Force of Negation, Force of Vigor, Invigorate) | cockatrice-alt-cost-pick / alt-cost-pick | running |
-| WEB-ALT-COST: alternative cost in the pay-cost dialog | webatrice-alt-cost / web-alt-cost | running |
+| WEB-ALT-COST: alternative cost in the pay-cost dialog | webatrice-alt-cost / web-alt-cost | PR webatrice #153 (41f396218) |
 | WEB-ENTERED-ATTACKING: render NoticeType 63, mark token attacking | webatrice-entered-attacking / web-entered-attacking | PR webatrice #151 (cf08a10b7) |
 | WEB-LIBRARY-VIEW: webatrice #148 (wrong card from top-N view) then #149 (bottom/graveyard/exile moves) | webatrice-library-view / web-library-top, web-library-moves | running |
 
