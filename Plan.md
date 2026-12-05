@@ -191,6 +191,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [shelved: Dan 2026-12-05, no lockdown for now; config-only options 1-3 in issues/I-005.md if signups become a problem] I-005 server|webatrice: restrict account creation and login to prevent random signups (GH webatrice#24). Client `RespRegistrationRequired` display fixed in webatrice PR #35; awaiting Decision #4 on server lockdown model (existing Servatrice SQL/regonly config vs optional invite code). Details in `issues/I-005.md`. Reported by Dan 2026-12-04.
 
 ## Log
+- 2026-12-05 PR-WATCH: pass 3 merged webatrice #159 (1a95781fa; preview specs 22/22). Server #227 and #228 were merged by another session under the PR-WATCH claim (5a4f9d0a6, 7eaf1a446); diffs reviewed, no problems found, PR-WATCH ran no tests. The queued webatrice #131-#139 and server #189/#192/#200/#214/#215 had already been merged by others. COV-REGEN4 is due: forge-coverage.md is stale by 13 PRs since #189.
 - 2026-12-05 UNTAP-OTHER claimed (worktree cockatrice-untap-other, branch untap-other): static:UntapOtherPlayer, no proto numbers.
 - 2026-12-05 COUNTER-UNLESS (wave 6q) started: branch counter-unless, worktree cockatrice-counter-unless; Counter.UnlessCost via the UNLESS_PAY prompt.
 - 2026-12-05 DAMAGE-ACTIVATOR claimed (branch damage-activator, worktree cockatrice-damage-activator): defined:DealDamage.TriggeredActivator + valid:cmcLEX.
