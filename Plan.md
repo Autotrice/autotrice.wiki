@@ -30,60 +30,29 @@ This is the shared coordination doc for every Claude session and agent working o
 
 ## Open PRs (waiting on review/merge)
 
-Rebuilt from GitHub 2026-12-05 (gh pr list --state open). Merged today: server #196, #200, #201; webatrice #140.
+Rebuilt from GitHub 2026-12-05 evening. Server: none open; everything through #215 has merged. Webatrice open:
 
 | PR | What | Notes |
 |---|---|---|
-| server #189 | COV-REGEN3: regenerate forge-coverage.md |  |
-| server #190 | SICK-STATE: report summoning sickness and haste per card |  |
-| server #191 | PICK-AMOUNTS: MoveCounter EachNotOn/Any/NonZero/RememberPut and ConditionCheckSVar | tasogare-digitalily |
-| server #192 | COST-RED-X (server): record sacrifices in TurnHistory and enable PlayerCount*$SacrificedThisTurn | tasogare-digitalily |
-| server #193 | ISSUE-REPORT: file client bug reports as GitHub issues | needs the issue-report token (Dan) |
-| server #194 | TRIG-MODES: Blocks, Sacrificed, TapsForMana, TurnFaceUp trigger modes |  |
-| server #197 | ANIMATE-TRIGGERS: granted triggers from Animate Triggers$ |  |
-| server #202 | KICKER: Card.Self+kicked enters triggers |  |
-| server #204 | PW-LOYALTY: loyalty abilities |  |
-| server #205 | REPEAT-EACH: RepeatEach over players |  |
-| server #206 | WHEELS: Discard Mode Hand, Windfall draw, Rhystic/Remora payer |  |
-| server #207 | RAMP-SEARCH: remembered land searches, shuffle, conditional untap |  |
-| server #208 | ALT-COST: pay a spell's alternative cost |  |
-| server #209 | FACES-S: split halves and adventure exile |  |
-| server #210 | COMMAND-SEED: seed the command zone from flagged commanders |  |
-| server #211 | TGT-NONE: Exile CARDNAME sends the resolving spell to exile |  |
-| server #212 | ETB-COUNTERS: enters with N counters |  |
-| server #213 | AUTO-PASS: step auto-advance through draw and combat |  |
-| webatrice #131 | feat(game): DIVIDE prompt body; divide-damage e2e |  |
-| webatrice #134 | fix(game): let each defending player confirm their own blockers (#132) | tasogare-digitalily |
-| webatrice #135 | Pay cost: X input (Command_PayCost.x / x_paid), un-fixme prompt-x-cost |  |
 | webatrice #137 | Render ability tokens as abilities; one-click remove (#120) |  |
-| webatrice #138 | feat(game): pick players in PICK_CARDS prompts (#129) |  |
-| webatrice #139 | feat(game): summoning-sickness marker (#117) | merge after server #190 |
-| webatrice #143 | feat(game): Kick, Multikicker and Buyback in the pay-cost dialog |  |
 | webatrice #9, #11, #102 | dependabot dependency bumps | |
 
 ## In implementation (server worktrees, one PR each)
 
-Rebuilt 2026-12-05. Finished work is in the Open PRs table above or in the Log; worktrees live under C:/Users/Dan/projects/.
+Rebuilt 2026-12-05 evening (wave 6n). Worktrees live under C:/Users/Dan/projects/. TAP-DEFINED and COUNTERS-DEFINED only call definedresolver; DEFINED-MORE is the only one editing it.
 
 | Work | Worktree / branch | Status |
 |---|---|---|
-| COMMAND-SEED: command zone from the decklist's flagged commanders (partners, backgrounds), desktop Moxfield flag | cockatrice-command-seed / command-seed | PR #210 open, agent still finishing |
-| ETB-COUNTERS: enters with N counters (generic etbCounter) | cockatrice-etb-counters / etb-counters | done: PR #212 open (etbCounter parsed 226 -> 395 of 479) |
-| TARGETS-NONE-2: untargeted Defined forms of Fight, GainControl, SetState, TargetOnly | cockatrice-targets-none-2 / targets-none-2 | done: PR #214 open (targets:none 1035 -> 976) |
-| AUTO-PASS: step auto-advance (draw -> main 1, attackers -> blockers -> damage -> end of combat -> main 2); automation on only, halts at stops and pending offers | cockatrice-auto-pass / auto-pass | PR #213 open; agent applying Dan's draw rule (turn draw or any draw no effect caused) |
-| TOKEN-ATTACKING: tokens enter tapped and attacking (TokenAttacking$ True/Remembered/TriggeredDefender; Adeline, Ainok) | cockatrice-token-attacking / token-attacking | done: PR #215 open (NoticeType 63 ENTERED_ATTACKING) |
+| TAP-DEFINED: Tap/Untap Defined incl. untap-self (Devoted Druid, Grim Monolith, Staffs) | cockatrice-tap-defined / tap-defined | running |
+| COUNTERS-DEFINED: PutCounter/RemoveCounter Defined, Adapt, Monstrosity, counter-type choice | cockatrice-counters-defined / counters-defined | running |
+| DEFINED-MORE: &-combined Defined, TriggeredCard/ChosenCard/Imprinted | cockatrice-defined-more / defined-more | running |
+| REPEAT-CARDS: RepeatEach RepeatCards/DefinedCards, ChooseOrder (Rakdos Charm) | cockatrice-repeat-cards / repeat-cards | running |
+| ALT-COST-PICK: ExileFromHand, Sac, Return, GainLife alt costs (Force of Negation, Force of Vigor, Invigorate) | cockatrice-alt-cost-pick / alt-cost-pick | running |
+| WEB-ALT-COST: alternative cost in the pay-cost dialog | webatrice-alt-cost / web-alt-cost | running |
+| WEB-ENTERED-ATTACKING: render NoticeType 63, mark token attacking | webatrice-entered-attacking / web-entered-attacking | running |
+| WEB-LIBRARY-VIEW: webatrice #148 (wrong card from top-N view) then #149 (bottom/graveyard/exile moves) | webatrice-library-view / web-library-top, web-library-moves | running |
 
-Held until a merge:
-
-| Work | Waits on |
-|---|---|
-| TAP-DEFINED: Tap/Untap Defined incl. untap-self (Devoted Druid, Grim Monolith, Staffs; ~28 audit cards) | server #207 |
-| Counters Defined, Adapt, Monstrosity, Choices$ counters | ETB-COUNTERS (#212) |
-| REPEAT-CARDS | server #205 |
-| ALT-COST-PICK (ExileFromHand, Sac, Return, GainLife alt costs) | server #208 |
-| WEB-ALT-COST | webatrice #143 |
-| WEB-ENTERED-ATTACKING: webatrice renders NoticeType 63 "enters attacking" | server #215 |
-| DEFINED-MORE: &-combined Defined, TriggeredCard/ChosenCard/Imprinted for Fight/GainControl/SetState | server #214 |
+Not claimed: webatrice #141-#146 (tasogare's issues; #141 command zone was covered by server #210). I-007 (do not claim).
 
 ## Plans written, slices still queued
 
