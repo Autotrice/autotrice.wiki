@@ -191,6 +191,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [shelved: Dan 2026-12-05, no lockdown for now; config-only options 1-3 in issues/I-005.md if signups become a problem] I-005 server|webatrice: restrict account creation and login to prevent random signups (GH webatrice#24). Client `RespRegistrationRequired` display fixed in webatrice PR #35; awaiting Decision #4 on server lockdown model (existing Servatrice SQL/regonly config vs optional invite code). Details in `issues/I-005.md`. Reported by Dan 2026-12-04.
 
 ## Log
+- 2026-12-05: COPY-SPELL #236 open (CopySpellAbility: copies keep original targets, undoable; api:CopySpellAbility no longer blocks, 177 faces). CHANGE-TARGETS starts when it merges.
 - 2026-12-05: DAMAGE-ACTIVATOR #234 (TriggeredActivator in SpellCast triggers, cmcLEX selectors; +11 faces; resolve test being added) and COUNTER-UNLESS #235 (counter unless controller pays fixed mana via UNLESS_PAY; also UnlessPayer TargetedController on other APIs) open.
 - 2026-12-05 COUNTER-UNLESS opened #235 (fac9294bf): Counter UnlessCost$ asks the countered spell's controller through UNLESS_PAY (kind 7, no new proto); UnlessPayer$ TargetedController on any targeted link shares the path. unless_pays_test 13/13, forge_coverage_test pass, proto OK. Left manual: non-mana/X costs, UnlessResolveSubs, payer from another link.
 - 2026-12-05 DAMAGE-ACTIVATOR PR #234 (open): Defined TriggeredActivator in SpellCast triggers + cmcLEX in ChangeType selectors; faces automated 15839->15850.
