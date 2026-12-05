@@ -191,6 +191,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [shelved: Dan 2026-12-05, no lockdown for now; config-only options 1-3 in issues/I-005.md if signups become a problem] I-005 server|webatrice: restrict account creation and login to prevent random signups (GH webatrice#24). Client `RespRegistrationRequired` display fixed in webatrice PR #35; awaiting Decision #4 on server lockdown model (existing Servatrice SQL/regonly config vs optional invite code). Details in `issues/I-005.md`. Reported by Dan 2026-12-04.
 
 ## Log
+- 2026-12-05 COUNTER-UNLESS (wave 6q) started: branch counter-unless, worktree cockatrice-counter-unless; Counter.UnlessCost via the UNLESS_PAY prompt.
 - 2026-12-05 DAMAGE-ACTIVATOR claimed (branch damage-activator, worktree cockatrice-damage-activator): defined:DealDamage.TriggeredActivator + valid:cmcLEX.
 - 2026-12-05: MONSTROUS-TRIGGER PR #228 859950033 (open): Mode$ BecomeMonstrous trigger raised by Monstrosity PutCounter; Adapt/BecomeRenowned stay manual. PANHARMONICON starts when #228 merges.
 - 2026-12-05: AUDIT-REFRESH done (no PR): full 969->1046 of 2465 cards (42.4%), manual 1157->1063; top lists in cockatrice-plans/deck-audit-top.md. Wave 6q started: DAMAGE-ACTIVATOR, COUNTER-UNLESS (Counter.UnlessCost), UNTAP-OTHER (UntapOtherPlayer). Held: CHANGE-TARGETS after COPY-SPELL, MULTIPLY-COUNTER after COUNTER-REPLACE, MANA-EACHCOLOR after MANA-ANY.
