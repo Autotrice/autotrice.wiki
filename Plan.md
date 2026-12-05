@@ -30,23 +30,35 @@ This is the shared coordination doc for every Claude session and agent working o
 
 ## Open PRs (waiting on review/merge)
 
+Rebuilt from GitHub 2026-12-05 (gh pr list --state open). Merged today: server #196, #200, #201; webatrice #140.
+
 | PR | What | Notes |
 |---|---|---|
-| server #8 pt-statics | P/T statics and CountExpr | P/T counters, Pump, ChooseType (S4), conditional enters-tapped and etbCounter wait on it |
-| server #9 etb-triggers | ETB trigger offers | TRIGGER_OFFERED is being renumbered from 13 to 14 (clashes with #10); all new trigger types wait on it |
-| server #10 partial-resolve-warning | warning when only part of a card resolved | another session's work; owns notice 13 |
-| server #11 token-effect | **new**: step 7b, Forge `Token` effect | audit found no blockers; 733/741 tests pass (the 8 failures are *_NOT_BUILT) |
-| server #12 coverage-list | **new**: step 8, ranked coverage blockers + docs/forge-coverage.md | snapshot: 35,471 faces; 7.0% of spell abilities supported |
-| webatrice #25 trigger-offers | client side of #9 | MERGED while still using notice 13; webatrice #33 fixes that |
-| webatrice #33 trigger-offered-14 | **new**: moves TRIGGER_OFFERED from 13 to 14 | merge together with server #9 |
-| webatrice #26 partial-resolve-warning | client side of #10 | another session's work |
-| webatrice #28 feat/stack-rework | unified SharedStackPanel, Resolve button, non-land hand-to-stack drag | open and verified (Antigravity session); unblocks stack/priority and valid-target client slices |
-| webatrice #29 feat/dfc-flipside-and-details | play DFC flipside from hand + flip button in card details | open and verified (Antigravity issues session) |
-| webatrice #32 fix/app-cachebust-preserve-images | cachebust app shell/SW on deploys without clearing cached card images (GH #23) | open and verified (Antigravity issues session) |
-| server #13 fix/smtp-ehlo-and-email-signup | Servatrice QxtSmtp RFC 5321 EHLO/HELO domain, STARTTLS peer verify, ini typo (GH webatrice#30) | open and verified (Antigravity issues session); pair with webatrice #35 |
-| webatrice #35 fix/email-signup-activation | keep AccountActivationDialog open across disconnect remounts, email validation, RespRegistrationRequired UX (GH #30, #24 client) | open and verified (Antigravity issues session); pair with server #13 |
-| server #48 docs/fix-rules-design-approach | align `docs/rules-design-approach.md` (#44) with merged server/client behavior | merged 2026-12-05 |
-| webatrice #101 docs/rules-design-approach | companion client design doc (`docs/rules-design-approach.md`) linked to canonical server doc + pointers in `README.md` and `.github/instructions/webatrice-game.instructions.md` | docs only, open (Antigravity session) |
+| server #189 | COV-REGEN3: regenerate forge-coverage.md |  |
+| server #190 | SICK-STATE: report summoning sickness and haste per card |  |
+| server #191 | PICK-AMOUNTS: MoveCounter EachNotOn/Any/NonZero/RememberPut and ConditionCheckSVar | tasogare-digitalily |
+| server #192 | COST-RED-X (server): record sacrifices in TurnHistory and enable PlayerCount*$SacrificedThisTurn | tasogare-digitalily |
+| server #193 | ISSUE-REPORT: file client bug reports as GitHub issues | needs the issue-report token (Dan) |
+| server #194 | TRIG-MODES: Blocks, Sacrificed, TapsForMana, TurnFaceUp trigger modes |  |
+| server #197 | ANIMATE-TRIGGERS: granted triggers from Animate Triggers$ |  |
+| server #202 | KICKER: Card.Self+kicked enters triggers |  |
+| server #204 | PW-LOYALTY: loyalty abilities |  |
+| server #205 | REPEAT-EACH: RepeatEach over players |  |
+| server #206 | WHEELS: Discard Mode Hand, Windfall draw, Rhystic/Remora payer |  |
+| server #207 | RAMP-SEARCH: remembered land searches, shuffle, conditional untap |  |
+| server #208 | ALT-COST: pay a spell's alternative cost |  |
+| server #209 | FACES-S: split halves and adventure exile |  |
+| server #210 | COMMAND-SEED: seed the command zone from flagged commanders |  |
+| server #211 | TGT-NONE: Exile CARDNAME sends the resolving spell to exile |  |
+| server #212 | ETB-COUNTERS: enters with N counters |  |
+| webatrice #131 | feat(game): DIVIDE prompt body; divide-damage e2e |  |
+| webatrice #134 | fix(game): let each defending player confirm their own blockers (#132) | tasogare-digitalily |
+| webatrice #135 | Pay cost: X input (Command_PayCost.x / x_paid), un-fixme prompt-x-cost |  |
+| webatrice #137 | Render ability tokens as abilities; one-click remove (#120) |  |
+| webatrice #138 | feat(game): pick players in PICK_CARDS prompts (#129) |  |
+| webatrice #139 | feat(game): summoning-sickness marker (#117) | merge after server #190 |
+| webatrice #143 | feat(game): Kick, Multikicker and Buyback in the pay-cost dialog |  |
+| webatrice #9, #11, #102 | dependabot dependency bumps | |
 
 ## In implementation (server worktrees, one PR each)
 
