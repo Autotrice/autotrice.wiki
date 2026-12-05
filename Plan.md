@@ -62,57 +62,25 @@ Rebuilt from GitHub 2026-12-05 (gh pr list --state open). Merged today: server #
 
 ## In implementation (server worktrees, one PR each)
 
+Rebuilt 2026-12-05. Finished work is in the Open PRs table above or in the Log; worktrees live under C:/Users/Dan/projects/.
+
 | Work | Worktree / branch | Status |
 |---|---|---|
-| Simple no-choice effects | cockatrice-simple-effects / simple-effects | merged 2026-12-05 |
-| Valid-target query (server half of highlighting) | cockatrice-valid-targets / valid-target-query | merged 2026-12-05 |
-| Combat S1: attackers, combat state, reconnect | cockatrice-combat / combat-attackers | merged 2026-12-05 |
-| Stack S1: server-held global stack order | cockatrice-stack-order / stack-order | PR #14 open (audit: no blockers) |
-| Prompts S1: prompt protocol, Optional, Charm, ChoosePlayer | cockatrice-prompts / prompt-protocol | merged 2026-12-05 |
-| Damage on creatures (damage attr, lethal destroy inside Resolve, end-of-turn clear) | cockatrice-creature-damage / creature-damage | merged 2026-12-05 |
-| Replacement S0: classifier, board guard for all events, coverage section | cockatrice-replacements / replacement-classify | PR #20 open (audit over-refusal fixed) |
-| Notice 13 to 14 renumber | server #9 (6362d8af4, pushed), webatrice #33 | done; PRs open |
-| Named counters S1: counter_type on ServerInfo_CardCounter / SetCardCounter | cockatrice-named-counters / named-counters | merged 2026-12-05 |
-| Replacement S1: self enters tapped + AttrDoesntUntap | cockatrice-enters-tapped / enters-tapped | pr: https://github.com/DanFLewis/cockatrice-commander/pull/26 |
-| Replacement S0+S1 combined (replaces #20 and #26, Dan 2026-12-05) | cockatrice-replacement / replacement-s0-s1 | merged 2026-12-05 |
-| Trigger types slice 1: event queue, TriggerSpec, self dies | cockatrice-trigger-queue / trigger-event-queue | merged 2026-12-05 |
-| EOT buffs (Pump/PumpAll), named counters S3 | cockatrice-eot-buffs / eot-buffs | pr: https://github.com/DanFLewis/cockatrice-commander/pull/42 |
-| Active face S2 | cockatrice-active-face / active-face | merged 2026-12-05 |
-| Combat S2 blockers | cockatrice-combat-s2 / combat-blockers | merged 2026-12-05 |
-| Mana S2 tap-for-mana + undo | cockatrice-mana-s2 / tap-for-mana | pr: https://github.com/DanFLewis/cockatrice-commander/pull/39 |
-| Prompt S2 Discard/Sacrifice | cockatrice-prompt-s2 / prompt-discard-sacrifice | pr: https://github.com/DanFLewis/cockatrice-commander/pull/43 |
-| Named counters S2 PutCounter/RemoveCounter/etbCounter | cockatrice-counters-s2 / put-counter | pr: https://github.com/DanFLewis/cockatrice-commander/pull/33 |
-| Trigger slice 2 dies/ETB watchers | cockatrice-trigger-s2 / trigger-watchers | pr: https://github.com/DanFLewis/cockatrice-commander/pull/31 |
-| Counterspell S1 (api:Counter) | cockatrice-counterspell / counterspell | pr: https://github.com/DanFLewis/cockatrice-commander/pull/35 |
-| Webatrice prompt dialog W1 | webatrice-prompt-w1 / prompt-dialog | pr: https://github.com/DanFLewis/webatrice/pull/45 |
-| Webatrice creature damage UI | webatrice-damage / creature-damage-ui | pr: https://github.com/DanFLewis/webatrice/pull/47 |
-| Wave 3 planning (fable) -> plan-wave3.md | - | running |
-| Mana S1: cost parsing | cockatrice-mana-costs / mana-cost-parse | merged 2026-12-05 (https://github.com/DanFLewis/cockatrice-commander/pull/24) |
-| Active face S1: checked-in proto registry + CTest duplicate-number guard | cockatrice-proto-registry / proto-registry-guard | merged 2026-12-05 (https://github.com/DanFLewis/cockatrice-commander/pull/23) |
-| KW-S1 keyword grant parser | cockatrice-kw-s1 / keyword-grant | pr: https://github.com/DanFLewis/cockatrice-commander/pull/38 |
-| SEL-S1 selector breadth | cockatrice-sel-s1 / selector-breadth | pr: https://github.com/DanFLewis/cockatrice-commander/pull/37 |
-| CR-S1 combat restriction parser | cockatrice-cr-s1 / combat-restriction | pr: https://github.com/DanFLewis/cockatrice-commander/pull/32 |
-| CM-S1 cost modifier parser | cockatrice-cm-s1 / cost-modifier | pr: https://github.com/DanFLewis/cockatrice-commander/pull/36 |
-| ATT-S1 attach spec parser | cockatrice-att-s1 / attach-spec | pr: https://github.com/DanFLewis/cockatrice-commander/pull/41 |
-| ZONE-S1 zone move parser | cockatrice-zone-s1 / zone-move-spec | pr: https://github.com/DanFLewis/cockatrice-commander/pull/34 |
-| CMD-S1 commander pairing (rules only) | cockatrice-cmd-s1 / commander-pairing | pr: https://github.com/DanFLewis/cockatrice-commander/pull/40 |
-| Webatrice combat W1 attackers | webatrice-combat-w1 / combat-attackers | running |
-| Combat S3 player/commander damage | cockatrice-combat-s3 / combat-player-damage | pr: https://github.com/DanFLewis/cockatrice-commander/pull/45 |
-| SEAM-S0 effect handler registry | cockatrice-seam-s0 / effect-handler-seam | pr: https://github.com/DanFLewis/cockatrice-commander/pull/55 |
-| KW-S2a keyword statics compute | cockatrice-kw-s2a / keyword-statics | pr: https://github.com/DanFLewis/cockatrice-commander/pull/52 |
-| CR-S2a combat restriction issues | cockatrice-cr-s2a / combat-restriction-issues | pr: https://github.com/DanFLewis/cockatrice-commander/pull/54 |
-| SBA-S4a advisory SBA compute | cockatrice-sba-s4a / advisory-sba-compute | running |
-| CMD-S2a IsCommander selector | cockatrice-cmd-s2a / is-commander-selector | pr: https://github.com/DanFLewis/cockatrice-commander/pull/49 |
-| MANA-S3a payment planner | cockatrice-mana-s3a / cost-payment-plan | pr: https://github.com/DanFLewis/cockatrice-commander/pull/53 |
-| REPL-S2a redirect spec | cockatrice-repl-s2a / replacement-redirect-spec | pr: https://github.com/DanFLewis/cockatrice-commander/pull/51 |
-| TRIG-S3a Phase trigger spec | cockatrice-trig-s3a / trigger-phase-spec | pr: https://github.com/DanFLewis/cockatrice-commander/pull/50 |
-| WEB-NOTICES rules notices log | webatrice-notices / rules-notices-log | pr: https://github.com/DanFLewis/webatrice/pull/63 |
-| WEB-MANA-W1 server tap-for-mana | webatrice-mana-w1 / server-tap-for-mana | running |
-| Combat S4 creature combat damage | cockatrice-combat-s4 / combat-creature-damage | running |
-| Combat W2 blockers UI | webatrice-combat-w2 / combat-blockers | pr: https://github.com/DanFLewis/webatrice/pull/62 |
-| Combat W3 deal combat damage UI | webatrice-combat-w3 / combat-damage | queued: starts when W2 merges (brief scratchpad/combat-w3-brief.md) |
-| Webatrice Cancel-button test fix | webatrice-test-cancel / fix-cancel-button-tests | pr: https://github.com/DanFLewis/webatrice/pull/61 |
-| Active face S3 rules capabilities | cockatrice-af-s3 / rules-capabilities | pr: https://github.com/DanFLewis/cockatrice-commander/pull/47 |
+| COMMAND-SEED: command zone from the decklist's flagged commanders (partners, backgrounds), desktop Moxfield flag | cockatrice-command-seed / command-seed | PR #210 open, agent still finishing |
+| ETB-COUNTERS: enters with N counters (generic etbCounter) | cockatrice-etb-counters / etb-counters | PR #212 open, agent still finishing |
+| TARGETS-NONE-2: untargeted Defined forms of Fight, GainControl, SetState, TargetOnly | cockatrice-targets-none-2 / targets-none-2 | running |
+| AUTO-PASS: step auto-advance (draw -> main 1, attackers -> blockers -> damage -> end of combat -> main 2); automation on only, halts at stops and pending offers | cockatrice-auto-pass / auto-pass | running |
+
+Held until a merge:
+
+| Work | Waits on |
+|---|---|
+| TAP-DEFINED: Tap/Untap Defined incl. untap-self (Devoted Druid, Grim Monolith, Staffs; ~28 audit cards) | server #207 |
+| Counters Defined, Adapt, Monstrosity, Choices$ counters | ETB-COUNTERS (#212) |
+| REPEAT-CARDS | server #205 |
+| ALT-COST-PICK (ExileFromHand, Sac, Return, GainLife alt costs) | server #208 |
+| WEB-ALT-COST | webatrice #143 |
+| TOKEN-ATTACKING (Adeline, Ainok) | none: #200 merged, starts next loop tick |
 
 ## Plans written, slices still queued
 
