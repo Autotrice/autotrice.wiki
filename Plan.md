@@ -46,7 +46,7 @@ Rebuilt 2026-12-05 evening (wave 6n). Worktrees live under C:/Users/Dan/projects
 | TAP-DEFINED: Tap/Untap Defined incl. untap-self (Devoted Druid, Grim Monolith, Staffs) | cockatrice-tap-defined / tap-defined | running |
 | COUNTERS-DEFINED: PutCounter/RemoveCounter Defined, Adapt, Monstrosity, counter-type choice | cockatrice-counters-defined / counters-defined | running |
 | DEFINED-MORE: &-combined Defined, TriggeredCard/ChosenCard/Imprinted | cockatrice-defined-more / defined-more | running |
-| REPEAT-CARDS: RepeatEach RepeatCards/DefinedCards, ChooseOrder (Rakdos Charm) | cockatrice-repeat-cards / repeat-cards | running |
+| REPEAT-CARDS: RepeatEach RepeatCards/DefinedCards, ChooseOrder (Rakdos Charm) | cockatrice-repeat-cards / repeat-cards | PR #219 (4d9f60491) |
 | ALT-COST-PICK: ExileFromHand, Sac, Return, GainLife alt costs (Force of Negation, Force of Vigor, Invigorate) | cockatrice-alt-cost-pick / alt-cost-pick | running |
 | WEB-ALT-COST: alternative cost in the pay-cost dialog | webatrice-alt-cost / web-alt-cost | PR webatrice #153 (41f396218) |
 | WEB-ENTERED-ATTACKING: render NoticeType 63, mark token attacking | webatrice-entered-attacking / web-entered-attacking | PR webatrice #151 (cf08a10b7) |
