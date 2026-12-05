@@ -51,6 +51,7 @@ Rebuilt from GitHub 2026-12-05 (gh pr list --state open). Merged today: server #
 | server #210 | COMMAND-SEED: seed the command zone from flagged commanders |  |
 | server #211 | TGT-NONE: Exile CARDNAME sends the resolving spell to exile |  |
 | server #212 | ETB-COUNTERS: enters with N counters |  |
+| server #213 | AUTO-PASS: step auto-advance through draw and combat |  |
 | webatrice #131 | feat(game): DIVIDE prompt body; divide-damage e2e |  |
 | webatrice #134 | fix(game): let each defending player confirm their own blockers (#132) | tasogare-digitalily |
 | webatrice #135 | Pay cost: X input (Command_PayCost.x / x_paid), un-fixme prompt-x-cost |  |
@@ -69,7 +70,7 @@ Rebuilt 2026-12-05. Finished work is in the Open PRs table above or in the Log; 
 | COMMAND-SEED: command zone from the decklist's flagged commanders (partners, backgrounds), desktop Moxfield flag | cockatrice-command-seed / command-seed | PR #210 open, agent still finishing |
 | ETB-COUNTERS: enters with N counters (generic etbCounter) | cockatrice-etb-counters / etb-counters | PR #212 open, agent still finishing |
 | TARGETS-NONE-2: untargeted Defined forms of Fight, GainControl, SetState, TargetOnly | cockatrice-targets-none-2 / targets-none-2 | running |
-| AUTO-PASS: step auto-advance (draw -> main 1, attackers -> blockers -> damage -> end of combat -> main 2); automation on only, halts at stops and pending offers | cockatrice-auto-pass / auto-pass | running |
+| AUTO-PASS: step auto-advance (draw -> main 1, attackers -> blockers -> damage -> end of combat -> main 2); automation on only, halts at stops and pending offers | cockatrice-auto-pass / auto-pass | PR #213 open; decision pending on draw-step hand draws |
 
 Held until a merge:
 
