@@ -213,6 +213,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 AMASS-PROTECT: PR #252 (20f139eec) Amass (token+counters+type buff, Army pick) and Protection (EOT keyword buff, color pick) run; computed Num, Duration, non-color protection, enforcement stay manual
 - 2026-12-05 MULTIPLY-COUNTER: PR #251 (a19f3874f) MultiplyCounter runs on Self/Defined/arrow targets, per kind or all kinds, via counter replacement layer; player counters and kind lists stay manual
 - 2026-12-05 DURATIONS-PUMP: PR #250 (c39667808) Pump/PumpAll run Permanent + UntilYourNextTurn (incl KW); other durations, GainControl stay manual
 - 2026-12-05 PR-WATCH: merged webatrice #163 click to target (b6d02a9a9) and #164 defender chips (24ebcd261). The PlayerBoard.characterization 4 failures were already on main. Still open and unclaimed: server #246-#249 and webatrice #165/#166, for the next pass.
