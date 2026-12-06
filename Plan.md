@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 REPL-UNTAP-PREVENT claimed (branch repl-untap-prevent): replacement_spec.*, untap step, damage application
 - 2026-12-05 MANA-EACHCOLOR: PR #268 (cd8f1f45a) AB$ Mana Produced$ Special EachColorAmong_Valid runs at tap time; ExiledWith stays manual
 - 2026-12-05 SAC-DISCARD-MODE: PR #267 (f56f03aa0) Discard Random/RevealYouChoose/LookYouChoose/YouChoose + Sacrifice default Self run; other Discard modes stay manual
 - 2026-12-05 MANA-EACHCOLOR claimed (branch mana-eachcolor): mana_ability.*, server_mana.cpp, tests/movecard_tests/mana_eachcolor_test.cpp
