@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- TRIG-RECHECK: #289 opened (603.4 resolve-time re-check, fizzle path), stacked on #286
 - RANDOM-FIRST started (Dan ask): manual random first player command + webatrice menu action, turn 1 only
 - COUNTERS-VIEW: webatrice #186. RECONNECT-STATE started (phase_stops + effect_statics in reconnect snapshot)
 - COUNTERS-VIEW started (counters in info panel + zone viewer), from origin/main
