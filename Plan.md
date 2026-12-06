@@ -28,6 +28,7 @@ This is the shared coordination doc for every Claude session and agent working o
 | other session | server #10 / webatrice #26 partial-resolve-warning | notice 13, partial-resolve UI | before 2026-12-04 |
 | PR-SWEEP (tasogare-digitalily's session) | review worktree `cockatrice-commander-saga-creature` (review-<n> branches) | reviewing and merging open PRs on both repos in the plan's merge order; pushes only merge-with-base and review fixes to PR branches | 2026-12-05 |
 | combat-ux (CBX-W1/W2), work done, PRs open | webatrice #164 combat-ux-w1, #165 combat-ux-w2 (worktrees `webatrice-combat-ux-w1/-w2`) | components/combat/, hooks/useCombatPick.ts, combatPickStore.ts, useSeatDnd.ts (one guard); remove this row when both merge | 2026-12-05 |
+| counters-ux orchestrator (Opus) and worker | webatrice ctr-w1 (`webatrice-ctr-w1`) | CTR-W1 (plan-counters-ux.md): SeatCard/counterRegistry.ts, CounterToken.tsx, counter block of SeatCard.tsx | 2026-12-05 |
 
 ## Open PRs (waiting on review/merge)
 
