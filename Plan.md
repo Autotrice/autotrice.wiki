@@ -85,6 +85,14 @@ Not claimed: webatrice #141-#146 (tasogare's issues; #141 command zone was cover
 - S6 combat triggers
 - webatrice W1-W4
 
+**Combat UX redesign** (plan-combat-ux.md; webatrice only, builds on the merged combat protocol and CombatBar)
+- CBX-W1 armed-defender click-to-declare (`useCombatPick`, defender chips; menu and drag paths stay)
+- CBX-W2 attack summary grouped by defender (damage, commander damage so far; Clear / Skip combat / Attack)
+- CBX-W3 block panel for each defender ("Taking N if nothing changes"; No blocks / Confirm blocks), after W1
+- CBX-W4 legality hints (dim, never lock), after W1
+- CBX-W5 e2e + 1280x720 layout check, last
+- Optional server: CBX-S1 count defenders with nothing to block as confirmed; CBX-S2 server-computed eligibility on the combat snapshot
+
 **Valid-target highlighting** (plan-target-highlighting.md)
 - Webatrice useValidTargets hook, after feat/stack-rework merges.
 
@@ -173,6 +181,7 @@ Paying is explicit and never blocks resolving.
 2. **Passive highlighting mode:** decided (2026-12-04): limit it to hovering. Highlight legal targets only while aiming and while hovering a spell on the shared stack. Nothing lights up just because a spell is on the stack.
 3. **Trigger flood cap:** decided yes (2026-12-04). A soft cap of about 25 offers per command and 50 pending per player, both configurable, with notice 35 TRIGGER_FLOOD_CAPPED: "N additional triggers omitted; resolve manually". It lands in trigger-types slice 1.
 4. **Account registration lockdown model (GH webatrice#24 / I-005):** pending. Servatrice already supports `method=sql` + `regonly=true` with either (a) closed registration (`registration/enabled=false`), (b) manual moderator activation (`requireemailactivation=true` + `enableinternalsmtpclient=false` + `Command_ForceActivateUser`), or (c) `emailproviderwhitelist`. Decide whether one of those configs is enough (client `RespRegistrationRequired` display is already fixed in PR #35) or if you want an optional `[registration] invite_code` field added to server + `RegisterForm`.
+5. **Combat UX: hide blocks until every defender confirms?** pending (2026-12-05). Today blocks show to everyone as they are made, which matches the rules. Hiding them needs a server change. Recommendation: keep them visible.
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/242 https://github.com/DanFLewis/webatrice/pull/162] I-006 server|webatrice: Pinnacle Monk // Mystic Peak misbehaves when played as Mystic Peak (MDFC back face). Suspects: the live server is older than active_face (f7415befb), or the client sends no active_face until webatrice #140 merges, so the server reads Pinnacle Monk (front ETB trigger, no land); the back face shock-style replacement (Moved -> Tap UnlessCost PayLife<3>) is still manual. Check on an updated server after #140. Reported by Dan 2026-12-05.
 - [open] I-007 server: Heartwood token (Forge tokenscripts/rg_a_heartwood.txt, used by Aerid Konstrari, Hungering Puppetbeast, Tenured Tethermage and the Soul Tether cards) must reach the server. No code change: servatrice reads token scripts from the Forge checkout once at startup (servatrice.cpp initServer), and the script landed in Forge ddaa5a06 on 2026-12-04, so a server whose forge checkout is older needs `git pull` in forge-cards (tokenscripts must be in the sparse checkout) and a servatrice restart. Scripts are never vendored. Clients also need a Heartwood token in their card database to show the art. Reported by Dan 2026-12-05. Agents: do not claim (Dan 2026-12-05).
 
