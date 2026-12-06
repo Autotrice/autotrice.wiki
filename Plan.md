@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/299] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- WEB-PHASING: PR https://github.com/DanFLewis/webatrice/pull/203, specs: datatrice reducer/helpers/primitives, webatrice cardContextMenu.model/gameNoticePolicy/formatLogDescriptor/SeatCard/PlayerBoard menus; Game.cardMenus counters snapshot fails on main too
 - COST-PAID-LKI: PR https://github.com/DanFLewis/cockatrice-commander/pull/303 (stacks #297), cost_paid_lki_test+lki_paid_test pass
 - PLAYER-SUBJECTS S2: PR https://github.com/DanFLewis/cockatrice-commander/pull/302, 5 targets + forge_coverage pass
 - GRANTED-ABILITIES-S2: PR https://github.com/DanFLewis/cockatrice-commander/pull/301, ability_grant/granted_mana/keyword_statics/mana tests pass
