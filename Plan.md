@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/299] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PRIORITY-DECKS-S1: PR #309, deck_audit_driver 5/5 pass, 53 seed decks, report regenerated
 - PRIORITY-DECKS-W1: PR https://github.com/DanFLewis/webatrice/pull/206, 11 new specs + header/editor specs pass
 - 2026-12-06 PR-WATCH: merged webatrice #191 (prompt dialog UX) after rebase; all five hourly webatrice PRs landed
 - Dan asked for headless 4P testing in parallel: started SIM-S0 (4P scenario_runner + Suite 1) and SIM-S1 (sim_runner, Tier A/B pods, Suite 2)
