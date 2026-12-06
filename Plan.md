@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- IMPULSE: #288 opened (effect-hosted MayPlay, this turn/next turn). #283 merged
 - - 2026-12-06 PR-WATCH: merged #287 COV-REGEN6 as 56c5c03e2 (forge-coverage.md at 0cdf40a50; faces w/ anything automated 48.1%, abilities 48.2%).
 - COMBAT-UX-W3: webatrice #184 (W3+W4+interaction mode). W5 e2e/layout started stacked on it
 - - 2026-12-06 PR-WATCH: merged #285 BLINK as 0cdf40a50 (zone_effect_test 34/34, forge_coverage ok, no proto).
