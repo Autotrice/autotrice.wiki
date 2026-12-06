@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 PR-WATCH: merged #276 RESOLVER-SPLIT (e486acb50), verbatim move confirmed, targeted tests same as base, forge_coverage report byte-identical, no regen
 - 2026-12-06 PR-WATCH: merged #274 (a80633c7b) qt6-svg-dev; dispatched Server Tests now passes Configure, fails Build on deck_list_model_custom_zones_test / load_benchmark missing headers
 - BASELINE-GREEN-2 #277: effect_handler test expected stale defined:Tap.ChosenCard reason; ChosenCard became read in #232
 - Dan 12-06: start all remaining gate slices now. MUTATION-HOOKS (draft, skips #276 files), CARD-STATE-LIFECYCLE, WAVE-SYNC-a pin bump started; seams in gate-seams.
