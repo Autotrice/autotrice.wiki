@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- WEB-CHAPTERS: webatrice PR #175 (any-order trigger list + Handled for refused chapters, part 2 of #157)
 - 2026-12-05 rules-loop: adopting Wave 7A gate. Holding 7B/filler slices (PLAY-PERMISSION, GenericChoice, TRIG-COND, BLINK). Started BASELINE-GREEN (web) + FAST-SERVER-CI. #265 covers the server baseline.
 - 2026-12-06 SAGA-AUDIT claimed (branch saga-audit): docs/saga audit file, tests/movecard_tests/saga_chapters_test.cpp (test only)
 - Claimed webatrice#157 (Saga chapter regression, Tom Bombadil deck): slices SAGA-AUDIT (server, audit + saga_chapters_test out-of-order test) and WEB-CHAPTERS (webatrice, any-order resolve + Handled/Remove).
