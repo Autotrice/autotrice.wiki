@@ -94,6 +94,13 @@ Not claimed: webatrice #141-#146 (tasogare's issues; #141 command zone was cover
 - CBX-W5 e2e + 1280x720 layout check, last
 - Optional server: CBX-S1 count defenders with nothing to block as confirmed; CBX-S2 server-computed eligibility on the combat snapshot
 
+**Counter rendering redesign** (plan-counters-ux.md; webatrice only, no proto; mockup counters-mockup.png)
+- CTR-W1 counter registry + icon tokens with fallback, replacing the text pills
+- CTR-W2 +1/+1 and -1/-1 shown in the power/toughness box (tint + delta tag), after W1
+- CTR-W3 loyalty and defense corner badge, after W1
+- CTR-W4 same tokens in the context menu, counter banner and card info, after W1
+- CTR-W5 keyword counters, remaining glyphs, oil icon, layout check, after W1
+
 **Valid-target highlighting** (plan-target-highlighting.md)
 - Webatrice useValidTargets hook, after feat/stack-rework merges.
 
