@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 MANA-EACHCOLOR claimed (branch mana-eachcolor): mana_ability.*, server_mana.cpp, tests/movecard_tests/mana_eachcolor_test.cpp
 - LIFE-END PR #266 took NoticeType 65 (GAME_END_EFFECT); I-009/Phasing designs must re-pick any proto number they proposed as 65. #266 also appends one line to effect_handler.h (TRIG-CTX-a #256 owns it): expect a trivial merge conflict.
 - 2026-12-05 LIFE-END: PR #266 (ae77bf91d) LosesGame/WinsGame post notice 65 and offer concede (never automatic), SetLife/Poison change counters with undo; stays manual: PlayerChoices SetLife
 - 2026-12-05 TEST-FIX: PR #265 fixes stale defined_resolver_test expectations (ChosenCard/Imprinted supported since #232); fails on base, not just #256
