@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 VERIFY-S3: PR https://github.com/DanFLewis/webatrice/pull/178, stamp fail-fast + real-card mode + Valakut drag spec
 - 2026-12-06 RESOLVER-SPLIT: PR #276, Pump + Discard/Sacrifice plan/exec/undo arms to effects/*_arm.cpp, behaviour-neutral
 - 2026-12-06 PR-WATCH P6: COV-REGEN5 #275 merged (7d741df80) at 1e55bf60b: any automation 16857 (47.5%), all automated 13904 (39.2%); #274 left open for its author
 - 2026-12-06 PR-WATCH P6: webatrice merged #177 BASELINE-GREEN (05285ddd3, 528/528), #176 mute CI + web-tests (f6a6b0b07, ci.yml conflict with #168 resolved), #175 WEB-CHAPTERS (80b8305e6, no pin needed)
