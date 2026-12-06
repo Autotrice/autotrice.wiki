@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/299] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- WEB-DECK-SYNC: PR https://github.com/DanFLewis/webatrice/pull/213 (base web-deck-submit), 253 specs, tsc+i18n ok; needs #212, server #330
 - GAP-LOG: PR #335, gap_log_test 5/5; recorder+file sink, hooks at resolve/activate/mana/trigger/selector
 - PULL-SCRIPT: PR https://github.com/DanFLewis/cockatrice-commander/pull/334 (base deck-submit), 12 python tests
 - UNDO-FIDELITY: PR #333 undo restores spell arrows, trigger ids, slots; undo_fidelity+4 tests pass
