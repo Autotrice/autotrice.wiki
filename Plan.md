@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Dan 12-06: start all remaining gate slices now. MUTATION-HOOKS (draft, skips #276 files), CARD-STATE-LIFECYCLE, WAVE-SYNC-a pin bump started; seams in gate-seams.
 - Dan 12-06: drag does not cancel a pending arrow/target pick (keep #116 behaviour). Stale upstream CI runs cancelled; Server Tests unblocked.
 - 2026-12-06 VERIFY-S3: PR https://github.com/DanFLewis/webatrice/pull/178, stamp fail-fast + real-card mode + Valakut drag spec
 - 2026-12-06 RESOLVER-SPLIT: PR #276, Pump + Discard/Sacrifice plan/exec/undo arms to effects/*_arm.cpp, behaviour-neutral
