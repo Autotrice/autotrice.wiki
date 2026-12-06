@@ -210,6 +210,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 TAPS-TRIGGER: PR #247 adds the Explore effect (CR 701.44) and notes Taps for attackers tapped on confirm; explore_test, combat_test, proliferate_test, forge_coverage_test pass.
 - 2026-12-05 MULTIPLY-COUNTER claimed (branch multiply-counter): rules/effects/multiply_counter.cpp, effects/multiply_counter_handler.cpp, tests/movecard_tests/multiply_counter_test.cpp
 - 2026-12-05 HIDDEN-KW-CANTBLOCK claimed (branch hidden-kw-cantblock): combat_restriction.*, effect_static.* (no edit expected)
 - 2026-12-05 DURATIONS-PUMP claimed (branch durations-pump): server_card_effects.cpp Pump area, script_support.cpp Pump/PumpAll, tests/movecard_tests/durations_pump_test.cpp
