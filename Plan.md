@@ -210,6 +210,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 HIDDEN-KW-CANTBLOCK claimed (branch hidden-kw-cantblock): combat_restriction.*, effect_static.* (no edit expected)
 - 2026-12-05 DURATIONS-PUMP claimed (branch durations-pump): server_card_effects.cpp Pump area, script_support.cpp Pump/PumpAll, tests/movecard_tests/durations_pump_test.cpp
 - 2026-12-05 CTR counters: Dan approved the mockup. Glyphs: Mana font, except charge=bolt, shield=shield, time=clock (lucide). Lore token only on cards without the Saga chapter display. Tokens on the left edge. Nothing claimed or started.
 - 2026-12-05 CHANGE-TARGETS claimed (branch change-targets): effects/change_targets.cpp, change_targets_handler.cpp, copy_spell*, copy_spec.*
