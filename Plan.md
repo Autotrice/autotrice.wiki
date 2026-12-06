@@ -215,6 +215,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Follow-up queued: after #247 merges, drop Sulu xfail lines in tests/scenarios (#259) and confirm they pass; after #246 merges, same for Valakut land-face-on-stack. Taps matrix still lacks T-cost ability, Tap effect, tap-all rows.
 - 2026-12-05 VERIFY-S1: PR #259 (69fe6b8b6) scenario_runner + JSON scenarios + verify.sh; Sulu/Valakut/taps matrix run, 7 scenarios xfail until #247/#246 merge
 - Wave 7 PRs: VERIFY-S2 webatrice#168, TRIG-CTX-a #256, CHOICE-APIS #257 (PeekAndReveal only). GenericChoice queued until 6s frees server_card_effects.cpp. VERIFY-S1 and LIFE-END still running.
 - ACTIVATION-ZONE PR https://github.com/DanFLewis/cockatrice-commander/pull/255 (only open PR touching server_player.cpp, checked).
