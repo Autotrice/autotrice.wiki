@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PLAY-PERMISSION #283 up: play-permission book, land-play counter, play_state proto 13
 - COUNTERS-UX #182 layout strict at 1080p; 720p cards ~34x46 overlap name/PT: follow-up scale over-art font with card width
 - ACTION-RAIL #181 layout ok 1280/1920. Pre-existing on main: game-board.layout.spec fails (info clipped 720p, cards cropped 1080p)
 - 2026-12-06 PR-WATCH: skipped #279 (author active), #282 and webatrice #181 (just opened); #279 needs rebase on #280
