@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 PR-WATCH S3: merged #254 MANA-SUB (3ad2b3e01); rebased clean, mana_sub 10/10, mana 32/32, card_script 99/99.
 - 2026-12-05 BASELINE-GREEN (web): PR #177, 14 stale PlayerBoard/Game specs updated, no prod code
 - 2026-12-06 PR-WATCH S3: merged #253 CHANGE-TARGETS (963db4f28); rebased clean, change_targets 5/5, card_script 99/99, forge_coverage, proto green.
 - 2026-12-05 FAST-SERVER-CI: PR #270, headless server-tests.yml pushed; run queued 19+ min on GH runners, timing/result unverified
