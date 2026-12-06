@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/299] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PHASE-CHECKSVAR: PR https://github.com/DanFLewis/cockatrice-commander/pull/316, phase_triggers 20/21, forge_cov ok
 - CMDR-DAMAGE-LOSS: PR #315 (advisory kept, scenario asserts notice, XFAIL off; incl #310), scenario_runner 16 pass
 - DOUBLE-TOKEN: PR #313 open (token x2/x3 replacement; double_token_test 9/9)
 - 2026-12-06 PR-WATCH: merged #314 CI-FIX (7d19efaee): PhaseTriggers pass test follows STOP-ON-PASS #293.
