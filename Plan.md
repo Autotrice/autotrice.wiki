@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 CI-QT-SVG: PR #274 re-lands qt6-svg-dev (pushed after #270 merged); #259's xfail removal already landed in the squash
 - 2026-12-06 FAST-SERVER-CI #270: first run failed at Configure (no Qt6 Svg); added qt6-svg-dev, re-dispatched run 47615170014
 - 2026-12-06 PR-WATCH S3: merged #269 REPL-UNTAP-PREVENT (14f2f4f1c); CMakeLists conflict with #266 resolved, repl_untap_prevent 6/6, replacement_spec 12/12, card_effects 272/272, combat_damage 23/23, stack_order 8/8, card_script 99/99, forge_coverage green. S3 done: all 9 merged.
 - 2026-12-06 PR-WATCH S3: merged #268 MANA-EACHCOLOR (2e476e8bb); CMakeLists conflict with #254 resolved, mana_eachcolor 4/4, mana 32/32, mana_sub 10/10, card_script 99/99.
