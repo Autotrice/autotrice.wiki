@@ -192,6 +192,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/243] I-008 server: tutors, fetches and digs refused with "a card in the library can't be checked against X; search by hand" when any one library card had no readable script. Root cause: "Front // Back" deck names of adventure/omen/prepare cards (11), a CopyFaceFrom back face (1), split cards/Rooms resolving to no face (7); all fixed in CardScriptLibrary/factsOf, plus accent/quote folding. Handlers now offer unchecked cards marked "(not checked)" (DigUntil asks per card); a search refuses only when >1/4 of the library is unchecked. Reported by Dan 2026-12-05.
 
 ## Log
+- 2026-12-05 LIB-UNKNOWN: PR #243 (29227080c) joined/CopyFaceFrom/split deck names resolve (19 of Dan's names, 0 misses left); search/Dig/DigUntil offer unchecked library cards marked instead of refusing (I-008)
 - 2026-12-05 I-006 fixed: client cast gate priced the front face when an MDFC was played as its land face; now honours active_face (land = no cost, no stack) — webatrice #162 (6c28d7319); server combat reads the active face — #242 (0d9184ad6).
 - COMBAT-RESTRICT-2 done: PR #241 (6acf0fc8c), combined CantAttack,CantBlock(+CantBeActivated) restrictions; conditionals and activation parts stay manual
 - ACTIVATION-LIMIT: PR #240 (798e7860b) ActivationLimit$/SorcerySpeed$ generic on all activated-ability APIs; activate_ability_test + forge_coverage_test pass
