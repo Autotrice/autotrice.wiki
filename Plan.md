@@ -214,6 +214,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 ACTIVATION-ZONE claimed (branch activation-zone): server_abilities.cpp, server_player.cpp (cmdActivateAbility zone gate), script_support.cpp commonParams, tests/movecard_tests/activation_zone_test.cpp
 - 2026-12-05 VERIFY-S2: webatrice PR #168 (409b8bbdc) test:scenarios real-card intent tests (11 shapes x 4 gestures, 44 pass), Valakut modal case it.fails until #166 merges, CI now triggers on main; server scenario file reading (sparse-checkout) still not done
 - 2026-12-05 VERIFY-S2 claimed (branch verify-intents): webatrice scenarios/intents.spec.tsx, fixtures/carddb, scripts/extract-carddb.mjs, ci.yml
 - 2026-12-05 VERIFY-S1 claimed (branch verify-scenarios): tests/scenarios/ (scenario_runner target, JSON scenarios, verify.sh), tests/CMakeLists.txt one add_subdirectory line
