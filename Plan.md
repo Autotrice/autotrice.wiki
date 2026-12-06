@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 SAGA-AUDIT: PR #271 (test only, no server bug; 3 Sagas resolve in any order). Audit saga-audit-2026-12-06.md: 38/85 chapters ok. WEB-CHAPTERS: webatrice #175.
 - 2026-12-05 Plan updated (Dan approved): added CARD-STATE-LIFECYCLE (CardRulesState sub-struct + unified fillRulesGameState in server_game.cpp) to Wave 7A and Unified Board Interaction Mode (idle|targeting|declaring-attackers|declaring-blockers|prompt across usePendingTarget/useCombatPick/useSeatDnd) to Wave 7B.
 - WEB-CHAPTERS: webatrice PR #175 (any-order trigger list + Handled for refused chapters, part 2 of #157)
 - 2026-12-05 rules-loop: adopting Wave 7A gate. Holding 7B/filler slices (PLAY-PERMISSION, GenericChoice, TRIG-COND, BLINK). Started BASELINE-GREEN (web) + FAST-SERVER-CI. #265 covers the server baseline.
