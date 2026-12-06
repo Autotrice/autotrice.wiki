@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 VERIFY-S1 #259: merged base, Sulu/Valakut xfails removed, 10 ok 0 xfail
 - 2026-12-06 PR-WATCH S3: merged #257 CHOICE-APIS (7e19deaa1); peek_reveal 3/3, card_script 99/99, forge_coverage green.
 - 2026-12-06 STATIC-SEAM: PR #273, checkStatic split into 7 statics/*.cpp files, coverage output identical
 - 2026-12-06 PR-WATCH S2: merged #252 AMASS-PROTECT (c5d00efb7); amass_protect 4/4, card_script 99/99. Follow-up: Protection has no runtime test (Gains$ Choice prompt, undo).
