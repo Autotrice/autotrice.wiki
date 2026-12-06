@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- COMBAT-UX-W5: webatrice #185 (4p e2e + 1280x720 layout), stacked on #184; fixed CombatBar height
 - PR-WATCH: P10a done (#284, #282, #279 merged); Server Tests on 56c5c03e2 run 47677472708 still in progress at 17:20Z (P10a)
 - TRIG-CTX-b amounts on #286 (DamageAmount, TriggeredCard P/T/CMC). TRIG-RECHECK started stacked on #286
 - #279/#282/#285 merged. TRIG-CTX-b amounts half resumed on #286; TRIG-COND resolve-time re-check queued after it
