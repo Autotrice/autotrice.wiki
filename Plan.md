@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- BLOCK-PANEL-FIX: PR #194 - server prompt preempted CombatBar in ActionRail, hiding defender's block panel; show both
 - PR-WATCH: #288 IMPULSE rebased+merged (bc341ad92); CI-FIX #291 TriggerDamageDone stale after TRIG-COND, merged (4d35d7742), Server Tests 47680216305 green; COV-REGEN deferred (#289 fresh).
 - STOP-ON-PASS: PR #293 - pass-turn halts at opponent stops
 - PROMPT-DIALOG-UX: webatrice PR #191 - pinned footer + option filter
