@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Dan 12-06: PLAY-PERMISSION started early (replaces stopped MAYPLAY-GY); IMPULSE follows it
 - Dan 12-06: start 7B early. Now: TRIG-COND, TRIG-CTX-b, ActionRail, Counters UX W2-W5, AUTOPASS-FIX. Held: BLINK/LIFE-END (#280), IMPULSE, Combat UX (after ActionRail)
 - 2026-12-06 BASELINE-GREEN-W: webatrice PR #180 greens board-motion guard + combat/targeting/automation-off rules-e2e (all stale specs/markers, no client bug)
 - WAVE-SYNC-a webatrice: no PR, pin already c83bf5321 via #179 (no proto drift to e486acb50); rules-e2e 4 fail/29 pass at server 7d741df80 (automation-off, combat x2, targeting)
