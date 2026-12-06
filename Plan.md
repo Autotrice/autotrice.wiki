@@ -55,7 +55,7 @@ Open/merged PR tracking lives directly on GitHub (`DanFLewis/cockatrice-commande
 Active planning and design docs in `C:\Users\Dan\projects\cockatrice-plans\` (earlier completed subsystem `plan-*.md` files remain there for reference):
 - **Active wave & priorities:** `wave7-plan.md`, `fable-priorities-2026-12-05.md`, `fable-local-verification-2026-12-05.md`.
 - **Webatrice UX:** `plan-combat-ux.md` (CBX-W3–W5), `plan-counters-ux.md` (CTR-W2–W5, CTR-S1), `plan-webatrice-ux-polish.md` (`ActionRail`, `SharedStackPanel`, hover/auto-aim, `PermanentActionBar`, replay scrubbing).
-- **Design-first server work:** `design-i009-tgtzone-stack.md` (`TgtZone$ Stack` spells off stack + undo), `design-phasing.md` (`api:Phases` phased-out state).
+- **Design-first server work:** `design-i009-tgtzone-stack.md` (`TgtZone$ Stack` spells off stack + undo), `design-phasing.md` (`api:Phases` phased-out state), `design-4p-simulator.md` (`SIM-S0..S3`: 4P `scenario_runner` + headless protocol-only `sim_runner` with committed Tier A synthetic + Tier B real-card test decks, strict mana tapping, 6-point invariant oracle, and 5 test suites).
 - **Queued Wave 8+ (after `STATIC-SEAM` + `RESOLVER-SPLIT` + short design docs):** `GRANTED-ABILITIES` (Continuous `AddAbility` / `AddTrigger`), `PLAYER-SUBJECTS` (unified player-valued `Defined$` / `ValidTgts$`), `LKI-PAID` (`RememberSacrificed` / LKI values).
 
 ## Decisions for you
@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/299] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 Design added (`design-4p-simulator.md`, Dan approved): 4P `scenario_runner` + headless protocol-only `sim_runner` (`SIM-S0..S3`) with committed portable test decks (Tier A synthetic fixtures for CI + Tier B 4 archetype decks + Tier C `--decks-dir` sweep), strict `Command_TapForMana`/`Command_PayCost` mana tapping, 6-point invariant oracle (strict completed-resolve + mana undo probes; prompt-resumed undo mismatches logged as pass-1 warnings), and 5 test suites.
 - 2026-12-06 PR-WATCH: merged webatrice #198 (combat hints printed P/T) after rebase; vitest 6/6
 - WEB-PHASING: PR https://github.com/DanFLewis/webatrice/pull/203, specs: datatrice reducer/helpers/primitives, webatrice cardContextMenu.model/gameNoticePolicy/formatLogDescriptor/SeatCard/PlayerBoard menus; Game.cardMenus counters snapshot fails on main too
 - COST-PAID-LKI: PR https://github.com/DanFLewis/cockatrice-commander/pull/303 (stacks #297), cost_paid_lki_test+lki_paid_test pass
