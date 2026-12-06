@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 PR-WATCH P6: server merged #270 FAST-SERVER-CI (a02c87d61), #272 mute upstream CI (aeb634b85), #271 SAGA-AUDIT (4be74f7f0, saga_chapters 26 pass/6 skip), #273 STATIC-SEAM (1e55bf60b, behaviour-neutral, forge report byte-identical)
 - 2026-12-06 CI-QT-SVG: PR #274 re-lands qt6-svg-dev (pushed after #270 merged); #259's xfail removal already landed in the squash
 - 2026-12-06 FAST-SERVER-CI #270: first run failed at Configure (no Qt6 Svg); added qt6-svg-dev, re-dispatched run 47615170014
 - 2026-12-06 PR-WATCH S3: merged #269 REPL-UNTAP-PREVENT (14f2f4f1c); CMakeLists conflict with #266 resolved, repl_untap_prevent 6/6, replacement_spec 12/12, card_effects 272/272, combat_damage 23/23, stack_order 8/8, card_script 99/99, forge_coverage green. S3 done: all 9 merged.
