@@ -86,7 +86,6 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
-- 
 - TRIG-CTX-b stopped: needs effect_support.cpp boardFor (#279/#280) + script_support TriggerScope; rerun after gate
 - TRIG-COND #282 up: one intervening-if gate on all modes at offer time; resolve re-check waits on #280
 - AUTOPASS-FIX #281 up: held draw hop re-runs after trigger resolve/decline; auto_pass_test 22/22
