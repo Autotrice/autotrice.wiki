@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- LIFE-END already merged (#266). BLINK started (worktree cockatrice-blink), avoiding #279 files.
 - Server Tests red after #280: turn_hooks_test lacked rng def on Linux; fix in #284.
 - 2026-12-06 PR-WATCH: Server Tests run 47627914796 (e827f2e07) red: turn_hooks_test link fails on GNU ld, missing rng stub (pre-existing, #84); deck_list_model_custom_zones gone. Skip reasons corrected: #279 no handoff, #282 waits on #280, #181 handoff after pass
 - #280/#281/#278 merged; #279 merging commander-rules in (lands second). TRIG-CTX-b/BLINK/LIFE-END still wait on #279.
