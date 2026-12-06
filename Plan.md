@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-06 PR-WATCH P10w: merged webatrice #181 ACTION-RAIL (d02e1deba); duplicate attacker-confirm buttons from #165 still present.
 - TRIG-CTX-b: #286 opened (Defined$ TriggeredNewCard). Amounts half (TriggerCount/Triggered*$Prop) queued until #279+#282 merge
 - PR-WATCH: merged #279 CARD-STATE-LIFECYCLE (rebased, merges dropped; choose_test 22, event_triggers 20) as c0decd176 (P10a)
 - Started TRIG-CTX-b, IMPULSE (stacked on #283), COMBAT-UX-W3+interaction mode; Dan reviews open PRs
