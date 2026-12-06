@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- COUNTERS-FIX: server #294, webatrice #201 open. GRANTED-ABILITIES S1 + PLAYER-SUBJECTS S1 started; LKI-PAID resumed.
 - COUNTERS-FIX: PRs https://github.com/DanFLewis/cockatrice-commander/pull/294 https://github.com/DanFLewis/webatrice/pull/201
 - TICK: started LKI-PAID, I009-STACK, PHASING; fable writing GRANTED-ABILITIES + PLAYER-SUBJECTS designs; counters bug confirmed on main
 - TICK: closed #290 (superseded by #291); block panel report was a stale build; #194 kept for prompt+blockers case
