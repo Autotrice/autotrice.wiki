@@ -191,6 +191,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [shelved: Dan 2026-12-05, no lockdown for now; config-only options 1-3 in issues/I-005.md if signups become a problem] I-005 server|webatrice: restrict account creation and login to prevent random signups (GH webatrice#24). Client `RespRegistrationRequired` display fixed in webatrice PR #35; awaiting Decision #4 on server lockdown model (existing Servatrice SQL/regonly config vs optional invite code). Details in `issues/I-005.md`. Reported by Dan 2026-12-04.
 
 ## Log
+- 2026-12-05 I-006 fixed: client cast gate priced the front face when an MDFC was played as its land face; now honours active_face (land = no cost, no stack) — webatrice #162 (6c28d7319); server combat reads the active face — #242 (0d9184ad6).
 - COMBAT-RESTRICT-2 done: PR #241 (6acf0fc8c), combined CantAttack,CantBlock(+CantBeActivated) restrictions; conditionals and activation parts stay manual
 - ACTIVATION-LIMIT: PR #240 (798e7860b) ActivationLimit$/SorcerySpeed$ generic on all activated-ability APIs; activate_ability_test + forge_coverage_test pass
 - 2026-12-05: held DURATIONS-PUMP (Pump/PumpAll/keyword grants/GainControl with Permanent and UntilYourNextTurn durations) until #239 merges.
