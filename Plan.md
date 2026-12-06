@@ -213,6 +213,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 PR-WATCH: merged webatrice #163 click to target (b6d02a9a9) and #164 defender chips (24ebcd261). The PlayerBoard.characterization 4 failures were already on main. Still open and unclaimed: server #246-#249 and webatrice #165/#166, for the next pass.
 - 2026-12-05 PR-WATCH: merged webatrice #162 I-006 land face (4c1d1eaaf). Spec fix 92775be90 waits for #160's async alt-cost query.
 - 2026-12-05 PR-WATCH: merged webatrice #161 pin bump to 5a4f9d0a6 (a559fafe3), then #160 alt cost from the advertised list (f09de36a5). #160 needed #161's pin, and its pin conflict was resolved to main.
 - 2026-12-05 PR-WATCH: merged #245 COV-REGEN4 (3b5b768f1). Anything automated is now 16221 (45.7%), up from 41.5%. All automated 13158 (37.1%), fully automated 15633 (44.1%), abilities 16437/36319 (45.3%).
