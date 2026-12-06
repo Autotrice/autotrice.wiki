@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- MUTATION-HOOKS #280 ready: central tap/move/counter/damage/life mutators, call sites converted incl. #276 files
 - CARD-STATE-LIFECYCLE #279: CardRulesState on Server_Card with one resetOnZoneChange call, fillRulesGameState shared by broadcast and join
 - 2026-12-06 PR-WATCH: merged webatrice #178 VERIFY-S3 (d0e82b901) after rebase; stamp 7/7, scenarios 48/48 (slice and real), real-card-drag 1/1 vs stamped 1e55bf60b
 - 2026-12-06 PR-WATCH: merged webatrice #179 (e80dc3d68) pin 67788f8a8->c83bf5321 (forward; HEAD adds no proto); board-motion-guard spec fails on main too
