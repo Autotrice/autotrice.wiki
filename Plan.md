@@ -213,6 +213,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 PR-WATCH: merged server #240 ACTIVATION-LIMIT (363262b7c, fix cdb8412f4) and #241 COMBAT-RESTRICT-2 (06a27b6a8, fix e51a6a802).
 - 2026-12-05 PR-WATCH: merged server #238 PANHARMONICON (d1cafd1d5) and #239 DURATIONS (4d15cbce3). Rebases only (union of the UntapOtherPlayer and Panharmonicon blocks).
 - 2026-12-05 PR-WATCH: merged server #233 BRANCH-SUB (b6ea58b42), #234 DAMAGE-ACTIVATOR (e2be3bcdd), #235 COUNTER-UNLESS (0806ed100), #236 COPY-SPELL (5cb580294) and #237 COUNTER-REPLACE (77a5a93e5). Rebases only.
 - 2026-12-05 PR-WATCH: merged server #232 CHOSEN-STATE (881df38f6) with fixes 037d128c1 and 9426aa530. choose 20/20, counter_defined 12/12.
