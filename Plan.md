@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/299] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 PR-WATCH 2023-X: web#212 held, waits for server #323 DECK-SUBMIT
 - 2026-12-06 PR-WATCH 2023-X: web#208 WEB-FREEFORM-FLAG merged 194266485 (vendor d7ccc14f1, command port fix)
 - 2026-12-06 PR-WATCH 2023-X: web#204 WEB-ISSUES-3 merged 3f8dbf7b1 (rebased off #203, vendor d7ccc14f1)
 - 2026-12-06 PR-WATCH 2023-X: web#211 SIM-S3 merged 62964ecdc (4p rules-e2e 2/2)
