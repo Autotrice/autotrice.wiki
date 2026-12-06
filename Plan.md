@@ -214,6 +214,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 TRIG-CTX-a claimed (branch trig-ctx): server_card.h (TriggerEventRecord), server_trigger_offers.cpp, effect_handler.h (comments), script_support.h (TriggerScope comment)
 - 2026-12-05 Dan approved wave 7 plan: six start-now slices launched (VERIFY-S1, VERIFY-S2 incl. webatrice CI on main, TRIG-CTX-a, ACTIVATION-ZONE, LIFE-END, CHOICE-APIS); I-009 pulled from 6s queue for a design file; design files for I-009 and Phasing in progress.
 - 2026-12-05 SAC-DISCARD-MODE claimed (branch sac-discard-mode): server_card_effects.cpp Discard/Sacrifice, script_support.cpp
 - 2026-12-05 MANA-SUB: PR #254 (81e69e600) GainLife/LoseLife/Draw/DealDamage/PutCounter/Poison/Effect riders on mana abilities run via resolver token, undo reverses; targeted/choice riders stay manual
