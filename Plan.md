@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/299] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 PR-WATCH 2223-Z: webatrice #213 DECK-SYNC merged a3be9367a (main already pinned 55059a109 = server #330; tests green).
 - PUMP-DEFINED: PR #357 (stacked on #347), pump_defined/defined_spec/deck_audit pass
 - CAST-RESTRICT: PR #354 ready, cast_restrict_test 6/6, forge_coverage unnamed=3 preexisting
 - 2026-12-06 PR-WATCH 2223-K: TriggerDamageDone.ShapesTheServerCannotJudgeNameTheirReason passes at d1e21d0cf locally and passed in run 47708842531; no fix needed. That run's 8 real failures (TriggerSpec.Watcher..., SbaTest, ZoneEffect, EffectStatic, Discover, AttachSpecEquip, ReplacementRedirect x2) are unowned here.
