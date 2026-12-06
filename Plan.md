@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/299] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- DESTROYALL-COLOR: PR #327, positive colour/Colorless in ValidSelector; card_effects, card_script, valid_selector tests pass
 - EVENT-CARD-AMOUNTS: PR https://github.com/DanFLewis/cockatrice-commander/pull/326, event_triggers 28, card_effects 273, expr_eval 13 pass
 - CHARM-NUM: PR #325, CharmNum/MinCharmNum expressions + multi-mode; charm_num_test 6, card_effects_test 272 pass
 - 2026-12-06 PR-WATCH: merged #317 DESTROYALL-DIES (434539c07); scenarios 18, event_triggers 24, card_effects 272, phase_triggers 18 pass.
