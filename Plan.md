@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 PR-WATCH S3: merged #266 LIFE-END (c83bf5321); fixed deferred concede to take gameMutex (b61a3b024), life_end 6/6, card_script 99/99, forge_coverage, proto green.
 - 2026-12-06 PR-WATCH S1: merged #265 db7672cdc, #258 7123633fc, #261 862ae7175 (check.sh .exe fix), #260 a61cc0bbf, #263 f25224ee4, #264 67788f8a8 (proto CardToMove 10/11, ServerInfo_Card 40/41, Event_MoveCard 20/21), #262 f9da634a5, #259 3c6e93efe; none held
 - 2026-12-06 VERIFY-S1 #259: merged base, Sulu/Valakut xfails removed, 10 ok 0 xfail
 - 2026-12-06 PR-WATCH S3: merged #257 CHOICE-APIS (7e19deaa1); peek_reveal 3/3, card_script 99/99, forge_coverage green.
