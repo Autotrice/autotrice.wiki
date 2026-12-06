@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/299] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PUTCOUNTER-NUM: PR #353, card_script/card_effects/deck_audit tests; no movecard scenario yet
 - #351 CHANGEZONE-NUM done: Last March, Ghalta, Oreskos Explorer now full. Known stale test on base: zone_effect TgtZoneMatchingOriginIsAutomated (I-009 accepts Origin Stack)
 - Shelved: schemes (SetInMotion) and contraptions (CrankContraption) until the end or a deck/request needs them (Dan)
 - GIFT #347 ready (4 Gift cards lose gift reasons); web #220 re-verified after repin; #351 CHANGEZONE-NUM + #350 UNDO-FIX-4 finishing tests
