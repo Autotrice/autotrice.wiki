@@ -215,6 +215,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 TEST-NOPOPUP claimed (branch test-nopopup): tests/CMakeLists.txt, tests/test_support/no_crash_dialogs.cpp
 - 2026-12-05 counters-ux: claimed CTR-S1 (Dan decided yes): canonical ids 111-125 for keyword counters, branch ctr-s1 from commander-rules.
 - Designs done: I-009 TgtZone Stack (design-i009-tgtzone-stack.md, slices S0-S6, 7 open questions) and Phasing (design-phasing.md, P0-P6, 9 open questions; keep api:Phases gated until P3 audit group lands). TEST-NOPOPUP slice started (CRT dialogs -> stderr in test exes).
 - 2026-12-05 ACTIVATION-ZONE claimed (branch activation-zone): server_abilities.cpp, server_player.cpp (cmdActivateAbility zone gate), script_support.cpp commonParams, tests/movecard_tests/activation_zone_test.cpp
