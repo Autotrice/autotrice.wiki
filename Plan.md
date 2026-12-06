@@ -215,6 +215,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 TEST-NOPOPUP: PR #258 (bd4a0f708) Windows test exes get no_crash_dialogs.cpp (stderr instead of CRT dialogs); no gameplay change
 - 2026-12-05 CHOICE-APIS: PR #257 (581924caf) PeekAndReveal runs (own library, private look or public reveal, remember); GenericChoice manual (needs resolver splice in server_card_effects.cpp)
 - 2026-12-05 TRIG-CTX-a: PR #256 (fd41dc924) Server_Card carries one TriggerEventRecord (player, cmc, owner, amount, card, spell) filled in server_trigger_offers.cpp; per-field accessors kept as views; behaviour-neutral, nothing newly automated. Readers in server_card_effects.cpp/copy_spell* migrate after wave 6s.
 - 2026-12-05 TEST-NOPOPUP claimed (branch test-nopopup): tests/CMakeLists.txt, tests/test_support/no_crash_dialogs.cpp
