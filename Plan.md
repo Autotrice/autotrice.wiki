@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [pr: https://github.com/DanFLewis/cockatrice-commander/pull/299] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 PR-WATCH: merged #317 DESTROYALL-DIES (434539c07); scenarios 18, event_triggers 24, card_effects 272, phase_triggers 18 pass.
 - 2026-12-06 PR-WATCH: merged #315 CMDR-DAMAGE-LOSS (77c45f50c); scenario_runner 16 pass.
 - PR-WATCH 1913-B: merged #304 REANIMATE-LKI (b490a812) without #299's commits; lki 7/7
 - PR-WATCH 1913-B: merged #308 COLORS-AMONG (b7b45f23); eachcolor 7/7, expr 10/10
