@@ -214,6 +214,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 MANA-SUB: PR #254 (81e69e600) GainLife/LoseLife/Draw/DealDamage/PutCounter/Poison/Effect riders on mana abilities run via resolver token, undo reverses; targeted/choice riders stay manual
 - 2026-12-05 MANA-SUB claimed (branch mana-sub): mana_ability.*, server_mana.*
 - 2026-12-05 CHANGE-TARGETS: PR #253 (068e8b651) ChangeTargets runs for a one-target spell (pick new target, undo restores); magnet/random/chooser/unless-cost, multi-target spells and abilities on the stack stay manual
 - Wave 7 planned (cockatrice-plans/wave7-plan.md): start-now VERIFY-S1, VERIFY-S2, TRIG-CTX-a, ACTIVATION-ZONE, LIFE-END, CHOICE-APIS; after 6s: AUDIT-REFRESH, IMPULSE, BLINK, STATIC-SEAM, TRIG-COND, TRIG-CTX-b, RESOLVER-SPLIT, VERIFY-S3; design first: I-009, Phases.
