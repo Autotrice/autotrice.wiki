@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: merged #282 TRIG-COND (rebased; trigger_spec 23, event_triggers 20) as 11a2a4cb2; changes forge_coverage; follow-up: resolution re-check on gate.conditional now unblocked (P10a)
 - PR-WATCH: merged #284 CI-FIX turn_hooks rng + SupportCheck ChosenCard fix as 83939c2a6; Server Tests dispatched run 47676158035 (P10a)
 - BLINK: PR #285 ChangeZone RememberTargets, Origin All, GainControl return/reanimate; zone_effect_test 34 pass
 - LIFE-END already merged (#266). BLINK started (worktree cockatrice-blink), avoiding #279 files.
