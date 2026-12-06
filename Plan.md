@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- SICK-MARKER-FIX: webatrice PR #187 - creature-only marker, moved top-left off P/T
 - RANDOM-FIRST: stopped (Dan) - seat randomize/shufflePlayers already picks first seat at random; 2 local commits unpushed
 - CI-FIX-ISPRESENT: PR #290 - IsPresent is a shared trigger gate since #282; tests now use IsPresent2
 - Tick: CI red on TriggerDamageDone IsPresent (stale after #282); CI-FIX-ISPRESENT started; RANDOM-FIRST resumed
