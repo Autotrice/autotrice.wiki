@@ -27,6 +27,7 @@ This is the shared coordination doc for every Claude session and agent working o
 | Antigravity session | webatrice #28 feat/stack-rework (`C:\Users\Dan\projects\webatrice`) | client stack UI, SharedStackPanel, TurnBar (PR #28 open, verified) | 2026-12-04 |
 | other session | server #10 / webatrice #26 partial-resolve-warning | notice 13, partial-resolve UI | before 2026-12-04 |
 | PR-SWEEP (tasogare-digitalily's session) | review worktree `cockatrice-commander-saga-creature` (review-<n> branches) | reviewing and merging open PRs on both repos in the plan's merge order; pushes only merge-with-base and review fixes to PR branches | 2026-12-05 |
+| combat-ux orchestrator (Opus) and workers | webatrice combat-ux-w1 (`webatrice-combat-ux-w1`), combat-ux-w2 (`webatrice-combat-ux-w2`) | CBX-W1/W2 (plan-combat-ux.md): components/combat/, hooks/useCombatPick.ts | 2026-12-05 |
 
 ## Open PRs (waiting on review/merge)
 
