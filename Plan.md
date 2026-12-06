@@ -86,6 +86,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- I009-STACK: PR https://github.com/DanFLewis/cockatrice-commander/pull/299, tgtzone_stack 9/9, card_effects, forge_coverage, proto OK
 - PHASING: PR https://github.com/DanFLewis/cockatrice-commander/pull/298, phasing_test 11/11, forge_coverage, proto OK
 - LKI-PAID #297 (Remember*). COST-PAID-LKI started on it. Held: ChangeZone RememberLKI until I009-STACK lands.
 - LKI-PAID: PR #297, RememberSacrificed/Discarded; lki_paid 5 + sac/wheels pass; RememberLKI, Sacrificed$ held
