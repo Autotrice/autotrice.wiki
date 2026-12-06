@@ -193,6 +193,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [open] I-009 server: TgtZone$ Stack targets (Sink into Stupor, Venser, Unsubstantiate, Mindbreak Trap, Aven Interrupter, Reprieve, Hullbreaker Horror, Commit // Memory) stay manual: ChangeZone with Origin$ Stack needs spells moved off the stack (to hand, library position, exile) with no resolve of the spell, spell-vs-ability selectors (TargetType$ Spell, inZoneStack), and undo; this needs its own design, not the graveyard path from TGTZONE (#244). Also still manual: Play.TgtZone (Conduit of Worlds, Chandra Acolyte of Flame), Clone.TgtZone (Shifting Woodland), Effect.TgtZone (Hidden Retreat). Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-05 I-008 #243: Dan keeps the 25% library-search refuse threshold and the 5-question reveal-until cap.
 - 2026-12-05 TGTZONE: PR #244 (e61b9adb0) ChangeZone/TargetOnly TgtZone$ Graveyard (any player's graveyard, owner qualifiers, legality rechecked on resolve). Stack part opened as I-009. No client change.
 - 2026-12-05 LIB-UNKNOWN: PR #243 (29227080c) joined/CopyFaceFrom/split deck names resolve (19 of Dan's names, 0 misses left); search/Dig/DigUntil offer unchecked library cards marked instead of refusing (I-008)
 - 2026-12-05 I-006 fixed: client cast gate priced the front face when an MDFC was played as its land face; now honours active_face (land = no cost, no stack) — webatrice #162 (6c28d7319); server combat reads the active face — #242 (0d9184ad6).
