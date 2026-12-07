@@ -78,3 +78,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Suspend | K:Suspend:X (not expanded) | ~5 | #444 | 2026-12-07 |
 | open | Suspend | Last time counter removed outside the upkeep trigger casts nothing (needs CounterRemoved trigger mode) | ? | #444 | 2026-12-07 |
 | open | Suspend | Greater Gargadon suspended gate (no suspended property, no PresentZone Exile) | ~1 | #444 | 2026-12-07 |
+| open | Suspend | Suspend as a special action without the stack (CR 116.2f) | ? | #444 | 2026-12-07 |
