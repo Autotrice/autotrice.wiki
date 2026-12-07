@@ -101,3 +101,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | etbCounter | Convoked$Amount, Count$Compare, ExactManaCostGraveyard, ValidExile ExiledWithSource, PlayerCount*, ThisTurnCast, CheckSVar Mod/OtherRedCast counts and conditions | ~20 | K-TAIL | 2026-12-07 |
 | open | Mana spent at cast | Converge/Adamant/CastTotalManaSpent on a cast moved to the stack without Command_PayCost (spend unknown) | ? | K-TAIL | 2026-12-07 |
 | open | ETBReplacement | etbcopy params (copy_spec owned by #445) | 34 | K-TAIL | 2026-12-07 |
+| open | Class | level-up triggers need a server_trigger_offers trigger | 22 | K-TAIL | 2026-12-07 |
