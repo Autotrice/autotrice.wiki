@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- KW-CREW: PR #411, crew_test 11; crew tapped at resolve (cost-time held); started KW-MORPH
 - KW-CREW: PR https://github.com/DanFLewis/cockatrice-commander/pull/411, crew_test 11 pass, forge_coverage regen
 - KW-PROWESS: PR #410 (prowess 5, card_script 108, trigger_spellcast 9); started KW-PROTECTION
 - KW-PROWESS: PR #410 https://github.com/DanFLewis/cockatrice-commander/pull/410, prowess/card_script/trigger_spellcast/forge_coverage tests pass
