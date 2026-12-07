@@ -281,3 +281,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Valid selectors | ThisTurnEntered (needs a per-card entered-this-turn record) | ~21 | VALID-TAIL | 2026-12-07 |
 | open | Valid selectors | types:ChosenType (Animate Types$ ChosenType type grant) | ~14 | VALID-TAIL | 2026-12-07 |
 | open | Valid selectors | cmcLEX/cmcEQX on ChangeZone targets, Discard/Sacrifice picks, CopySpellAbility, Clone, and X from trigger values | ~14 | VALID-TAIL | 2026-12-07 |
+| open | ChangeZone | DefinedPlayer$ (each player / opponent / triggered player moves their own cards) | ~30 sole | CHANGEZONE-V4 | 2026-12-07 |
