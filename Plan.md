@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- STAPLES-2 PR #469 opened (player Protection from everything, +1); sent to PR-WATCH. Mana-cost Sac deferred to Next.
 - SEEK-MAKECARD PR #467 opened (+23); sent to PR-WATCH.
 - API-SMALL-1 PR #464 (+87) and MANA-QW PR #465 (+14) opened; sent to PR-WATCH.
 - 2026-12-07 PR-WATCH: merged #460 K-TAIL (995af8f9d) after C4834 fix + rebase onto 2bf2031a9 (include conflict); etb 17, pay_cost 18, foretell 15, card_script 111, coverage 1 pass, skips clean without Forge.
