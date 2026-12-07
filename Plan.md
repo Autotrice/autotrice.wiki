@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- TOKEN-ATTACHED #515 handed to PR-WATCH (head 6287296fd, +157 all-automated faces vs doc base; AttachedTo blocker cleared)
 - - 2026-12-07 PR-WATCH: merged #511 CHANGEZONE-V4 (24edca232), clean, no build; forge_coverage 21500->21541.
 - started TRIGGER-MODES-4 and GAINCONTROL-DURATION (round 3 brief wave9-cand3c-brief.md)
 - CHARM-CHOICE-TAIL #514 handed to PR-WATCH (head d9eca3b87, +177 faces: ChoiceRestriction, Produced Chosen)
