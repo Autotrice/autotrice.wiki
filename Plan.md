@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- THIS-TURN-ENTERED #519 handed to PR-WATCH (head ab3e94ff7, +50 faces, per-turn entered record in TurnHistory)
 - COMBAT-STATICS #518 handed to PR-WATCH (head c85cc85f4 incl. clang-format, +34 faces, Pump evasion keywords; block-count/damage statics manual)
 - PR-WATCH R516: merged #516 CHANGEZONE-V5 as 6c1d9c766 (restacked after #512, APNAP chooser-order fix 986b20fbe)
 - GAINCONTROL-DURATION #517 handed to PR-WATCH (head 7b3bb8b2d incl. clang-format, +24 faces, until-source/timed control return)
