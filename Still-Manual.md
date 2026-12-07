@@ -285,3 +285,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | TargetsWithDefinedController$ (targets restricted to a triggered player's graveyard) | ~24 sole | CHANGEZONE-V4 | 2026-12-07 |
 | open | ChangeZone | Shuffle$ True with no target or Defined (Cerulean Sphinx), from a hand, or Credit Voucher/See Beyond shapes; WithCountersType shapes, ConditionCheckSVar, Mandatory leftovers | ~3 sole + coupled | CHANGEZONE-V4 | 2026-12-07 |
 | open | Charm | ChoiceRestriction when every mode is already barred (refuses: no legal choice of modes) and the cast-time modes path ignores ChoiceRestriction | ? | CHARM-CHOICE-TAIL | 2026-12-07 |
+| open | Mana | Produced$ Chosen on DB$ Mana riders/triggers and bonus-path chosen mana (grant:Mana.chosen); chosen colour not set means tap by hand | ? | CHARM-CHOICE-TAIL | 2026-12-07 |
