@@ -105,6 +105,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PANHARMONICON: PR #372, any/dying/attacks/drawn forms, sole blocker 21->9, event_triggers+card_script tests pass
 - FLASH-TIMING: PR #371 ready, cast_restrict_test 14 pass, coverage +27 fully automated
 - OPT-ATTACK-COST: PR https://github.com/DanFLewis/cockatrice-commander/pull/368 ready; 5/5 tests; row 23 -> 0
 - ALTCOST-SVAR: PR https://github.com/DanFLewis/cockatrice-commander/pull/370, static_condition+alt_cost tests pass, +10 faces
