@@ -284,3 +284,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | DefinedPlayer$ (each player / opponent / triggered player moves their own cards) | ~30 sole | CHANGEZONE-V4 | 2026-12-07 |
 | open | ChangeZone | TargetsWithDefinedController$ (targets restricted to a triggered player's graveyard) | ~24 sole | CHANGEZONE-V4 | 2026-12-07 |
 | open | ChangeZone | Shuffle$ True with no target or Defined (Cerulean Sphinx), from a hand, or Credit Voucher/See Beyond shapes; WithCountersType shapes, ConditionCheckSVar, Mandatory leftovers | ~3 sole + coupled | CHANGEZONE-V4 | 2026-12-07 |
+| open | Charm | ChoiceRestriction when every mode is already barred (refuses: no legal choice of modes) and the cast-time modes path ignores ChoiceRestriction | ? | CHARM-CHOICE-TAIL | 2026-12-07 |
