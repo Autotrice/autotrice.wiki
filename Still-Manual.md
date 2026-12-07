@@ -15,7 +15,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Madness | madness cast from exile does not fire whenever-you-cast triggers | ? | KW-MADNESS | 2026-12-07 |
 | open | Cumulative upkeep | non-mana upkeep costs (PayLife, Discard) are paid by hand | ? | PR #422 | 2026-12-07 |
 | open | Cumulative upkeep | upkeep costs with variables or other payers are paid by hand | ? | PR #422 | 2026-12-07 |
-| open | SpellCast triggers | a spell cast from exile (cascade) does not offer its own cast trigger | ? | PR #421 | 2026-12-07 |
+| open | SpellCast triggers | a spell cast from exile (cascade, discover, or Adventure exile) does not offer its own cast trigger | ? | PR #209, #319, #421 | 2026-12-07 |
 | done #450 | Station | Station N threshold abilities (becomes a creature, set P/T) are applied by hand | ? | KW-STATION | 2026-12-07 |
 | open | Enters as a copy | ChoiceZone and graveyard copies are chosen and applied by hand | ~10 | PR #416 | 2026-12-07 |
 | open | Enters as a copy | copy exceptions AddTriggers/AddAbilities/AddSVars/NewName/NonLegendary by hand | ? | PR #416 | 2026-12-07 |
@@ -27,7 +27,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Generic choice | AtRandom choices are rolled and applied by hand | ? | PR #395 | 2026-12-07 |
 | open | Loyalty cost | X loyalty costs (SubCounter X) are paid by hand | ? | PR #385 | 2026-12-07 |
 | open | Optional cost | optional pay-life casting cost (OptionalCost) is paid by hand | ? | PR #379 | 2026-12-07 |
-| open | Phasing | PhaseIn/Phasing keyword activation and effect-created phase statics by hand | ? | PR #298 | 2026-12-07 |
+| open | Phasing | PhaseIn/Phasing keyword activation, effect-created phase statics, and clearing/filtering targeting arrows and stored pointers (Imprinted/ChosenCard/Remembered) to phased-out permanents by hand | ? | PR #298 | 2026-12-07 |
 | open | Copy spell | choosing new targets for a copy: redraw its arrows by hand | ? | PR #236 | 2026-12-07 |
 | open | Gift | GiftAbility chains with targets are resolved by hand | ? | PR #347 | 2026-12-07 |
 | open | Ward | Ward with a non-mana cost, and Ward against abilities, is paid by hand | ? | PR #149 | 2026-12-07 |
@@ -42,9 +42,9 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Replacement damage | prevent-half, all-but-1 and X-amount damage shields are applied by hand | ? | PR #405 | 2026-12-07 |
 | open | Player counters | rad counters and targeted-player PutCounter are added by hand | ? | PR #378 | 2026-12-07 |
 | open | Alternative cost | tapXType and ManaRestriction alternative costs are paid by hand | ? | PR #208 | 2026-12-07 |
-| open | Mana abilities | mana abilities with tapXType or discard costs are paid by hand | ? | PR #152 | 2026-12-07 |
+| open | Mana abilities | mana abilities with tapXType, discard, or NeedsChoice mana costs are paid by hand | ? | PR #152 | 2026-12-07 |
 | open | Monstrous | Adapt and BecomeRenowned trigger modes are offered by hand | ? | PR #228 | 2026-12-07 |
-| open | Kicker | two-cost Kicker lines (Kicker:1:G) are paid and tracked by hand | ? | PR #150 | 2026-12-07 |
+| open | Kicker | two-cost Kicker lines (Kicker:1:G) are paid and tracked by hand; Buyback on spell copies or redirected spells stays manual | ? | PR #150 | 2026-12-07 |
 | open | TgtZone | Play.TgtZone, Clone.TgtZone and Effect.TgtZone shapes are moved by hand | ? | I-009 | 2026-12-07 |
 | done #444 | Suspend | Upkeep trigger from exile (TriggerZones$ Exile watchers) | ? | KW-SUSPEND | 2026-12-07 |
 | done #444 | Suspend | RemoveCounter on a card in exile | ? | KW-SUSPEND | 2026-12-07 |
@@ -99,7 +99,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Enters tapped | Behold unless-cost (enters tapped unless you behold a card): Theorist's Sanctum | ~1 | REPLACE-QW | 2026-12-07 |
 | open | Counters | finality counter: a creature with one that would die is not exiled instead (returned-with-finality cards place the counter only) | ? | CHANGEZONE-V2 | 2026-12-07 |
 | open | etbCounter | Convoked$Amount, Count$Compare, ExactManaCostGraveyard, ValidExile ExiledWithSource, PlayerCount*, ThisTurnCast, CheckSVar Mod/OtherRedCast counts and conditions | ~20 | K-TAIL | 2026-12-07 |
-| open | Mana spent at cast | Converge/Adamant/CastTotalManaSpent on a cast moved to the stack without Command_PayCost (spend unknown) | ? | K-TAIL | 2026-12-07 |
+| open | Mana spent at cast | Converge/Adamant/CastTotalManaSpent, Count$xPaid, and Kicked/Multikicker counts on casts moved to stack without Command_PayCost (spend/kicks unknown) | ? | PR #146, #150, #202, #212, K-TAIL | 2026-12-07 |
 | open | ETBReplacement | etbcopy params (copy_spec owned by #445) | 34 | K-TAIL | 2026-12-07 |
 | open | Class | level-up triggers need a server_trigger_offers trigger | 22 | K-TAIL | 2026-12-07 |
 | open | Equip | Equip:N:Flavor Name lines read as a selector | 7 | K-TAIL | 2026-12-07 |
@@ -115,7 +115,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Foretell | {2} foretell payment when the pool can pay it more than one way (pay by hand; advisory notice) | ? | #458 | 2026-12-07 |
 | open | Foretell | {2} foretell payment while a foretelling cost changer is out (Ranar, Cosmos Charger, Niko Defies Destiny; pay by hand) | ~3 | #458 | 2026-12-07 |
 | open | Partner with | Partner with ETB tutor (target player may search for the named partner) is not automated and coverage gives no blocker for it: Pir, Imaginative Rascal and other Partner-with pairs | ~52 | REPLACE-QW-2 | 2026-12-07 |
-| open | Counter replacements | One-more/double counter lines are not applied to proliferate or to -1/-1 and poison counters from infect/wither damage (only PutCounter, ETB counters, PW loyalty, devour, explore, multiply) | ? | REPLACE-QW-2 | 2026-12-07 |
+| open | Counter replacements | One-more/double counter lines are not applied to proliferate, -1/-1 and poison counters from infect/wither damage, PW loyalty-cost (+N) counters, or Saga lore counters (only PutCounter, ETB counters, starting PW loyalty, devour, explore, multiply) | ? | PR #237, REPLACE-QW-2 | 2026-12-07 |
 | open | Mana | TapsForMana reflected bonus when the tap produced 2+ kinds of mana (player picks) | ? | MANA-QW | 2026-12-07 |
 | open | Triggers | Werewolf last-turn spell count ignores spells cast from graveyard/exile | ? | TRIGGER-GATES-2 | 2026-12-07 |
 | open | Player protection | A player with protection from everything can't be enchanted, and the Pump isn't blocked by it for other actors; targeting a protected player by an opponent's spell isn't refused (only damage is prevented) | ~12 | STAPLES-2 | 2026-12-07 |
@@ -158,7 +158,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Vote | Vote Defined$ other than Player; extra-vote statics (Tivadar-style) | ~9 | MINIGAMES | 2026-12-07 |
 | open | Repeat | conditional repeats (RepeatCheckSVar/RepeatPresent/RepeatOptional/RepeatDefined) re-measure the board after each pass | ~40 | ALTER-REPEAT | 2026-12-07 |
 | open | Repeat | a Repeat link with its own targets, or a count from trigger values (TriggerCount) | ~8 | ALTER-REPEAT | 2026-12-07 |
-| open | AlterAttribute | Suspected/Saddled/Prepared/Commander/Plotted attribute flags not started | ~36 | ALTER-REPEAT | 2026-12-07 |
+| done #487 | AlterAttribute | Suspected/Saddled/Prepared/Commander/Plotted attribute flags not started (split into #487 rows) | ~36 | ALTER-REPEAT | 2026-12-07 |
 | open | Divided counters | PutCounter divided via Choices$/ChoiceAmount (no targets), RemovePhase$, and X-sized DividedAsYouChoose on other APIs (PreventDamage, DealDamage expr) | ~35 | FIGHT-DIVIDED | 2026-12-07 |
 | open | Fight | Defined$ ParentTarget with no earlier targeted link is not detected by the audit (the resolve refuses it at play time); TriggeredTarget forms unchanged | ? | FIGHT-DIVIDED | 2026-12-07 |
 | open | Reveal/Look | Reveal (cards from hand: RevealValid/RevealDefined/AnyNumber/Random) is not automated | 23 | REVEAL-LOOK | 2026-12-07 |
@@ -218,9 +218,52 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Crew | Mode$ Crewed triggers ("whenever this crews a Vehicle") do not fire (only Taps fires) and unknown-power (*) creatures cannot crew | ~7 | PR #427 | 2026-12-07 |
 | open | SetPower | two SetPower/SetToughness statics setting the same side to different numbers make P/T uncertain/manual (no timestamp order) | ? | PR #450 | 2026-12-07 |
 | open | Replacement | Command-zone damage replacement lines, Hellbent/Chosen/Remembered conditions, and ReplaceToken \| Type$ AddToken lines (Academy Manufactor, Chatterfang) stay manual | ~37 | PR #405 | 2026-12-07 |
-| open | Copy spell | copies of permanent spells on the stack resolve onto the battlefield by hand | ? | PR #236 | 2026-12-07 |
+| open | Copy spell | copies of permanent spells on the stack resolve onto the battlefield by hand, and copying a face-down spell on the stack is refused | ? | PR #236 | 2026-12-07 |
 | open | Enters as a copy | SetColor, IntoPlayTapped, Duration, SubAbility, RememberCloneOrigin, computed SetPower (X), Defined/CloneTarget stay manual, and added keywords are not seen by targeting/SBA | ~19 | PR #416 | 2026-12-07 |
 | open | Attach | DB$ Attach with multiple/computed TargetMax$ (e.g. Armory Automaton) and Object$ + Defined$ together on Choices$ stay manual | ~2 | PR #493 / #499 | 2026-12-07 |
-| open | Planeswalker | damage to planeswalkers (loyalty loss) and 0-loyalty graveyard SBA stay manual | ? | PR #204 | 2026-12-07 |
+| open | Planeswalker | combat damage to planeswalkers and 0-loyalty graveyard SBA stay manual (DealDamage/DamageAll removes loyalty/defense only with 1 counter kind) | ? | PR #15, #45, #204 | 2026-12-07 |
 | open | Modal spells | SpellCast triggers fire before cast-time Charm mode prompt completes, and modes-at-cast only probes single-SP Charm spells | ? | PR #383 | 2026-12-07 |
 | open | ChangeZone | WithCounters on Defined$/Remembered returns, comma type lists (Perennation), and X amounts stay manual | ~5 | PR #455 | 2026-12-07 |
+| open | Combat | combat damage with Toxic or a commander with Infect is refused (deal by hand) | ~48 | PR #45 | 2026-12-07 |
+| open | Combat | combat damage to Battles (defense counter loss) stays manual (adjust by hand) | ~37 | PR #45, #97 | 2026-12-07 |
+| open | Fight / Damage | Fight, DealDamage, DamageAll, and RepeatCards (DamageSource$) refuse when a fighter or source has printed Lifelink, Infect, Wither, or Deathtouch | ~25+ | PR #15, #95, #219, #332, #346 | 2026-12-07 |
+| open | Fight | Fight damage does not fire Mode$ DamageDone / DamageDoneOnce triggers, and FightHandler refuses when either fighter has a damage prevention shield | ? | PR #107, #124 | 2026-12-07 |
+| open | Damage | DamageSource$ TriggeredCard refuses if the entering permanent left the battlefield, Targeted/ParentTarget refuse if earlier link had >1 target, and RepeatCards Remembered skips ValidSource$ prevention | ? | PR #219, #332, #346 | 2026-12-07 |
+| open | Replacements | GraveyardRedirect (Rest in Peace, Leyline of the Void) is bypassed by Mill, Counter, and manual moves | ? | PR #98 | 2026-12-07 |
+| open | ETB triggers | non-token cards put onto the battlefield by an effect (ChangeZone, ChangeZoneAll, Dig, DigUntil, library search) offer no ChangesZone ETB triggers (exilelinks::returnOrphaned excepted) | ? | PR #9, #110, #224 | 2026-12-07 |
+| open | Token ETB | tokens created by an effect (Token, Investigate, CopyPermanent) do not run applyEnterReplacements (no etbCounter or enters-tapped replacements beyond TokenTapped$) | ? | PR #224 | 2026-12-07 |
+| open | Triggers | GainLife / lifelink, Tap / TapAll, and SacrificeAll effects do not fire LifeGained, Taps, or Sacrificed triggers | ? | PR #104, #194 | 2026-12-07 |
+| open | SpellCast triggers | SpellCast triggers do not fire for casts from graveyard or library, spell copies, or face-down casts | ? | PR #93 | 2026-12-07 |
+| open | ChangeZone | putting Planeswalkers, Battles, face-down/copy cards, or unscripted cards onto the battlefield via effects refuses (resolve by hand) | ? | PR #94, #100, #109, #204 | 2026-12-07 |
+| open | ChangeZone | Origin$ Stack refuses graveyard casts (Flashback/Escape), commanders to non-exile, and face-down spells; CounterSpell undo does not redraw targeting arrows | ? | PR #299 | 2026-12-07 |
+| open | GainControl | GainControl refuses stealing an attached permanent (e.g. an attached Equipment or Aura) | ~73 | PR #102 | 2026-12-07 |
+| open | ValidSelector | .blocking in ValidTgts$/ValidCards$ evaluates to Unknown outside combat-trigger events and refuses at resolve | ~185 | PR #37 | 2026-12-07 |
+| open | SBA | +1/+1 and -1/-1 counter annihilation (CR 704.5q) is skipped; Legend rule, unattached Auras, and finished Sagas emit advisory notices only (never auto-moved) | ? | PR #58, #83, #103, #198 | 2026-12-07 |
+| open | Saga DFC | double-faced Saga final-chapter exile-and-return transformed stays manual on Saga triggers, and effect Transformed$ True refuses stolen Sagas (owner != caster), copies/face-down cards, or back faces needing counters/hosts | ~42 | PR #117, #140 | 2026-12-07 |
+| open | Mana abilities | AB$ Mana abilities with RestrictValid$ (mana.restricted) add unrestricted pool mana with an advisory flag only | ~177 | PR #39, #141, #152 | 2026-12-07 |
+| open | Mana | TapForMana refuses whenever a Blood Moon-style land-type-overwriting or ManaConvert static is on the battlefield (tap lands by hand) | ? | PR #39 | 2026-12-07 |
+| open | PayCost | Command_PayCost returns Unsupported for Phyrexian, snow, and twobrid mana shards (and ReduceCost leaves non-generic/colored shards unchanged) | ~60 | PR #36, #61, #79 | 2026-12-07 |
+| open | Granted keywords | Mode$ Continuous \| AddKeyword$ (and Effect \| AddKeyword$) grants of Riot, Myriad, Undying, Persist, Dethrone, Evolve, Training, Mentor, Battle cry, Cascade, Exalted, Prowess, Melee, Hexproof, Shroud, Ward:N, Flash, and Convoke are display-only | ~17+ | PR #142, #339 | 2026-12-07 |
+| open | Granted abilities | Command_PayCost auto-payer skips mana abilities granted by AddAbility$ statics (tap via Command_TapForMana or by hand) | ~96 | PR #301 | 2026-12-07 |
+| open | ChangeTargets | redirecting an activated/triggered ability on the stack (TargetType$ Activated/Triggered/SpellAbility), a multi-target spell, or a face-down spell refuses at resolve time | ~15 | PR #253 | 2026-12-07 |
+| open | Amass | Amass refuses at resolve when a token doubler/tripler creates >1 Army, an Army token was planned earlier in the resolve, or a type-changing static is out | ? | PR #252, #313 | 2026-12-07 |
+| open | Discard | Mode$ RevealYouChoose shows the target's hand only to the caster privately without revealing or logging it to the table | ~82 | PR #267 | 2026-12-07 |
+| open | Designations | BecomeMonarch and TakeInitiative refuse when commander_rules is off | ~83 | PR #22 | 2026-12-07 |
+| open | ChooseType / ChooseColor | SP$ ChooseType and SP$ ChooseColor on instants and sorceries refuse at resolve (require permanent source) | ~47 | PR #113 | 2026-12-07 |
+| open | LibraryLook | Scry, Surveil, and Dig after Draw or Mill in the same chain skip at execute time when library order changed | ? | PR #91 | 2026-12-07 |
+| open | SetState | SetState (Transform / Flip) refuses token copies and face-down permanents at resolve | ? | PR #92 | 2026-12-07 |
+| open | Escape | Escape casts via Command_PayCost charge only the mana cost; exiling the other graveyard cards stays manual | ~32 | PR #131 | 2026-12-07 |
+| open | Unearth | Unearth activation has no undo (Command_UndoMana fails off stack and no ResolveRecord is pushed) | ? | PR #131 | 2026-12-07 |
+| open | Adventure | casting the permanent half of an Adventure card from exile (On an adventure) stays manual | ? | PR #209 | 2026-12-07 |
+| open | Fuse | split cards with K:Fuse resolve only one chosen face (active_face); fusing both halves is manual | ? | PR #209 | 2026-12-07 |
+| open | Unless costs | mana UnlessCost$ prompts needing a colour choice or with a short pool deduct nothing and leave payment by hand | ? | PR #134 | 2026-12-07 |
+| open | CopyPermanent / Clone | CopyPermanent, Clone, and ETB-copy (offerEnterCopies) refuse to copy tokens, copies, face-down permanents, or alternate-face permanents | ? | PR #122, #135 | 2026-12-07 |
+| open | ETB prompts | a second ETB-copy, ETB-choose, ETB-devour, shockland, or reveal-land entering in one command (or while a prompt is open) refuses and stays manual | ? | PR #135, #145, #162, #229 | 2026-12-07 |
+| open | Valid targets query | QueryValidTargets refuses multi-link targeted spells even when resolving them is automated | ? | PR #158 | 2026-12-07 |
+| open | Alternative cost | S:Mode$ AlternativeCost cannot be paid for casts from a graveyard | ? | PR #220 | 2026-12-07 |
+| open | Type-changing statics | card-type-granting continuous statics (AddType$ Creature / Land ...) force board-wide type tests (SBA, mana, triggers, search) to return Unknown and are not sent to clients | ? | PR #173 | 2026-12-07 |
+| open | Counters | counters planned by CounterDefinedHandler (Adapt, Monstrosity, Choices$, comma lists) are unseen by same-resolve Count$CardCounters, and CounterPick ignores unnamed plain counters | ? | PR #121, #231 | 2026-12-07 |
+| open | Undo | Command_UndoResolve always refuses undoing a resolve containing a library search or DB$ Shuffle, and TurnHistory undo only works on the same turn | ? | PR #125, #182, #207 | 2026-12-07 |
+| open | Auto-pass steps | a draw step held back by a trigger never auto-advances to Main 1 after resolving; defender leaving mid-combat, no-attacker combat, and effect draws stay manual | ? | PR #213, #226 | 2026-12-07 |
+| open | Manual-move triggers | hand-to-graveyard drags, hand-size cleanup, manual tap changes, and turning permanents face down fire no Discarded, Sacrificed, TapsForMana, or flip triggers | ? | PR #127, #194 | 2026-12-07 |
+| open | Scale / History caps | DigUntil (60 cards), Token/CopyPermanent (100 tokens), AnimateAll/TapAll/UntapAll (200 permanents), and TurnHistory (200 entries) refuse or turn Unknown above their per-resolve/turn cap | ? | PR #73, #128, #133, #137, #160 | 2026-12-07 |
