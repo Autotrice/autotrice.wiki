@@ -85,3 +85,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Copy/Populate | populate when a creature token you control is scriptless, face down, in another face or a copy with exceptions (whole populate stays manual) | ? | POPULATE | 2026-12-07 |
 | open | ChangeZoneAll | targeted player with a battlefield origin (River's Rebuke, Hurkyl's Recall) | ~10 | STAPLES-1 | 2026-12-07 |
 | open | ChangeZoneAll | optional player target (TargetMin 0) or library destination (Endurance); card targets | ~15 | STAPLES-1 | 2026-12-07 |
+| open | Delayed triggers | DelayedTrigger on an A: line (AB$/SP$ DelayedTrigger, e.g. Graceful Reprieve, Adarkar Valkyrie): delayed:ability-line | ~30 | DELAYED-TRIGGER | 2026-12-07 |
