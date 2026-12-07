@@ -91,6 +91,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- CI-BASELINE-SERVER: #367 verified locally (30/30, exit 0); ready for Dan to merge first
 - Slice briefs now require recycle-worktree.sh for worktrees and build-slot.sh / web-slot.sh for every build and test run (rule 14)
 - Dan: CI baselines top priority. Started CI-BASELINE-SERVER (4 SQLite segfaults, run 47723557647) and CI-BASELINE-WEB (8 integration fails, run 47722823758)
 - TRIG-DAMAGE-ONCE: PR opened, DamageDealtOnce blocker 40->0 faces; trigger_damage_done/damage_dealt_once/damage_done_offers tests pass
