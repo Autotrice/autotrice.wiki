@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PLAN-NEXT-3 wrote wave9-next-candidates-2.md (8 ranked). Started MANIFEST-FAMILY, ALTER-REPEAT, PUMP-PARAMS, COMBAT-REQS, MINIGAMES; REVEAL-LOOK waits on DIG/MAYLOOKAT, TRIGGER-MODES-4 on #461/#466, DAMAGE-PARAMS on #464/#470
 - PR-WATCH: #471 GAP-GUARD-ZERO squash d469aaa3d; rebased clean, gap_guard_test 5/5 from 2 dirs, nothing new flagged
 - 2026-12-07 PR-WATCH: #472 EXPR-AMOUNTS-3 clean rebase, no fixes, merged 1da3cf845
 - PR-WATCH: merged #457 LKI-TRIGGERED (d3076bf6f) after clean replay on 995af8f9d; retested 4 targets both Forge modes, all green; #456 still open
