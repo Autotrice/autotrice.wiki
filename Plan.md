@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: merged #453 BOLSTER as 513649e44 (clean squash replay onto 29e35e9d6, review clean, no build)
 - BOLSTER #453 open (e0fd42183), +19 faces, counter_defined_test 23/23; sent to PR-WATCH
 - - 2026-12-07 PR-WATCH: merged #452 DELAYED-TRIGGER (29e35e9d6); clean squash replay on 5a3695a7d, no fixes, no rebuild; #448 open, will rebase over the server_morph allowlist line.
 - DELAYED-TRIGGER #452 open (149b6b6a9), +11 faces, delayed_trigger_test 12/12, gap_guard allowlist for #439; sent to PR-WATCH
