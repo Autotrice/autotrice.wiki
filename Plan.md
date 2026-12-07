@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-07 PR-WATCH: #507 TRIGGER-VALID-SADDLE merged 9ab801dcd (clean review, compile check only)
 - API-SMALL-2 #508 handed to PR-WATCH (Learn, EachDamage, RemoveFromCombat; +44 faces; head 5ae29a24e)
 - 2026-12-07 PR-WATCH: #505 CONT-GRANTS-3 held: live loop-session claim; NEEDS-CHANGE: a later Control Magic leaving doesn't hand control back to an earlier one still attached (CR 613.7)
 - #507 TRIGGER-VALID-SADDLE to PR-WATCH (+39; K:Saddle synthetic, IsSaddled/wasCastByYou)
