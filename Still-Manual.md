@@ -157,3 +157,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Vote | Secretly$ / VoteCard / player votes | ~9 | MINIGAMES | 2026-12-07 |
 | open | Vote | Vote Defined$ other than Player; extra-vote statics (Tivadar-style) | ~9 | MINIGAMES | 2026-12-07 |
 | open | Repeat | conditional repeats (RepeatCheckSVar/RepeatPresent/RepeatOptional/RepeatDefined) re-measure the board after each pass | ~40 | ALTER-REPEAT | 2026-12-07 |
+| open | Repeat | a Repeat link with its own targets, or a count from trigger values (TriggerCount) | ~8 | ALTER-REPEAT | 2026-12-07 |
