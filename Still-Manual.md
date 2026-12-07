@@ -300,3 +300,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | GainControl | NewController$ naming Triggered* players, TargetedController, Player.withMostLife, NextPlayerToYourRight (only You, ParentTarget, TargetedPlayer, ChosenPlayer are read) | ~20 | GAINCONTROL-DURATION | 2026-12-07 |
 | open | GainControl | An until-source steal of a permanent already under another timed or until-source steal, or a timed steal of one already stolen until its source leaves | ? | GAINCONTROL-DURATION | 2026-12-07 |
 | open | GainControl | GainControl from a spell whose duration is tied to another permanent (no source permanent to follow) | ? | GAINCONTROL-DURATION | 2026-12-07 |
+| open | Valid selectors | Card.ThisTurnEnteredYourHand (entered the zone this turn, in its owner's hand) trigger-valid form stays manual | 1 | THIS-TURN-ENTERED | 2026-12-07 |
