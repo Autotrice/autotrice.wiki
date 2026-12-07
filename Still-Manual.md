@@ -180,3 +180,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | CantBlockBy | CheckSVar this-turn counts (spells cast, cards drawn), Threshold/Blessing, tapped/damage/counter selfs, Land.Snow and +Land DefenderCtrl shapes | ~21 | #490 | 2026-12-07 |
 | open | Attach | Attach with a chosen host or Aura (Choices$/ChoiceTitle$/Chooser$/Optional$ pick prompt) | ~22 | ATTACH-PARAMS | 2026-12-07 |
 | open | Attach | Move$ True re-attach of an existing Aura or Equipment (needs Choices$ prompt) | ~6 | ATTACH-PARAMS | 2026-12-07 |
+| open | Attach | RememberAttached$ and Object$ forms other than Self/Targeted/ParentTarget | ~10 | ATTACH-PARAMS | 2026-12-07 |
