@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 Disk: slice configures use COCKATRICE_DEBUG_INFO_LEVEL=0 (build-slot.sh), reuse pool 5, auto-prune below 80 GB free; PCH-SHARE slice started
 - SPELLCAST-SELF: PR #421, spell_cast_triggers_test 20/20; own cast trigger offered from stack
 - PR-WATCH CI2: #420 merged (ee86655ca), card_effects_test token-row expectations updated to #381 grid rows; Server Tests dispatched run 47759609897
 - 2026-12-07 PR-WATCH: N1 done (#417,#415,#416 merged); post-merge Server Tests cancelled by newer pushes, next completed run is the check
