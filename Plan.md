@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 PR-WATCH 0420-V: base regression from #381 TOKEN-PLACEMENT: card_effects_test TokenEffectsTest x2 expect token getY()==2, get 0
 - 2026-12-06 PR-WATCH 0420-V: merged #401 925ed754f, #395 GENERIC-CHOICE 90dae685e, #396 VALID-PLAYER d00957381, #399 TRIGGER-PARAMS-REST 71962f320, #398 DICE-AND-COINS 01df79ecf
 - KW-STATION: PR #418 (stacked on #411), station ability only; thresholds manual. station_test 8, crew_test 11 pass
 - 2026-12-07 PR-WATCH 0420-U: #400 CI PlayerCounters test merged 631db0025 (card_effects_test 287/287 with cardsfolder, 278+9 skipped without).
