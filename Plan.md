@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- EXPR-AMOUNTS: PR #380, +38 faces auto, +56 abilities; expr_eval/card_script/card_effects pass; includes #363
 - DEFILER-CAST-TRIGGER: PR https://github.com/DanFLewis/cockatrice-commander/pull/379, spell_cast_triggers/valid_selector/trigger_spellcast pass
 - SCRY-SURVEIL-BUTTONS: web#228 Move to bottom/graveyard + Leave on top, 33/33 vitest
 - SCRY-SURVEIL-BUTTONS: PR https://github.com/DanFLewis/webatrice/pull/228, vitest ServerPromptDialog 33 pass
