@@ -47,3 +47,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Kicker | two-cost Kicker lines (Kicker:1:G) are paid and tracked by hand | ? | PR #150 | 2026-12-07 |
 | open | TgtZone | Play.TgtZone, Clone.TgtZone and Effect.TgtZone shapes are moved by hand | ? | I-009 | 2026-12-07 |
 | open | Suspend | Upkeep trigger from exile (TriggerZones$ Exile watchers) | ? | KW-SUSPEND | 2026-12-07 |
+| open | Suspend | RemoveCounter on a card in exile | ? | KW-SUSPEND | 2026-12-07 |
