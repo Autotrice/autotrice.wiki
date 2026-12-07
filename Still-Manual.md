@@ -133,3 +133,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | AddPhase | extra combat/main phases stay manual | 11 | EXTRA-TURNS | 2026-12-07 |
 | open | SkipPhase | skipped phases stay manual | 11 | EXTRA-TURNS | 2026-12-07 |
 | open | ExtraTurnDelayedTrigger$ | delayed extra-turn triggers stay manual | few | EXTRA-TURNS | 2026-12-07 |
+| open | SkipUntap$ | skip-untap stays manual | few | EXTRA-TURNS | 2026-12-07 |
