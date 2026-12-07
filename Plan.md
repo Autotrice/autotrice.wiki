@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- EFFECT-DRAW-EVENTS: PR https://github.com/DanFLewis/cockatrice-commander/pull/392, event_triggers_test 38 pass (stacked on #382)
 - CANT-BLOCK-BY: PR https://github.com/DanFLewis/cockatrice-commander/pull/391, combat_restriction(s)_test pass, blocked faces 35->20
 - Realign (Dan 2026-12-06): free slots follow Plan order; started COV-REGEN9 (+COV-KW-FIX) and PUMP-HIDDEN-KW
 - LOYALTY-COST: #385 now refuses insufficient loyalty, activate_ability_test 26/26
