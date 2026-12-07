@@ -14,3 +14,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Madness | a second madness card in one discard goes to the graveyard (one question at a time) | ? | KW-MADNESS | 2026-12-07 |
 | open | Madness | madness cast from exile does not fire whenever-you-cast triggers | ? | KW-MADNESS | 2026-12-07 |
 | open | Cumulative upkeep | non-mana upkeep costs (PayLife, Discard) are paid by hand | ? | PR #422 | 2026-12-07 |
+| open | Cumulative upkeep | upkeep costs with variables or other payers are paid by hand | ? | PR #422 | 2026-12-07 |
