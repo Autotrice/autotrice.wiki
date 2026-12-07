@@ -308,3 +308,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Combat | HIDDEN must-be-blocked / all creatures able to block lure keywords from Pump | ~21 | COMBAT-STATICS | 2026-12-07 |
 | open | Combat | Fear/Intimidate/Skulk/Shadow/Horsemanship blocks are only flagged, not checked | ? | COMBAT-STATICS | 2026-12-07 |
 | open | Earthbend | animate land + counters + return-tapped delayed trigger (api:Earthbend) | 24 | API-SMALL-3 | 2026-12-07 |
+| open | AddPhase | extra combat/main phases (api:AddPhase) need turn-structure hooks | 13 | API-SMALL-3 | 2026-12-07 |
