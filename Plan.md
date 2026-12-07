@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PRW 0420-X: KW batch merged: #412 5caf272c7, #409 4c066813e, #413 aa61a2297, #408 dc25df903, #410 b9cd5b749, #411 863bb5070, #414 97d52f7db (Protection unreadable-line fix). Coverage doc left to COV-REGEN9.
 - 2026-12-07 PR-WATCH: #422 KW-CUMULATIVE-UPKEEP merged 327388f4c (rebased, dropped duplicate KW-PROWESS block; cumulative_upkeep 10, unless_pays 22, forge_coverage ok)
 - 2026-12-07 Disk: release-worktree.sh (PR-WATCH calls it at release) keeps the pool at 5 and deletes extras on the spot; prune-worktrees.sh is the backstop only. Pruned 10 surplus, C: 260 GB free. #422 KW-CUMULATIVE-UPKEEP open
 - 2026-12-07 PR-WATCH N3: #419 VALID-SELECTOR-EXT merged 6848f81d7 (fix: ChangeZoneAll resolver reads X for cmcLEX; coverage doc left to COV-REGEN)
