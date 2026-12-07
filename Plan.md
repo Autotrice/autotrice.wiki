@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #451 REPLACE-QW merged (0d5e6b2d2); clang-format fix, tests green; Pir coverage gain not reproduced
 - PR-WATCH: webatrice #239 merged (62cae25f3), vendor/cockatrice bumped to 5a3695a7d (pay_cost proto, typecheck+1243 sockatrice+846 datatrice tests green)
 - 2026-12-07 PR-WATCH: merged #453 BOLSTER as 513649e44 (clean squash replay onto 29e35e9d6, review clean, no build)
 - BOLSTER #453 open (e0fd42183), +19 faces, counter_defined_test 23/23; sent to PR-WATCH
