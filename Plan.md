@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- TRIGGER-MODES-4 #520 handed to PR-WATCH (head 8f0750b11, +43 faces, UnlockDoor + Room door state proto field 45, AttackersDeclaredOneTarget); TRIGGER-MODES-5 started stacked on #520
 - 2026-12-07 WAVE10-PLAN (Dan): Planned Wave 10 (15 PRs across silent Still-Manual fixes, submitted Commander staples, coupled multi-blocker bundles & Webatrice parity; 9 combined + 6 kept separate; 7 parallel-safe alongside Round 4) in wave10-plan.md.
 - Round 5 started: REPLACE-MOVED-2, TOKEN-TAIL, BRANCH-SUBABILITY, CHANGEZONE-V6 (#512-#516 merged, unblocked)
 - THIS-TURN-ENTERED #519 handed to PR-WATCH (head ab3e94ff7, +50 faces, per-turn entered record in TurnHistory)
