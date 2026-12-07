@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- KW-ETBCOUNTER: #413 real-card tests added (14/14); started KW-CUMULATIVE-UPKEEP
 - KW-ETBCOUNTER: PR #413, etbCounter 396->427/479; computed counts+Adamant held; started KW-CONVOKE
 - KW-ETBCOUNTER: PR https://github.com/DanFLewis/cockatrice-commander/pull/413, etb_counters 11/11, card_script 108 pass, cond gaps 41->12
 - KW-ETBREPLACEMENT: PR #412 (coverage-only, 144->154); started ETB-CLONE-MODS (Clone AddTypes/AddKeywords, ~59)
