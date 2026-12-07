@@ -117,3 +117,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Partner with | Partner with ETB tutor (target player may search for the named partner) is not automated and coverage gives no blocker for it: Pir, Imaginative Rascal and other Partner-with pairs | ~52 | REPLACE-QW-2 | 2026-12-07 |
 | open | Counter replacements | One-more/double counter lines are not applied to proliferate or to -1/-1 and poison counters from infect/wither damage (only PutCounter, ETB counters, PW loyalty, devour, explore, multiply) | ? | REPLACE-QW-2 | 2026-12-07 |
 | open | Mana | TapsForMana reflected bonus when the tap produced 2+ kinds of mana (player picks) | ? | MANA-QW | 2026-12-07 |
+| open | Triggers | Werewolf last-turn spell count ignores spells cast from graveyard/exile | ? | TRIGGER-GATES-2 | 2026-12-07 |
