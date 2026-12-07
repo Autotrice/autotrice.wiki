@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #510 REAL-CARD-TESTS merged 096e6c533 (clean, no build; fixes RealCharmEachCreatureHurtsItsController + 5 other real-card tests)
 - 2026-12-07 PR-WATCH: #508 API-SMALL-2 (Learn/EachDamage/RemoveFromCombat) squash-merged e1951fdf6; clean rebase on #507, compile check only, no fixes.
 - - 2026-12-07 PR-WATCH: #507 TRIGGER-VALID-SADDLE merged 9ab801dcd (clean review, compile check only)
 - API-SMALL-2 #508 handed to PR-WATCH (Learn, EachDamage, RemoveFromCombat; +44 faces; head 5ae29a24e)
