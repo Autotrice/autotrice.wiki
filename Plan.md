@@ -107,6 +107,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-07 PR-WATCH: #426 KW-STORM fixed (all players, cast-time snapshot, CurrentStormCount), rebased on 7a5a79938, squash-merged 03ce901f5
 - KW-FORETELL: PR #431 (incl #383), foretell_test 8 + flashback 12 + coverage pass
 - 2026-12-07 Still-Manual page + manual-gap.sh added; briefs require it per item left manual; rule 15 ranks open rows at half weight. Backfill from merged PRs running.
 - 2026-12-07 PR-WATCH: #430 TEST-LIST merged 7a5a79938 (CLEAN, no build; per-test settings intact; proto-registry union kept, proto_numbers_test guards .proto dups)
