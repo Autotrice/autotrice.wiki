@@ -105,6 +105,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 KW-SUSPEND prereq PR #434 notified; KW-SUSPEND2 (rest of Suspend) starting stacked on #434; KW-MORPH resumed, stacked on #432
 - KW-SUSPEND: PR #434 suspend-prereq (hand-Self WithCounters + Play Self), 3 targets pass; #383/#426 merged, rest of Suspend unblocked
 - 2026-12-07 PR-WATCH: #433 CI CCACHE_SLOPPINESS merged (f286ddc1a)
 - - 2026-12-07 PR-WATCH: #431 KW-FORETELL NEEDS-CHANGE: no own-turn check on foretell; to fix queue (worktree kw-foretell kept)
