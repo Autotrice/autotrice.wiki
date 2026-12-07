@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- SACRIFICE-PARAMS started (candidates #7, SacrificeAll bundle + SacMessage/ConditionPresent; Amount left to EXPR-AMOUNTS-3)
 - REPLACE-QW-2 #462 opened, counter replacements by source controller + Pir label fix, +4 faces, sent to PR-WATCH
 - TRIGGER-MODES-3 started, stacked on #461
 - TRIGGER-GATES-2 #461 opened (stacked on #457), phase triggers from GY/command/exile + werewolf conditions, +73 faces, sent to PR-WATCH
