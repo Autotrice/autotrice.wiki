@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- DAMAGE-MAP: PR https://github.com/DanFLewis/cockatrice-commander/pull/373, divided_damage_test 8/8, +34 faces auto
 - TICK: CI still red pending #367/web#227; #372 PANHARMONICON open; BAHAMUT-133 started; DAMAGE-MAP, ATTACHED-BY-VALID running
 - 2026-12-06 KEYWORDS (Dan): Added high-yield unmodelled K: keyword slices (ETBReplacement, Protection, Morph/Disguise, Crew, Devoid, Prowess, Convoke, etbCounter, Affinity, Suspend, Station, etc.) and COV-KW-FIX (forge_coverage_test.cpp keyword table bug) to Wave 8B in Plan.md and wave8-plan.md.
 - PANHARMONICON: PR #372, any/dying/attacks/drawn forms, sole blocker 21->9, event_triggers+card_script tests pass
