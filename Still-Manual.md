@@ -41,3 +41,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Unless cost | non-mana UnlessCost (PayLife, Discard, Sac, X) is paid by hand | ? | PR #134 | 2026-12-07 |
 | open | Replacement damage | prevent-half, all-but-1 and X-amount damage shields are applied by hand | ? | PR #405 | 2026-12-07 |
 | open | Player counters | rad counters and targeted-player PutCounter are added by hand | ? | PR #378 | 2026-12-07 |
+| open | Alternative cost | tapXType and ManaRestriction alternative costs are paid by hand | ? | PR #208 | 2026-12-07 |
