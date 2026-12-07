@@ -306,3 +306,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Combat | AssignCombatDamageAsUnblocked optional choice in damage step | ~13 | COMBAT-STATICS | 2026-12-07 |
 | open | Combat | IgnoreLandWalk, CantAttack/CantBlockBy residual shapes, CantAttack+CantBlock residual | ~45 | COMBAT-STATICS | 2026-12-07 |
 | open | Combat | HIDDEN must-be-blocked / all creatures able to block lure keywords from Pump | ~21 | COMBAT-STATICS | 2026-12-07 |
+| open | Combat | Fear/Intimidate/Skulk/Shadow/Horsemanship blocks are only flagged, not checked | ? | COMBAT-STATICS | 2026-12-07 |
