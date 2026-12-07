@@ -31,7 +31,7 @@ This is the shared coordination doc for every Claude session and agent working o
 
 | Who | Branch / worktree | Area / files | Since |
 |---|---|---|---|
-| rules-loop session (Opus) and its workers | recycled worktrees, claims in scratchpad claims-*.txt | wave 9: `KW-SUSPEND2` (#444 in review), `MORPH-TIDY` (#442 in review), `CONDITION-GATE` (#443 in review), (P1), `SET-PT-STATION`, `ATTACH-NONSPELL`, `UNLESS-COSTS`, `STAPLES-1` quick-wins, `POPULATE` (#445 in review), `BOLSTER`, `DELAYED-TRIGGER` (P2). Held for file collisions: `CHANGEZONE-V2` and `REMEMBERED-PLAY` (Suspend2 zone/play files), `LKI-TRIGGERED` (one server_card_effects PR at a time) | 2026-12-07 |
+| rules-loop session (Opus) and its workers | recycled worktrees, claims in scratchpad claims-*.txt | wave 9: (P1) `LKI-TRIGGERED`, `CHANGEZONE-V2`; (P2) `SET-PT-STATION`, `UNLESS-COSTS`, `STAPLES-1` quick-wins, `BOLSTER`, `DELAYED-TRIGGER`, `REPLACE-QW`; in review: `POPULATE` #445, `ATTACH-NONSPELL` #446. Merged: #442 MORPH-TIDY, #443 CONDITION-GATE, #444 KW-SUSPEND2. Next when a slot frees: `REMEMBERED-PLAY`; mana quick-wins wait for SET-PT-STATION (mana_ability) | 2026-12-07 |
 
 ## Active Wave & Direction (Wave 9 — Shared Engine Primitives, Bundle Unlocks & Webatrice Parity)
 
