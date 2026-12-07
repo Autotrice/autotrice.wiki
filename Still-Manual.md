@@ -312,3 +312,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | SkipPhase | skip a step or phase (api:SkipPhase) needs turn-structure hooks | 11 | API-SMALL-3 | 2026-12-07 |
 | open | Detain | until-your-next-turn can't attack/block/activate restriction (api:Detain); touches combat restrictions COMBAT-STATICS owns | 11 | API-SMALL-3 | 2026-12-07 |
 | open | ProtectionAll | ValidPlayers$ player protection and Gains$ TargetedCardColor; ChosenColor needs a ChooseColor on a spell | ~5 | API-SMALL-3 | 2026-12-07 |
+| open | Connive | ConniveNum$ X (connive N) | ~3 | API-SMALL-3 | 2026-12-07 |
