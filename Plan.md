@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: merged #365 CONT-ADDTRIGGER (95c39e4c)
 - SAGA-ISSUES: web #200 #195 #157 #129 already fixed on main/commander-rules (saga 33/33, web 25/25); commented, none closed
 - DEFINED-GAPS: #378 PutCounter.You +74 faces; started DEFILER-CAST-TRIGGER, SCRY-SURVEIL-BUTTONS, MODES-AT-CAST from Dan live-play reports
 - DEFINED-GAPS: PR https://github.com/DanFLewis/cockatrice-commander/pull/378, counter_defined_test 17/17, +74 faces
