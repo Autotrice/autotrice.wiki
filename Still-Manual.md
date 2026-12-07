@@ -237,7 +237,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | putting Planeswalkers, Battles, face-down/copy cards, or unscripted cards onto the battlefield via effects refuses (resolve by hand) | ? | PR #94, #100, #109, #204 | 2026-12-07 |
 | open | ChangeZone | Origin$ Stack refuses graveyard casts (Flashback/Escape), commanders to non-exile, and face-down spells; CounterSpell undo does not redraw targeting arrows | ? | PR #299 | 2026-12-07 |
 | open | GainControl | GainControl refuses stealing an attached permanent (e.g. an attached Equipment or Aura) | ~73 | PR #102 | 2026-12-07 |
-| open | ValidSelector | .blocking in ValidTgts$/ValidCards$ evaluates to Unknown outside combat-trigger events and refuses at resolve | ~185 | PR #37 | 2026-12-07 |
+| done W10 selector-blocking (PR pending) | ValidSelector | .blocking in ValidTgts$/ValidCards$ evaluates to Unknown outside combat-trigger events and refuses at resolve | ~185 | PR #37 | 2026-12-07 |
 | open | SBA | +1/+1 and -1/-1 counter annihilation (CR 704.5q) is skipped; Legend rule, unattached Auras, and finished Sagas emit advisory notices only (never auto-moved) | ? | PR #58, #83, #103, #198 | 2026-12-07 |
 | open | Saga DFC | double-faced Saga final-chapter exile-and-return transformed stays manual on Saga triggers, and effect Transformed$ True refuses stolen Sagas (owner != caster), copies/face-down cards, or back faces needing counters/hosts | ~42 | PR #117, #140 | 2026-12-07 |
 | open | Mana abilities | AB$ Mana abilities with RestrictValid$ (mana.restricted) add unrestricted pool mana with an advisory flag only | ~177 | PR #39, #141, #152 | 2026-12-07 |
