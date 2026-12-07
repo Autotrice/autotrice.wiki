@@ -38,3 +38,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Optional attack cost | IsPresent-gated costs and Exerted trigger are handled by hand | ? | PR #368 | 2026-12-07 |
 | open | Land plays | AdjustLandPlays with dynamic amounts or conditions is tracked by hand | ? | PR #312 | 2026-12-07 |
 | open | Reduce cost | Discard-as-cost for cost reductions is not auto-paid | ? | PR #344 | 2026-12-07 |
+| open | Unless cost | non-mana UnlessCost (PayLife, Discard, Sac, X) is paid by hand | ? | PR #134 | 2026-12-07 |
