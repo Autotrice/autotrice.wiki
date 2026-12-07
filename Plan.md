@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: webatrice #228 (scry/surveil prompt buttons) merged as 09414de8d; typecheck, eslint, i18n and vitest (33/33) passed, no fixes (tick 0230-Q)
 - MANUAL-TOKEN-TRIGGERS: PR #386, manual_token_trigger_test 4/4; manual create-token now offers ETB triggers
 - LOYALTY-COST: PR #385, loyalty-only cost paid at activation w/o pay_cost, activate_ability_test 25/25; X loyalty held
 - STACK-MODE-LABEL: PR https://github.com/DanFLewis/webatrice/pull/230, SharedStackPanel.spec 19/19, tsc clean
