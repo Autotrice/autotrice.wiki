@@ -105,6 +105,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- CI-BASELINE-WEB: webatrice #227 ready, 8/8 fixed (1 app race in useDeckEditor), tsc clean; merge with #367 first
 - 2026-12-06 DIRECTION (Dan): Rank Wave 8B server slices by enabled-face quantity in docs/forge-coverage.md (sole blockers + shared plumbing, excl. shelved modes) rather than deck-audit.md; Rule 12 and wave8-plan.md updated.
 - Tick: CI red both (#367 ready, web #227 WIP); started OPT-ATTACK-COST, CANT-TARGET, ALTCOST-SVAR, PANHARMONICON (stacked on #365/#366)
 - CI-BASELINE-SERVER: #367 verified locally (30/30, exit 0); ready for Dan to merge first
