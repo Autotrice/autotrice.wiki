@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- LIVE-PLAY-VERIFY: #110,#120,#107 fixed; #108 no persistence found in code, retest. No PR. Verdicts in scratchpad
 - DRAW-AND-UNLESS: PR #404 (Draw.ValidTgts); unless half -> UNLESS-VARIABLE-MANA started stacked on #404; recycle-worktree.sh hung once (fresh wt, cold build)
 - DRAW-AND-UNLESS: PR #404 Draw.ValidTgts done; unless X/Y/Discard held; card_effects+coverage ok
 - PRIORITY-DECKS-WEB: PR #401 (Spock, Choco, Pantlaza added; Miirym seed votes 2); ack the 4 web items after merge
