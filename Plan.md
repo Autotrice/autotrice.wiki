@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: #471 GAP-GUARD-ZERO squash d469aaa3d; rebased clean, gap_guard_test 5/5 from 2 dirs, nothing new flagged
 - 2026-12-07 PR-WATCH: #472 EXPR-AMOUNTS-3 clean rebase, no fixes, merged 1da3cf845
 - PR-WATCH: merged #457 LKI-TRIGGERED (d3076bf6f) after clean replay on 995af8f9d; retested 4 targets both Forge modes, all green; #456 still open
 - EXPR-AMOUNTS-3 #472 81eb359b4 CLEAN +85 faces (base 8 behind, trial merge clean); Next: TriggerCount$DamageAmount after #457, Devotion/targeted-player counts after #460
