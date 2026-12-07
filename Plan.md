@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: merged #427 CREW-COST (squash 8b668772d); conflicts with #383 in server_player.cpp/server_prompt.h
 - PR-WATCH: #426 KW-STORM NEEDS-CHANGE: storm must count all players' spells (drop YouCtrl) and only those before it; line 696 over 120 cols
 - CREW-COST: PR https://github.com/DanFLewis/cockatrice-commander/pull/427, crew_test 16, activate_ability 26, convoke 12 pass
 - KW-STORM: PR #426 K:Storm via SpellCast self trigger; storm_test 8, spell_cast 20, coverage Storm 37/37
