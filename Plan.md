@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: merged #449 STAPLES-1 (9b943af00); clean rebase, test-line wrap fix f5a8be973, Code Style green, staples1 7/7 forge, 2+5skip unset.
 - #445 POPULATE and #447 UNLESS-COSTS merged (PR-WATCH); clang-format 18.1.3 (CI version) now at C:/Users/Dan/AppData/Roaming/Python/Python313/Scripts/clang-format.exe
 - 2026-12-07 PR-WATCH: merged #445 POPULATE (9f209b69); clean rebase, clang-format fix 9a396ae4, 3 targets pass both Forge modes
 - K-TAIL (P3 K: parser gaps) started in the slot STAPLES-1 freed; CONT-GRANTS-2/MAYLOOKAT wait on continuous.cpp, TRIGGER-GATES-2 on trigger offers
