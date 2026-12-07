@@ -12,3 +12,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Madness | discard as a cost or by cycling is not exiled for madness | ? | KW-MADNESS | 2026-12-07 |
 | open | Madness | dragging a card to the graveyard by hand is not exiled for madness | ? | KW-MADNESS | 2026-12-07 |
 | open | Madness | a second madness card in one discard goes to the graveyard (one question at a time) | ? | KW-MADNESS | 2026-12-07 |
+| open | Madness | madness cast from exile does not fire whenever-you-cast triggers | ? | KW-MADNESS | 2026-12-07 |
