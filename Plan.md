@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: #479 COMBAT-REQS squash-merged 4cdce1176 after #480 (clean replay, no rebuild)
 - 2026-12-07 PR-WATCH: #478 MINIGAMES Vote merged f07d5f6d9 (fix: votes in seat/turn order); vote_test+gap_guard_test 5/5 x2
 - ALTER-REPEAT #482 to PR-WATCH (Repeat fixed count, +2; AlterAttribute next); repeat_each Charm test 13/14 to check on base
 - ALTER-REPEAT: PR https://github.com/DanFLewis/cockatrice-commander/pull/482, alter_repeat 9/9, gap_guard ok, +2 faces; AlterAttribute next
