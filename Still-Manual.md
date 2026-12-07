@@ -150,3 +150,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Manifest | RememberManifested / Defined / DefinedPlayer / ValidTgts shapes of Manifest | ? | MANIFEST-FAMILY | 2026-12-07 |
 | open | Incubate | Times and computed Amount on Incubate | ? | MANIFEST-FAMILY | 2026-12-07 |
 | open | Combat | MustBlock with Choices$/Chooser$ (an opponent picks the creature that must block): the players pick it by hand | ~5 | COMBAT-REQS | 2026-12-07 |
+| open | Combat | MustBlock requirement checks flying/reach only; other evasion (menace, shadow, landwalk, protection) is left to the players | ~0 | COMBAT-REQS | 2026-12-07 |
