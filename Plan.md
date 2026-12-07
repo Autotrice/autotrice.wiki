@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #506 PUMP-TAIL reviewed CLEAN, held on a live adversarial-review claim (20:59Z); worktree cockatrice-pump-tail kept for the merge pass.
 - #505 CONT-GRANTS-3 to PR-WATCH (+29, GainControl static; AddTrigger/AddStaticAbility/RemoveAllAbilities/CanBlockAmount logged manual)
 - #506 PUMP-TAIL to PR-WATCH (+23; GainControl durations logged manual, need server_card state)
 - #502 LOSELIFE-TARGETED to PR-WATCH (+40); slices paused by 5h limit, resumed; no new slices until Dan's interview ends 16:30
