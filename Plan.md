@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #464 API-SMALL-1 (TapOrUntap/Debuff/Fog/Goad) clean rebase, no fixes, merged 765ff3caa.
 - PR-WATCH: #465 MANA-QW merged 93a147d8e (clean rebase, no fixes)
 - 2026-12-07 PR-WATCH: #463 CONT-GRANTS-2 merged 9f72f0262 (clean rebase, no fixes, no retest).
 - SACRIFICE-PARAMS #468 db8c53b4e CLEAN +23 faces; CHANGEZONE-V3 #470 febb9e822 CLEAN (Arc Blade, LibraryPosition 1 undo; WithCounters gy/library step waits on #456)
