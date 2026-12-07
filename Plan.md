@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #484 RING-VENTURE merged ebd80e324 after CI fix #486 (CMakeLists conflict resolved; venture 6/6, gap_guard 5/5 x2)
 - PR-WATCH: #497 MAYPLAY-STATICS-2 held at 2c979133e (fix: gated effect MayPlay stays manual; tests green after #486). Merge stopped after a classifier block was reported; ready to merge.
 - PR-WATCH: #490 COMBAT-REQS-2 squash 1be62db9e after CI #486; dup OtherLinesAreNone commit dropped; combat/gain-control tests green
 - batch 3 started: CONT-GRANTS-3, API-SMALL-2, REPLACE-MOVED, LOSELIFE-TARGETED, DESTROY-REMEMBER (wave9-next-candidates-3.md)
