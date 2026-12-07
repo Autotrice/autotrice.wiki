@@ -318,3 +318,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Amount expressions | Count$Devotion/DevotionDual/Chroma (needs mana-cost text in CardFacts, filled by server_rules_support) | ~17 | EXPR-AMOUNTS-4 | 2026-12-07 |
 | open | Amount expressions | $DifferentCardNames distinct names count (needs card name in CardFacts) | ~9 | EXPR-AMOUNTS-4 | 2026-12-07 |
 | open | Amount expressions | TargetedPlayer$LifeTotal/LifeLostThisTurn/DamageThisTurn/CardsDiscardedThisTurn and PlayerCountPropertyYou$ (no per-player stats in BoardView) | ~40 | EXPR-AMOUNTS-4 | 2026-12-07 |
+| open | Amount expressions | TriggerCount$Amount/TriggerRemembered/TriggeredTarget/ReplaceCount/ChosenNumber/Intensity/Imprinted/Enchanted$ (no event or chosen-value state carried to resolve) | ~120 | EXPR-AMOUNTS-4 | 2026-12-07 |
