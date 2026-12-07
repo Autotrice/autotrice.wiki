@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: N5 merged #421 SPELLCAST-SELF (9589411ab; clean rebase, coverage regen dropped) and #423 KW-CASCADE (7ce62aab9; card_script/script_support conflicts kept both sides, spell_cast_triggers/cascade/forge_coverage tests pass with and without FORGE_CARDSFOLDER). commander-rules Server Tests red with 11 failures from earlier merges (protection/damage/saga/rules parse), not from these.
 - KW-EVOKE: PR https://github.com/DanFLewis/cockatrice-commander/pull/425, evoke_test 10, alt_cost 27, card_script 110, alt_cast_spec 20 pass
 - 2026-12-07 PCH-SHARE: PR #424, 19 PCHs share 2 bases, server+oracle build ok, tests pass
 - KW-CASCADE: PR #423 (on #421), cascade_test 7/7; Cascade K: 42/42 parsed
