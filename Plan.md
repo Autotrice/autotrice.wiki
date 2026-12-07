@@ -94,6 +94,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 WAVE9 (Dan): Cut wave9-plan.md (bundle-aware shared primitives + Commander staple quick-wins + server_card_effects modularization + Webatrice Saga/Morph lane) and updated Plan.md Rule 12 / Active Wave.
 - 2026-12-07
 - 2026-12-07 PR-WATCH: merged DanFLewis/cockatrice-commander#394 (COV-REGEN9 / COV-KW-FIX) -> 429d65cd9; regenerated docs/forge-coverage.md at 2b558b2bb (54.8% fully automated, 55.9% abilities supported)
 - 2026-12-07
