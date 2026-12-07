@@ -61,7 +61,7 @@ Because `8,621` (`53.7%`) of blocked faces have 2+ blockers, solving these 5 sha
 ## Plans written, slices still queued
 
 Active planning and design docs in `C:\Users\Dan\projects\cockatrice-plans\` (`wave7-plan.md` and `wave8-plan.md` retired/draining; earlier completed subsystem `plan-*.md` files remain for reference):
-- **Active wave, blockers & PR queue:** `wave9-plan.md`, `remaining-blockers-full.md`, `pr-watch-queue.md`, `pr-watch-brief.md`, `deck-audit.md`.
+- **Active wave, blockers & PR queue:** `wave9-plan.md` (Round 4 in flight via `wave9-next-candidates-4.md`), `wave10-plan.md` (queued next: silent `Still-Manual` fixes, submitted Commander staples, coupled bundles & Webatrice parity), `remaining-blockers-full.md`, `pr-watch-queue.md`, `pr-watch-brief.md`, `deck-audit.md`.
 - **Webatrice UX:** `plan-combat-ux.md`, `plan-counters-ux.md`, `plan-webatrice-ux-polish.md`.
 - **Reference designs:** `design-i009-tgtzone-stack.md`, `design-phasing.md`, `design-4p-simulator.md`, `design-priority-decks.md`.
 
