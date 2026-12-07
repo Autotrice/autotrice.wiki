@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #439 KW-MORPH squash-merged 2eefed6 (clean re-apply, no build; client code uncompiled in CI, dispatch Build Desktop)
 - EXPR-COUNT-2 #441 open (X/X tokens + Pump Double, +52 faces), notified PR-WATCH
 - 2026-12-07 PR-WATCH: webatrice #238 merged (0142d3975), vendor/cockatrice -> ae2dce015 (#424/#432/#434/#435/#437/#394); typecheck, i18n, 72 protocol vitest pass.
 - KW-MORPH #439 open (Morph 141/153, Disguise 46/47, desktop actions uncompiled), notified PR-WATCH
