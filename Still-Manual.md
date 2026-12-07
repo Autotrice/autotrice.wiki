@@ -69,3 +69,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Unless costs | Ward with a non-mana cost (life, discard, sacrifice) | ~25 | unless-costs | 2026-12-07 |
 | open | Attach | DB$ Attach with Choices$ (player picks the host from a list) | ~22 | ATTACH-NONSPELL | 2026-12-07 |
 | open | Attach | DB$ Attach with TargetMin/TargetMax (optional or multiple hosts) | ~16 | ATTACH-NONSPELL | 2026-12-07 |
+| open | Attach | tokens created attached (AttachedTo on Token/ChangeZone) | ~80 | ATTACH-NONSPELL | 2026-12-07 |
