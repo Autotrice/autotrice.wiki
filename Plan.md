@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: merged #518 COMBAT-STATICS (58959905e); Pump grants Fear/Intimidate/Skulk/Shadow/Horsemanship, flagged unchecked like printed evasion; combat_restriction_test 34/34 x2
 - PR-WATCH R519: merged #519 THIS-TURN-ENTERED as e6bd5daa7 (rebased on #516 and #520; this_turn_entered_test 9/9 with cardsfolder, 8+1 skip without)
 - #521 EXPR-AMOUNTS-4 to PR-WATCH (+29); W10-STAPLES-MANA-AMOUNT started, stacked on #521; CARDFACTS-NAME-MANACOST queued after SELECTOR-BLOCKING
 - 2026-12-07 PR-WATCH: R520 merged #520 TRIGGER-MODES-4 (ae4f5bf75); no fixes; proto ServerInfo_Card 45 unlocked_doors; trigger_modes_4/attacks/spec tests pass both cardsfolder modes
