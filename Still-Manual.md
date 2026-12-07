@@ -96,3 +96,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | SetPower | Set P/T statics combined with SetColor, RemoveAllAbilities or AffectedX amounts, and Effect-created Set statics, are applied by hand | ? | SET-PT-STATION | 2026-12-07 |
 | open | Counter replacements | One-more-counter lines limited to counters you put (ValidSource$ You \| ValidObject$): Doc Samson, Lae'zel | ~2 | REPLACE-QW | 2026-12-07 |
 | open | Counter replacements | One more counter on players (ValidPlayer$ You counter lines): Winding Constrictor, Lae'zel | ~2 | REPLACE-QW | 2026-12-07 |
+| open | Enters tapped | Behold unless-cost (enters tapped unless you behold a card): Theorist's Sanctum | ~1 | REPLACE-QW | 2026-12-07 |
