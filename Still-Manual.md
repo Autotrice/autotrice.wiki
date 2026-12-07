@@ -30,3 +30,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Phasing | PhaseIn/Phasing keyword activation and effect-created phase statics by hand | ? | PR #298 | 2026-12-07 |
 | open | Copy spell | choosing new targets for a copy: redraw its arrows by hand | ? | PR #236 | 2026-12-07 |
 | open | Gift | GiftAbility chains with targets are resolved by hand | ? | PR #347 | 2026-12-07 |
+| open | Ward | Ward with a non-mana cost, and Ward against abilities, is paid by hand | ? | PR #149 | 2026-12-07 |
