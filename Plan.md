@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- #521 EXPR-AMOUNTS-4 to PR-WATCH (+29); W10-STAPLES-MANA-AMOUNT started, stacked on #521; CARDFACTS-NAME-MANACOST queued after SELECTOR-BLOCKING
 - 2026-12-07 PR-WATCH: R520 merged #520 TRIGGER-MODES-4 (ae4f5bf75); no fixes; proto ServerInfo_Card 45 unlocked_doors; trigger_modes_4/attacks/spec tests pass both cardsfolder modes
 - Wave 10 early starts: MANA-PAYCOST, PUMP-AND-SUPPORT, SELECTOR-BLOCKING (on #519), AURA-ATTACH, WEB badges; COPY-EXCEPTIONS/TOKEN-OWNER/MANA-AMOUNT held for running file owners
 - 2026-12-07 PR-WATCH: #517 GAINCONTROL-DURATION held (live tasogare claim 23:15Z); tests green on rebase over dc286cb09; fix Untap 611.2b, LoseControl baseline, static running guard before merge
