@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- KW-MADNESS: held, 1 owner (#383) now but needs hand-discard replacement + paid optional exile cast; design in kw-madness-owned.txt
 - KW-MORPH: parked again, needs proto change (turn-face-up-with-cost cmd) + #383/#426 stack; design in morph-owned.txt
 - 2026-12-07 FLOW-REVIEW applied: owned.sh live check, no coverage-doc commits, 6 build slots, no level flip unless <120G, maxTurns 80, CI no-cancel #429, TEST-LIST + watchdog slices started, parked KW slices restarted
 - - 2026-12-07 PR-WATCH: 0420-O held #383 (cast_modes SecondCharm resolve refused, needs code fix), released
