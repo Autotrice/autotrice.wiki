@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Started RING-TEMPTS (on #484) and REVEAL-FROM-HAND (on #485)
 - REVEAL-LOOK #485 to PR-WATCH, +39 faces; Reveal-from-hand (~23) next
 - 2026-12-07 PR-WATCH: #482 ALTER-REPEAT merged (5d9ae806c); repeat_each RealCharmEachCreatureHurtsItsController already failed on base (needs cardsfolder)
 - RING-VENTURE #484 to PR-WATCH, +27 faces (Venture only); RingTemptsYou next
