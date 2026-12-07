@@ -314,3 +314,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ProtectionAll | ValidPlayers$ player protection and Gains$ TargetedCardColor; ChosenColor needs a ChooseColor on a spell | ~5 | API-SMALL-3 | 2026-12-07 |
 | open | Connive | ConniveNum$ X (connive N) | ~3 | API-SMALL-3 | 2026-12-07 |
 | open | Rooms | Paying a locked door's mana cost to unlock it from the battlefield (sorcery-speed special action); only casting a half or switching the shown half unlocks a door | ? | TRIGGER-MODES-4 | 2026-12-07 |
+| open | Combat triggers | AttackersDeclaredOneTarget cards whose body needs an enchanted-player or attacked-target Defined/Valid shape the effect parsers do not read yet (e.g. Aura attached to a player) | ~20 | TRIGGER-MODES-4 | 2026-12-07 |
