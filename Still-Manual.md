@@ -291,3 +291,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Trigger gates | ChangesZone CheckSVar cast-history gates | ~15 | TRIGGER-GATES-3 | 2026-12-07 |
 | open | Trigger gates | Attacks IsPresent with YourTeamCtrl selector (VALID-TAIL) | ~9 | TRIGGER-GATES-3 | 2026-12-07 |
 | open | Trigger gates | Exile TriggerZones for SpellCast and Attacks watchers | ? | TRIGGER-GATES-3 | 2026-12-07 |
+| open | Token AttachedTo | AttachedTo hosts that are Remembered, a Valid group or a Combined set; tapped, attacking, remembered or end-step attached tokens | ~15 | TOKEN-ATTACHED | 2026-12-07 |
