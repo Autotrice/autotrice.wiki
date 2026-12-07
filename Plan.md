@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #416 ETB-CLONE-MODS merged 531001283 (ETBReplacement parsed 154->166); only known TokenEffectsTest x2 red
 - 2026-12-07 PR-WATCH: #415 KW-CONVOKE merged c41f188f4 (coverage 52.9->53.0%)
 - 2026-12-07 PR-WATCH: #417 KW-CLASS merged 297af2582 (coverage 51.3->52.9%)
 - - 2026-12-07 PR-WATCH: 0420-S merged #388 f4439eb10, #391 4a78411e4, #393 0b8a791ad, #392 5ebc9b507; #390 held on open #380.
