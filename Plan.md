@@ -105,6 +105,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #424 PCH-SHARE held. Fixed the GCC -fpie PCH reject (executables keep their own PCH, 3c1a4eb07). Server Tests fails only GapGuardTest.ManualPlayNotesRouteThroughTheRecorder, which also fails on commander-rules 7a5a79938; merge once base is green.
 - PR-WATCH: #431 KW-FORETELL merged 2b558b2bb (fix: foretell only on own turn, CR 702.143a; foretell 9 + flashback 12 pass)
 - 2026-12-07 KW-SUSPEND prereq PR #434 notified; KW-SUSPEND2 (rest of Suspend) starting stacked on #434; KW-MORPH resumed, stacked on #432
 - KW-SUSPEND: PR #434 suspend-prereq (hand-Self WithCounters + Play Self), 3 targets pass; #383/#426 merged, rest of Suspend unblocked
