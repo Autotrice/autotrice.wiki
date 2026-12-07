@@ -32,3 +32,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Gift | GiftAbility chains with targets are resolved by hand | ? | PR #347 | 2026-12-07 |
 | open | Ward | Ward with a non-mana cost, and Ward against abilities, is paid by hand | ? | PR #149 | 2026-12-07 |
 | open | Devour | Devour X and Devoured-count cards are counted by hand | ? | PR #305 | 2026-12-07 |
+| open | Granted abilities | granted mana abilities with SubAbility or conditions are run by hand | ? | PR #301 | 2026-12-07 |
