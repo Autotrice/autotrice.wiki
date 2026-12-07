@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- MANIFEST-FAMILY #477 open (0fed67977, after #466): Manifest/ManifestDread/Incubate, +36 faces; Earthbend next
 - MAYLOOKAT-TOPLIB #476 open (478715f93): MayLookAt top-of-library static, +26 faces; play-from-top waits on server_play_permissions (#466/#473)
 - 2026-12-07 PR-WATCH: #473 EXTRA-TURNS held, waiting on #466; field 32 clashes with RANDOM-FIRST, renumber to 33/34.
 - PUMP-PARAMS #475 open (763a52092): KWChoice, EOT durations, Shroud grant; KW.Shroud 19 + KWChoice 18 faces off blockers
