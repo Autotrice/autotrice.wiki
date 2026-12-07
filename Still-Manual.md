@@ -7,3 +7,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | Status | Area | What stays manual | Faces | Source | Added |
 |---|---|---|---|---|---|
 | open | Foretell | the {2} foretell payment is not charged (pay by hand) | ~55 | KW-FORETELL | 2026-12-07 |
+| open | Foretell | SpellCast triggers do not fire for casts from exile | ? | KW-FORETELL | 2026-12-07 |
