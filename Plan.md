@@ -41,7 +41,7 @@ Open/merged PR tracking lives directly on GitHub (`DanFLewis/cockatrice-commande
 1. **Restore green `Server Tests` (`#436` `ci-fix-3b`)** — already green in `workflow_dispatch` run `47770011616`; merges first ahead of features. Keep `Web Tests` green on `webatrice/main`.
 2. **Land `#424` (`PCH-SHARE`)** once `commander-rules` is green; keep `pr-watch` merge gate enforced (`pr-watch-brief.md`).
 3. **Drain remaining Wave 8 in-flight PRs:** `#432` (`KW-MADNESS`), `#434` + `KW-SUSPEND2` (`KW-SUSPEND`), `#435` (`KW-NINJUTSU`), `KW-MORPH`.
-4. **Hot-file & CI/coverage hardening:** pure refactor split of `servatrice/.../server_card_effects.cpp` (5,482 lines) into focused translation units so parallel PRs stop colliding; wire `sim_runner --tier=a` into `server-tests.yml` for 4P runtime regression gating; add informational `ValidTgts$` selector & `Cost$` v1 payability audits to `forge_coverage_test`.
+4. **Orchestrator unity & CI/coverage hardening:** keep the stateful `resolveImpl`/`undo` core unified in `server_card_effects.cpp` (routing self-contained APIs into `effects/*_handler.cpp` via `EffectHandler` + `ResolveUndoStep::Handler`); wire `sim_runner --tier=a` into `server-tests.yml` for 4P runtime regression gating; add informational `ValidTgts$` selector & `Cost$` v1 payability audits to `forge_coverage_test`.
 
 ### P1 — Tier 1: Shared Engine Primitives (Highest Overlap & Bundle Synergy)
 Because `8,621` (`53.7%`) of blocked faces have 2+ blockers, solving these 5 shared primitives clears **~2,700–3,000+ faces** directly (and Tier 1–2 combined lift automation from `54.8%` → `~67.4%` overall / `~70%+` paper Commander):
