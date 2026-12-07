@@ -176,3 +176,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Ring | Ring-bearer is legendary and can't be blocked by creatures with greater power (type add + combat restriction keyed to the bearer flag) | ? | RING-TEMPTS | 2026-12-07 |
 | open | Ring | Ring level 2-4 abilities (bearer attacks: loot; becomes blocked: blocker sacrificed; combat damage to a player: opponents lose 3) need a trigger granted to the bearer by level | ? | RING-TEMPTS | 2026-12-07 |
 | open | Ring | Whenever the Ring tempts you triggers when you control no creature (no bearer, so no event); tempting a player other than you | ~5 | RING-TEMPTS | 2026-12-07 |
+| open | ExchangeControl | player targets, RememberExchanged, ExchangeControlVariant | ? | #490 | 2026-12-07 |
