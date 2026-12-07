@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- REVEAL-FROM-HAND #489 (api:Reveal, +15) to PR-WATCH; started DAMAGE-PARAMS-2 (after #488) and DISCARD-TRIGGERED
 - ALTER-ATTRIBUTE #487 (Suspected, +6 sole faces, proto field 44) and DAMAGE-PARAMS #488 (+94) to PR-WATCH
 - COMBAT-REQS-2 hit turn limit (ExchangeControl in, +15 faces, untested); continuation running for tests + CantBlockBy + PR
 - AURA-ATTACH dropped: Aura resolve-attach already shipped (ATT-S2). Started MINIGAMES-2 and COMBAT-REQS-2
