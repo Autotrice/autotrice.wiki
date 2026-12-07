@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Started MAYPLAY-STATICS-2
 - RING-TEMPTS #491 (+28) to PR-WATCH; queued RING-BEARER (legendary, block restriction, level 2-4 triggers) until #490 merges (shares server_combat_restrictions.cpp)
 - Started REDUCECOST-X (X-valued ReduceCost)
 - COMBAT-REQS-2 #490 (ExchangeControl +15, CantBlockBy DefenderCtrl) to PR-WATCH
