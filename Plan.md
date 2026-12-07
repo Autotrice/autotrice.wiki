@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- CHANGEZONE-V3 started (Arc Blade, LibraryPosition 1 undo); K-TAIL told to merge #458
 - Merged #458 FORETELL-PAY, #455 CHANGEZONE-V2
 - - 2026-12-07 PR-WATCH: merged #458 FORETELL-PAY (445d6f5c); clean rebase, no fixes, no retest
 - STAPLES-2 started (Pump.You protection from everything, Sac mana cost)
