@@ -107,6 +107,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 Still-Manual page + manual-gap.sh added; briefs require it per item left manual; rule 15 ranks open rows at half weight. Backfill from merged PRs running.
 - 2026-12-07 PR-WATCH: #430 TEST-LIST merged 7a5a79938 (CLEAN, no build; per-test settings intact; proto-registry union kept, proto_numbers_test guards .proto dups)
 - 2026-12-07 PR-WATCH CI3: merged #428 (138ee4898), Server Tests fix after 3bca571da: real-card skips (#405), PumpAll no-match regression (#397), protection gap report (#414), stale rules tests (#399/#393/#419).
 - TEST-LIST: PR https://github.com/DanFLewis/cockatrice-commander/pull/430, 140 movecard tests -> test-list.cmake+foreach; targets/ctest identical
