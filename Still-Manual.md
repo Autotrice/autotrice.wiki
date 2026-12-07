@@ -21,3 +21,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Enters as a copy | copy exceptions AddTriggers/AddAbilities/AddSVars/NewName/NonLegendary by hand | ? | PR #416 | 2026-12-07 |
 | open | Crew | Crew X (variable crew power) is crewed by hand | ? | PR #411 | 2026-12-07 |
 | open | Convoke | face-down or unscripted creatures are tapped for convoke by hand | ? | PR #415 | 2026-12-07 |
+| open | Protection | protection with undecidable selector or source colours is not enforced | ? | PR #414 | 2026-12-07 |
