@@ -31,7 +31,7 @@ This is the shared coordination doc for every Claude session and agent working o
 
 | Who | Branch / worktree | Area / files | Since |
 |---|---|---|---|
-| rules-loop session (Opus) and its workers | active wave worktrees | see `wave8-plan.md` (active: `COUNT-EXPR`, `TRIG-DAMAGE-ONCE`, `LOCK-TOKEN-SCRIPT` `#362`) | 2026-12-06 |
+| rules-loop session (Opus) and its workers | recycled worktrees, claims in scratchpad claims-*.txt | wave 9: `KW-MORPH`, `KW-SUSPEND2` (P0 drain), `SIM-CI-GATE`, `COV-AUDIT` (P0), `CONDITION-GATE`, `EXPR-COUNT-2` (P1). Held for file collisions: `CHANGEZONE-V2` and `REMEMBERED-PLAY` (Suspend2 zone/play files), `LKI-TRIGGERED` (one server_card_effects PR at a time) | 2026-12-07 |
 
 ## Active Wave & Direction (Wave 9 — Shared Engine Primitives, Bundle Unlocks & Webatrice Parity)
 
