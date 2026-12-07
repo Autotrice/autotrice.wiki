@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- API-SMALL-1 PR #464 (+87) and MANA-QW PR #465 (+14) opened; sent to PR-WATCH.
 - 2026-12-07 PR-WATCH: merged #460 K-TAIL (995af8f9d) after C4834 fix + rebase onto 2bf2031a9 (include conflict); etb 17, pay_cost 18, foretell 15, card_script 111, coverage 1 pass, skips clean without Forge.
 - CONT-GRANTS-2 PR #463 opened (head eb07bf131, +82 fully-auto, 44 own); verified, sent to PR-WATCH.
 - #454 CI fix merged 2bf2031a9. recycle-worktree.sh now skips worktrees with .slice-active or git/ninja activity in the last 45 min (DELAYED-TRIGGER/CI4 collision). Queued: gap_guard_test should fail when it scans 0 files.
