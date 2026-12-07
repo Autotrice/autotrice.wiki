@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: #491 RING-TEMPTS merged 339133bb1 (fixed 701.54 no-bearer tempt trigger + 701.54c control change)
 - #501 DESTROY-REMEMBER to PR-WATCH (+27, after #474); CONT-GRANTS-3 relaunched for GainControl static only
 - 2026-12-07 PR-WATCH: #492 DISCARD-TRIGGERED merged f59ff9f0e; fix keeps TriggeredTarget manual unless ValidTarget is player-only (not DealtOnce), +3-player test
 - TRIGGER-VALID-SADDLE started (batch 3 #8)
