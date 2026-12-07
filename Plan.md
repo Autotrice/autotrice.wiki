@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- CHANGEZONE-DURATION: PR https://github.com/DanFLewis/cockatrice-commander/pull/388, changezone_duration 4/4, coverage +62 faces
 - FIZZLE-SINGLE-TARGET: PR https://github.com/DanFLewis/cockatrice-commander/pull/387, fizzle_single_target_test 8/8, card_effects_test 286/286
 - 2026-12-06 CI-FIX #384 merged eb92c22f8: CantTarget/ContAddTrigger skip w/o FORGE_CARDSFOLDER; DamageDealtOnce added to TriggerModeTable; Linux CI green
 - PR-WATCH: webatrice #228 (scry/surveil prompt buttons) merged as 09414de8d; typecheck, eslint, i18n and vitest (33/33) passed, no fixes (tick 0230-Q)
