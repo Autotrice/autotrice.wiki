@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: merged #486 (fc4850041) CI fix: Effect triggers with non-battlefield TriggerZones stay manual (regressed by #461); OtherLinesAreNone uses CantTarget after #479; Server Tests 3218/3218 green (run 47862430047). #490's test swap is now redundant.
 - ATTACH-CHOICES #499 to PR-WATCH (+2, Choices/Move via PickCards). TRIGGERED-TARGET-2 #498 opened (+41) but rebasing onto #492 fix a79ad12e6 (player-only rule vs card-valued TriggeredTarget)
 - Server Tests red on commander-rules: effect_static TriggersSupportCheck L569 + CombatRestriction.OtherLinesAreNone (#479); PR-WATCH CI-fix PR in prep, merges held until it lands
 - MAYPLAY-STATICS-2 #497 to PR-WATCH: +30 faces (price words read, host conditions gated); MayPlayLimit (~59) still manual; effect_static_test L569 Elsewhere fails, likely base
