@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- #521 merged (squash 1366e2d2c + CreatureType fix); MANA-AMOUNT told to rebase onto commander-rules; #517 on hold for review fixes
 - 2026-12-07 PR-WATCH: #521 EXPR-AMOUNTS-4 merged 1366e2d2c (fix c7d394260: $CreatureType skips non-creature subtypes)
 - #522 CONT-GRANTS-4 to PR-WATCH (+47); CONT-GRANTS-5 started, stacked on #522 (continuous AddTrigger/AddType family, Animate ability grants, RemoveAllAbilities)
 - 2026-12-07 PR-WATCH: merged #518 COMBAT-STATICS (58959905e); Pump grants Fear/Intimidate/Skulk/Shadow/Horsemanship, flagged unchecked like printed evasion; combat_restriction_test 34/34 x2
