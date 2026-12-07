@@ -155,3 +155,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Combat | CantBlockBy residual shapes (IsPresent with X.DefenderCtrl, CheckSVar conditions, EnchantedBy/noName/cmcEven selectors) stay unchecked | ~31 | COMBAT-REQS | 2026-12-07 |
 | open | Vote | StoreVoteNum$ (vote counts) | ~9 | MINIGAMES | 2026-12-07 |
 | open | Vote | Secretly$ / VoteCard / player votes | ~9 | MINIGAMES | 2026-12-07 |
+| open | Vote | Vote Defined$ other than Player; extra-vote statics (Tivadar-style) | ~9 | MINIGAMES | 2026-12-07 |
