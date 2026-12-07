@@ -139,3 +139,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Dig | Attacking$: Dig puts the creature onto the battlefield attacking | ~7 | DIG-PARAMS | 2026-12-07 |
 | open | Dig | DigNum count shapes count_expr can't read (ThisTurnEntered, Bargained, CardTypes, TargetedPlayer$CardsInLibrary/HalfUp, ...) | ~28 (12 sole) | DIG-PARAMS -> EXPR-AMOUNTS | 2026-12-07 |
 | open | Dig | WithMayLook: looking at the face-down exiled cards after the Dig resolves (shown once at exile; later via manual peek / MayLookAt static) | ? | DIG-PARAMS -> MAYLOOKAT-TOPLIB | 2026-12-07 |
+| open | Dig | Targeted Dig putting another player's cards into a hand or onto the battlefield (refused at resolve) | ~0 | DIG-PARAMS | 2026-12-07 |
