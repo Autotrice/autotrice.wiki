@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- CHARM-CHOICE-TAIL #514 handed to PR-WATCH (head d9eca3b87, +177 faces: ChoiceRestriction, Produced Chosen)
 - TRIGGER-GATES-3 #513 handed to PR-WATCH (head 37846a848, +112 faces: ActivationLimit, OptionalDecider, Graveyard/Command TriggerZones)
 - Started CHANGEZONE-V5 (DefinedPlayer, cmc X on ChangeZone) in VALID-TAIL's slot
 - VALID-TAIL #512 handed to PR-WATCH (enchanted, HasCounters, cmcLEX/EQX X binding; +98 faces; head 1f715525f)
