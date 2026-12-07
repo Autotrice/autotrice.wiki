@@ -197,3 +197,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Triggered target | TriggeredTarget on triggers other than DamageDone (BecomesTarget, ChangesZone, Attached) | ~10 | TRIGGERED-TARGET-2 | 2026-12-07 |
 | open | Triggered target | ControlledBy TriggeredTarget in handlers with their own fact building (ChangeZone/GainControl pickers); OwnedBy TriggeredTarget | ~10 | TRIGGERED-TARGET-2 | 2026-12-07 |
 | open | Attach | Choices$ with another chooser (Chooser$ TriggeredCardController): the controller of the triggering card picks | 2 | ATTACH-CHOICES | 2026-12-07 |
+| open | Attach | Choices$ / Move$ whose ValidTgts or Choices use AttachedTo or Targeted-relative selectors (move an Aura, same controller as the target) | 5 | ATTACH-CHOICES | 2026-12-07 |
