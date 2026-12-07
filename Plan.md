@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: merged #443 CONDITION-GATE (e70ed1711), clean rebase, no fixes, no build
 - KW-SUSPEND2 #444 open (b7066e4ec), 72/72 K:Suspend recognised, face delta 0; sent to PR-WATCH. Collision hold on CHANGEZONE-V2/REMEMBERED-PLAY/LKI-TRIGGERED lifts once #444 merges
 - CONDITION-GATE #443 open (2ed29aaa7), +183 faces, condition_gate_test 5/5; sent to PR-WATCH
 - CI3: #440 (b6d5c75c6) fixes stale DefinedSpecSupport assertion after #434; #436 (89da67eda) GapGuard Crew allowlist; tip runs in progress
