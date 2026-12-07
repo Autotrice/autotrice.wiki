@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- #502 LOSELIFE-TARGETED to PR-WATCH (+40); slices paused by 5h limit, resumed; no new slices until Dan's interview ends 16:30
 - 2026-12-07 STILL-MANUAL-PRE350 (Dan): Audited all 345 merged PRs #1-#349 in 3 parallel streams vs bcfc5e00d; added 43 verified silent-runtime/partial gaps and refined 9 rows in Still-Manual.md (now 18 done, 243 open); refreshed remaining-blockers-full.md Section 4.
 - 2026-12-07 WAVE9-DRAIN (Dan): Merged remaining server PRs (#497,#487,#483,#466,#488,#495,#474,#485,#494,#501,#500,#473,#496,#477,#489) + P0 CI #503 + COV-REGEN10 #504 (full 54.8%->60.2%, weighted priority decks 65.2%->71.1%); merged webatrice#242 Morph/Disguise+Suspend UI; audited Still-Manual.md (16 done, 201 open); bumped ccache to 30G.
 - 2026-12-07 PR-WATCH: #501 DESTROY-REMEMBER review CLEAN, held behind #474 (waits on #466); restack = cherry-pick 0f111b567 720419df0
