@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- POPULATE #445 open (a7c25447e), +22 faces, populate_test 5/5; sent to PR-WATCH
 - 2026-12-07 PR-WATCH: merged #438 SIM-CI-GATE (squash 457ac3c); added if: !cancelled() && build ok so the sim gate isn't skipped behind ctest failures; Server Tests run 47795167449 (bc9482f): Sim gate passed (3 tests, 4 s), job red only from known DefinedSpecSupport/GapGuard failures
 - - 2026-12-07 PR-WATCH: merged #444 KW-SUSPEND2 (254aff229) after clean review and clean rebase on #443; no build (clean-rebase rule).
 - PR-WATCH: merged #443 CONDITION-GATE (e70ed1711), clean rebase, no fixes, no build
