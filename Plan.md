@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- MODES-AT-CAST: PR https://github.com/DanFLewis/cockatrice-commander/pull/383, cast_modes/charm_num/cast_restrict pass; includes #371 #375
 - TRIGGER-PARAMS-2: PR #382, event_triggers_test 36 pass, Drawn.Number done; Phase.CheckSVar blocked on count_expr (EXPR-AMOUNTS)
 - TOKEN-PLACEMENT: PR #381, token_row 6, card_script 107, fixed_tokens 7, copy_permanent 5
 - EXPR-AMOUNTS: #380 +44 full faces; DEFILER #379 (OptionalCost veto, Permanent-on-stack); web#228 scry; started CHANGEZONE-DURATION, FIZZLE-SINGLE-TARGET, TOKEN-PLACEMENT
