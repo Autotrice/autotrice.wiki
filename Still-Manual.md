@@ -45,3 +45,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mana abilities | mana abilities with tapXType or discard costs are paid by hand | ? | PR #152 | 2026-12-07 |
 | open | Monstrous | Adapt and BecomeRenowned trigger modes are offered by hand | ? | PR #228 | 2026-12-07 |
 | open | Kicker | two-cost Kicker lines (Kicker:1:G) are paid and tracked by hand | ? | PR #150 | 2026-12-07 |
+| open | TgtZone | Play.TgtZone, Clone.TgtZone and Effect.TgtZone shapes are moved by hand | ? | I-009 | 2026-12-07 |
