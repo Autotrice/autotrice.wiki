@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- CONT-ADDABILITY: PR #403 merged-ready; follow-up queued: webatrice must send ability_key to activate granted abilities
 - CONT-ADDABILITY: PR https://github.com/DanFLewis/cockatrice-commander/pull/403, cont_addability/addtrigger/activate tests pass
 - TOKEN-ATEOT: PR #402 (stacks #381), token_ateot_test 6, card_script_test, forge_coverage_test pass
 - CI-PLAYER-COUNTERS: PR https://github.com/DanFLewis/cockatrice-commander/pull/400, card_effects_test 278 pass
