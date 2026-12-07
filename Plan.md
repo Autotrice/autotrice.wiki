@@ -31,7 +31,7 @@ This is the shared coordination doc for every Claude session and agent working o
 
 | Who | Branch / worktree | Area / files | Since |
 |---|---|---|---|
-| rules-loop session (Opus) and its workers | recycled worktrees, claims in scratchpad claims-*.txt | wave 9: (P3) `K-TAIL`, `CANTATTACH`; in review: `FORETELL-PAY` #458, `LKI-TRIGGERED` #457, `CHANGEZONE-V2` #455, `REMEMBERED-PLAY` #456, `WEB-235` webatrice#240; running: `TRIGGER-GATES-2` (stacked on #457), `REPLACE-QW-2`, `CONT-GRANTS-2`, `MANA-QW`.  Merged: #450 SET-PT-STATION, #451 REPLACE-QW, #452 DELAYED-TRIGGER, #453 BOLSTER, #442 MORPH-TIDY, #443 CONDITION-GATE, #444 KW-SUSPEND2, #445 POPULATE, #447 UNLESS-COSTS, #446 ATTACH-NONSPELL, #449 STAPLES-1. Next when a slot frees: MAYLOOKAT-TOPLIB after CONT-GRANTS-2 (continuous.cpp), Arc Blade + LibraryPosition 1 (server_card_effects) | 2026-12-07 |
+| rules-loop session (Opus) and its workers | recycled worktrees, claims in scratchpad claims-*.txt | wave 9: (P3) `K-TAIL`, `CANTATTACH`; in review: `FORETELL-PAY` #458, `LKI-TRIGGERED` #457, `CHANGEZONE-V2` #455, `REMEMBERED-PLAY` #456, `WEB-235` webatrice#240; running: `STAPLES-2`, `TRIGGER-GATES-2` (stacked on #457), `REPLACE-QW-2`, `CONT-GRANTS-2`, `MANA-QW`.  Merged: #450 SET-PT-STATION, #451 REPLACE-QW, #452 DELAYED-TRIGGER, #453 BOLSTER, #442 MORPH-TIDY, #443 CONDITION-GATE, #444 KW-SUSPEND2, #445 POPULATE, #447 UNLESS-COSTS, #446 ATTACH-NONSPELL, #449 STAPLES-1. Next when a slot frees: MAYLOOKAT-TOPLIB after CONT-GRANTS-2 (continuous.cpp), Arc Blade + LibraryPosition 1 (server_card_effects) | 2026-12-07 |
 
 ## Active Wave & Direction (Wave 9 — Shared Engine Primitives, Bundle Unlocks & Webatrice Parity)
 
