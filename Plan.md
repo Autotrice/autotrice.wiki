@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #430 TEST-LIST merged 7a5a79938 (CLEAN, no build; per-test settings intact; proto-registry union kept, proto_numbers_test guards .proto dups)
 - 2026-12-07 PR-WATCH CI3: merged #428 (138ee4898), Server Tests fix after 3bca571da: real-card skips (#405), PumpAll no-match regression (#397), protection gap report (#414), stale rules tests (#399/#393/#419).
 - TEST-LIST: PR https://github.com/DanFLewis/cockatrice-commander/pull/430, 140 movecard tests -> test-list.cmake+foreach; targets/ctest identical
 - 2026-12-07 KW-MORPH parked: needs proto (Command_TurnFaceUp or pay_cost on FlipCard) + Server_Card morph state; decision: approved as a proto slice, start after #383 and #426 merge (design in scratchpad morph-owned.txt)
