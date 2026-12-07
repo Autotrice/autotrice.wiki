@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- REDUCECOST-X #496 to PR-WATCH: +62 faces (Permanent off-bf, Historic, YourStartingLife); Devotion and multi-zone counts still manual
 - MINIGAMES-2 #495 to PR-WATCH: +37 faces, after #483; Clashed trigger + TwoPiles FaceDown/other zones still manual
 - DAMAGE-PARAMS-2 #494 to PR-WATCH: +21 faces, re-cut on #488 cea124382, 4 tests pass
 - ATTACH-PARAMS #493 (+6) to PR-WATCH; started ATTACH-CHOICES (after #493); queued TOKEN-ATTACHED (token AttachedTo, 41/8 sole) until #483 and #488 merge
