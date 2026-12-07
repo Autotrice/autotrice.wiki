@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- ALTER-REPEAT: PR https://github.com/DanFLewis/cockatrice-commander/pull/482, alter_repeat 9/9, gap_guard ok, +2 faces; AlterAttribute next
 - 2026-12-07 PR-WATCH: merged #481 MAYLOOKAT-FIX as c2cba267b (clean review, clean rebase, no rebuild)
 - MAYLOOKAT-FIX #481 to PR-WATCH (own-toggle bug, look+reveal); DAMAGE-PARAMS continuation started
 - PR-WATCH: merged #480 CI fix (strip 8 stray CRs in lki_paid_test.cpp:126 from #472; GCC compile break)
