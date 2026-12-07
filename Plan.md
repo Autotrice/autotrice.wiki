@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- DELAYED-TRIGGER #452 open (149b6b6a9), +11 faces, delayed_trigger_test 12/12, gap_guard allowlist for #439; sent to PR-WATCH
 - REPLACE-QW #451 open (6f8659f8a), +1 face (Pir), replace_qw_test 6/6; unformatted; sent to PR-WATCH
 - SET-PT-STATION #450 open (91de4e9b8), +65 faces, set_pt_test 6/6 + 14 suites; sent to PR-WATCH with re-merge + format caveat
 - #446 ATTACH-NONSPELL (review fix: CantAttach gate to manual) and #449 STAPLES-1 merged; queued CANTATTACH generic evaluator
