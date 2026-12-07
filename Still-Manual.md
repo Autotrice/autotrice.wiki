@@ -297,3 +297,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone DefinedPlayer | DefinedPlayer$ as TriggeredPlayer/TriggeredCardController (needs trigger scope in the support check) and ParentTarget | ~7 | CHANGEZONE-V5 | 2026-12-07 |
 | open | ChangeZone DefinedPlayer | DefinedPlayer$ with Chooser$ (another player's hand/graveyard picked by the caster), Imprint/RememberChanged for non-caster players | ? | CHANGEZONE-V5 | 2026-12-07 |
 | open | GainControl | LoseControl$ UntilTheEndOfYourNextTurn / EndOfCombat / UntilSourceUnattached and static StaticCommandCheck durations | ~8 | GAINCONTROL-DURATION | 2026-12-07 |
+| open | GainControl | NewController$ naming Triggered* players, TargetedController, Player.withMostLife, NextPlayerToYourRight (only You, ParentTarget, TargetedPlayer, ChosenPlayer are read) | ~20 | GAINCONTROL-DURATION | 2026-12-07 |
