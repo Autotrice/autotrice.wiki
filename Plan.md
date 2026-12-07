@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- KW-CUMULATIVE-UPKEEP: PR https://github.com/DanFLewis/cockatrice-commander/pull/422, cumulative_upkeep_test 10, unless_pays 22, coverage ok
 - 2026-12-07 PR-WATCH: #418 KW-STATION squash-merged 05b591139 after #411 (clean rebase, no retest)
 - - 2026-12-07 PR-WATCH: 0420-W merged #404 659ae6f23, #407 22821fdff, #402 34ad1a278, #406 f9b252f67, #403 70062983d (keys now G:<ctrl>:<card>:<SVar>), #405 8d18bd977. Coverage regen left to #394.
 - 2026-12-06 Disk: slice configures use COCKATRICE_DEBUG_INFO_LEVEL=0 (build-slot.sh), reuse pool 5, auto-prune below 80 GB free; PCH-SHARE slice started
