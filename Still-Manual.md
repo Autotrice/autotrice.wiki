@@ -48,3 +48,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | TgtZone | Play.TgtZone, Clone.TgtZone and Effect.TgtZone shapes are moved by hand | ? | I-009 | 2026-12-07 |
 | open | Suspend | Upkeep trigger from exile (TriggerZones$ Exile watchers) | ? | KW-SUSPEND | 2026-12-07 |
 | open | Suspend | RemoveCounter on a card in exile | ? | KW-SUSPEND | 2026-12-07 |
+| open | Suspend | Haste for a creature cast via suspend (needs a suspended flag) | ? | KW-SUSPEND | 2026-12-07 |
