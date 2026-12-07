@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- CONT-GRANTS-2 PR #463 opened (head eb07bf131, +82 fully-auto, 44 own); verified, sent to PR-WATCH.
 - #454 CI fix merged 2bf2031a9. recycle-worktree.sh now skips worktrees with .slice-active or git/ninja activity in the last 45 min (DELAYED-TRIGGER/CI4 collision). Queued: gap_guard_test should fail when it scans 0 files.
 - PR-WATCH CI4: merged #454 (2bf2031a9): stale SetState/CumulativeUpkeep tests after #443/#447, foretell cost-changer gap from #458; #448 closed (dup of #452)
 - #462 REPLACE-QW-2 merged d829a8e4d; gap: player +1-counter replacements only apply to direct player-counter effects; CHANGEZONE-V3 told to merge it
