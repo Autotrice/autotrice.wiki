@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: merged #459 CANTATTACH (5d7c0618e); clang-format fix a01d79648, clean rebase on #458; equip 13, attach_nonspell 11, card_script 111, forge_coverage ok
 - Queue refilled from wave9-next-candidates.md: started EXPR-AMOUNTS-3, API-SMALL-1, EXTRA-TURNS; TRIGGER-MODES-3 after TRIGGER-GATES-2, FIGHT-DIVIDED after CHANGEZONE-V3
 - CANTATTACH #459 open, +5 faces, sent to PR-WATCH. Found: K:Enchant Auras never attach on resolve, queued as AURA-ATTACH after CHANGEZONE-V3 (server_card_effects). CONT-GRANTS-2 resumed to ship ~56 faces
 - CHANGEZONE-V3 started (Arc Blade, LibraryPosition 1 undo); K-TAIL told to merge #458
