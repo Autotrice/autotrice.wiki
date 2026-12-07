@@ -59,3 +59,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Morph/Disguise | Webatrice has no Cast face down or Turn face up (pay cost) action | ~200 | KW-MORPH | 2026-12-07 |
 | open | Morph/Disguise | Megamorph +1/+1 counter, Manifest and Cloak stay manual | ~60 | KW-MORPH | 2026-12-07 |
 | open | Morph/Disguise | Morph costs that are not mana (Reveal, PayLife, Discard...) are paid and turned up by hand | ~30 | KW-MORPH | 2026-12-07 |
+| open | Morph/Disguise | Cost changes (reducers/taxes) are not applied to a face-down spell's {3} | ? | KW-MORPH | 2026-12-07 |
