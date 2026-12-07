@@ -270,3 +270,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Continuous | Continuous.AddTrigger grants: every remaining face fails on its own inner trigger/effect reason (Attacks.CheckSVar, Taps.PlayerTurn, ...) | ~27 | CONT-GRANTS-3 | 2026-12-07 |
 | open | Continuous | Continuous.AddStaticAbility grants: no server reader runs a granted static (cost, P/T, untap, equipment) | ~13 | CONT-GRANTS-3 | 2026-12-07 |
 | open | Continuous | RemoveAllAbilities (static and Animate): no 'loses all abilities' concept in the server | ~20 | CONT-GRANTS-3 | 2026-12-07 |
+| open | GainControl | GainControl durations (until untaps, until host leaves/loses control): control stays until changed by hand | ~32 | PUMP-TAIL | 2026-12-07 |
