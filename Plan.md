@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- KW-ETBREPLACEMENT: PR #412 (coverage-only, 144->154); started ETB-CLONE-MODS (Clone AddTypes/AddKeywords, ~59)
 - KW-ETBREPLACEMENT: PR #412, Copy lines recognised in coverage (154/430), copy_spec_test ok; next: Clone AddTypes/Keywords
 - KW-CREW: PR #411, crew_test 11; crew tapped at resolve (cost-time held); started KW-MORPH
 - KW-CREW: PR https://github.com/DanFLewis/cockatrice-commander/pull/411, crew_test 11 pass, forge_coverage regen
