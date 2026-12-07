@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- KW-EVOKE: PR https://github.com/DanFLewis/cockatrice-commander/pull/425, evoke_test 10, alt_cost 27, card_script 110, alt_cast_spec 20 pass
 - 2026-12-07 PCH-SHARE: PR #424, 19 PCHs share 2 bases, server+oracle build ok, tests pass
 - KW-CASCADE: PR #423 (on #421), cascade_test 7/7; Cascade K: 42/42 parsed
 - 2026-12-07 PRW 0420-X: KW batch merged: #412 5caf272c7, #409 4c066813e, #413 aa61a2297, #408 dc25df903, #410 b9cd5b749, #411 863bb5070, #414 97d52f7db (Protection unreadable-line fix). Coverage doc left to COV-REGEN9.
