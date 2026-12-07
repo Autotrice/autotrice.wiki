@@ -277,3 +277,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Saddle | Saddle TapPowerValue static (saddles as though power were 2 greater) | ? | TRIGGER-VALID-SADDLE | 2026-12-07 |
 | open | EachDamage | player and planeswalker recipients, ToEachOther, DividedAsYouChoose and ControlledBy-restricted forms stay manual | ~15 | API-SMALL-2 | 2026-12-07 |
 | open | RemoveFromCombat | creatures with other blockers (Disharmony, Bill Ferny, Goblin Cadets), and blocking selectors (Hollowhenge Spirit, Labyrinth of Skophos: factsOf never sets blockingKnown, server_rules_support.cpp is held by #491) | ~6 | API-SMALL-2 | 2026-12-07 |
+| open | Learn | a card drawn earlier in the same resolve is not offered for the rummage discard (hand read at plan time) | ? | API-SMALL-2 | 2026-12-07 |
