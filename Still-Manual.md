@@ -294,3 +294,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Token AttachedTo | AttachedTo hosts that are Remembered, a Valid group or a Combined set; tapped, attacking, remembered or end-step attached tokens | ~15 | TOKEN-ATTACHED | 2026-12-07 |
 | open | Token AttachedTo | A second Role from the same player on one host: the token is left unattached for the player to settle by hand | ? | TOKEN-ATTACHED | 2026-12-07 |
 | open | Token AttachedTo | CopyPermanent with AttachedTo (copy enters attached), doubled Roles, several token owners | ~6 | TOKEN-ATTACHED | 2026-12-07 |
+| open | ChangeZone DefinedPlayer | DefinedPlayer$ as TriggeredPlayer/TriggeredCardController (needs trigger scope in the support check) and ParentTarget | ~7 | CHANGEZONE-V5 | 2026-12-07 |
