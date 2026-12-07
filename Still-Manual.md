@@ -289,3 +289,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Trigger gates | ActivationLimit on effect-granted/created triggers is not counted; cardless leaver watchers count per command only | ? | TRIGGER-GATES-3 | 2026-12-07 |
 | open | Trigger gates | OptionalDecider for another player's creature or other decider values (True, TriggeredPlayer) | ~6 | TRIGGER-GATES-3 | 2026-12-07 |
 | open | Trigger gates | ChangesZone CheckSVar cast-history gates | ~15 | TRIGGER-GATES-3 | 2026-12-07 |
+| open | Trigger gates | Attacks IsPresent with YourTeamCtrl selector (VALID-TAIL) | ~9 | TRIGGER-GATES-3 | 2026-12-07 |
