@@ -34,3 +34,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Devour | Devour X and Devoured-count cards are counted by hand | ? | PR #305 | 2026-12-07 |
 | open | Granted abilities | granted mana abilities with SubAbility or conditions are run by hand | ? | PR #301 | 2026-12-07 |
 | open | Impulse play | MayPlay without mana cost, alt-cost or library-zone grants are tracked by hand | ? | PR #288 | 2026-12-07 |
+| open | Panharmonicon | extra triggers for LifeGained/SpellCast/BecomesTarget/damage modes are by hand | ? | PR #372 | 2026-12-07 |
