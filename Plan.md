@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- KW-DEVOID: PR #408 https://github.com/DanFLewis/cockatrice-commander/pull/408, spell_cast_triggers_test 18 pass + coverage regen
 - UNLESS-VARIABLE-MANA: PR #407 (after #404), unless_pays 22/22; started KW-ETBCOUNTER
 - UNLESS-VARIABLE-MANA: PR https://github.com/DanFLewis/cockatrice-commander/pull/407, unless_pays_test 22/22, +32 faces
 - Loop: #402 #405 #406 up (merge #376 before #406); started KW-DEVOID, KW-PROWESS, KW-AFFINITY
