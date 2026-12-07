@@ -111,3 +111,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Triggered LKI | ConditionDefined TriggeredNewCard / TriggeredAttacker | ? | LKI-TRIGGERED | 2026-12-07 |
 | open | Targeting | Spell with TargetMin$ 0 and no arrow refuses to resolve (Baral's Expertise with no bounce target) | ? | REMEMBERED-PLAY | 2026-12-07 |
 | open | Attach | CantAttach ValidCardToTarget$ (Auras cast at a permanent, e.g. Guardian Beast) stays manual when its Target$ matches | 1 | CANTATTACH | 2026-12-07 |
+| open | Attach | CantAttach statics whose selector answers Unknown (type tests while a type-changing static is out) leave the attach to the player | ? | CANTATTACH | 2026-12-07 |
