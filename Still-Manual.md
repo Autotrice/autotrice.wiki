@@ -303,3 +303,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Valid selectors | Card.ThisTurnEnteredYourHand (entered the zone this turn, in its owner's hand) trigger-valid form stays manual | 1 | THIS-TURN-ENTERED | 2026-12-07 |
 | open | Combat | Continuous.CanBlockAmount (block an additional creature) not enforced | ~20 | COMBAT-STATICS | 2026-12-07 |
 | open | Combat | CombatDamageToughness (assign damage by toughness) not applied in damage plan | ~16 | COMBAT-STATICS | 2026-12-07 |
+| open | Combat | AssignCombatDamageAsUnblocked optional choice in damage step | ~13 | COMBAT-STATICS | 2026-12-07 |
