@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- KW-PROTECTION: PR #414, protection_test 9, Protection 215/222; started KW-SUSPEND
 - KW-PROTECTION: PR https://github.com/DanFLewis/cockatrice-commander/pull/414, protection_test 9/9, forge_coverage_test
 - KW-MORPH: parked, files owned by 2-16 open PRs + needs proto fields; design in scratchpad/morph-owned.txt; started KW-CLASS
 - KW-ETBCOUNTER: #413 real-card tests added (14/14); started KW-CUMULATIVE-UPKEEP
