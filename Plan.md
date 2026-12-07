@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- LOYALTY-COST: PR #385, loyalty-only cost paid at activation w/o pay_cost, activate_ability_test 25/25; X loyalty held
 - STACK-MODE-LABEL: PR https://github.com/DanFLewis/webatrice/pull/230, SharedStackPanel.spec 19/19, tsc clean
 - COUNTER-ICON-SIZE: PR https://github.com/DanFLewis/webatrice/pull/229, SeatCard specs 154 pass, tsc clean
 - MODES-AT-CAST: PR https://github.com/DanFLewis/cockatrice-commander/pull/383, cast_modes/charm_num/cast_restrict pass; includes #371 #375
