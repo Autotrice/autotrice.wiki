@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- TRIGGER-MODES-3 PR #466 opened (Scry/Surveil/LandPlayed/CounterAddedOnce, +39), merge after #461/#457; sent to PR-WATCH.
 - STAPLES-2 PR #469 opened (player Protection from everything, +1); sent to PR-WATCH. Mana-cost Sac deferred to Next.
 - SEEK-MAKECARD PR #467 opened (+23); sent to PR-WATCH.
 - API-SMALL-1 PR #464 (+87) and MANA-QW PR #465 (+14) opened; sent to PR-WATCH.
