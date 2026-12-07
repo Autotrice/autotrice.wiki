@@ -24,6 +24,7 @@ This is the shared coordination doc for every Claude session and agent working o
 11. **Centralized state mutators.** Route core server transitions (`setCardTapped`, `moveCard`, `modifyCounters`, `dealDamage`, `changeLife`) through single authoritative helpers that emit triggers, run replacements, and record undo rather than duplicating hooks per call site.
 12. **No single-API filler slices.** New server slices must come from top items in a refreshed `deck-audit.md` or live-play bug reports; no low-frequency filler APIs as wave leaders or fillers.
 13. **GitHub is the source of truth for PRs.** Do not manually mirror open/merged PR tables in `Plan.md`. Keep `Plan.md` under ~20 KB by periodically archiving old `## Log` entries into dated archive pages.
+14. **Local resource budget (20 cores / 32 GB RAM).** Route all C++ configures/builds/compiling `ctest` runs through `bash C:/Users/Dan/projects/cockatrice-plans/build-slot.sh` (6 half-slots = 12 max jobs + memory guard: `--light` / `-j 2` for warm incremental partial builds, `--heavy` / `-j 4` for cold/proto/server builds), reuse `recycle-worktree.sh`, and build only targeted `--target`s. Route Webatrice `vitest` / `vite build` / `tsc` / `playwright` runs through `bash C:/Users/Dan/projects/cockatrice-plans/web-slot.sh` (2 slots; `--exclusive` for Playwright) and pass `--maxWorkers=3` (or `2` for single-spec runs) to Vitest instead of the 75%/15-worker default. Periodically run `clean-builds.sh` to trim stale merged build folders.
 
 ## Claims
 
