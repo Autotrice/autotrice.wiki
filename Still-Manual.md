@@ -283,3 +283,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Valid selectors | cmcLEX/cmcEQX on ChangeZone targets, Discard/Sacrifice picks, CopySpellAbility, Clone, and X from trigger values | ~14 | VALID-TAIL | 2026-12-07 |
 | open | ChangeZone | DefinedPlayer$ (each player / opponent / triggered player moves their own cards) | ~30 sole | CHANGEZONE-V4 | 2026-12-07 |
 | open | ChangeZone | TargetsWithDefinedController$ (targets restricted to a triggered player's graveyard) | ~24 sole | CHANGEZONE-V4 | 2026-12-07 |
+| open | ChangeZone | Shuffle$ True with no target or Defined (Cerulean Sphinx), from a hand, or Credit Voucher/See Beyond shapes; WithCountersType shapes, ConditionCheckSVar, Mandatory leftovers | ~3 sole + coupled | CHANGEZONE-V4 | 2026-12-07 |
