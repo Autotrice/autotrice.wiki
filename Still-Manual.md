@@ -107,3 +107,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Bolster | Bolster$ with RememberCards$ or with a subject param (Defined$/ValidTgts$/Choices$) | ~1 | BOLSTER | 2026-12-07 |
 | open | Triggered LKI | Defined$ TriggeredTarget / TriggeredPlayer for Discard and DealDamage | ~100 | LKI-TRIGGERED | 2026-12-07 |
 | open | Triggered LKI | ValidTgts ControlledBy TriggeredTarget / TriggeredDefendingPlayer selectors | ~79 | LKI-TRIGGERED | 2026-12-07 |
+| open | Triggered LKI | TriggeredNewCard from Sacrificed triggers and exile-origin returns | ? | LKI-TRIGGERED | 2026-12-07 |
