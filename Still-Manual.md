@@ -134,3 +134,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | SkipPhase | skipped phases stay manual | 11 | EXTRA-TURNS | 2026-12-07 |
 | open | ExtraTurnDelayedTrigger$ | delayed extra-turn triggers stay manual | few | EXTRA-TURNS | 2026-12-07 |
 | open | SkipUntap$ | skip-untap stays manual | few | EXTRA-TURNS | 2026-12-07 |
+| open | Extra-turn queue UI | no client event or notice for the queue | 0 | EXTRA-TURNS | 2026-12-07 |
