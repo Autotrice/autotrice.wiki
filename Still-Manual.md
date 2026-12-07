@@ -25,3 +25,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Dice and coins | RollDice with modifiers, result SVars or several dice is rolled by hand | ? | PR #398 | 2026-12-07 |
 | open | Dice and coins | FlipCoin with FlipUntilYouLose, Amount or per-player flips by hand | ? | PR #398 | 2026-12-07 |
 | open | Generic choice | AtRandom choices are rolled and applied by hand | ? | PR #395 | 2026-12-07 |
+| open | Loyalty cost | X loyalty costs (SubCounter X) are paid by hand | ? | PR #385 | 2026-12-07 |
