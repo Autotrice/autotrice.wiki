@@ -319,3 +319,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Amount expressions | $DifferentCardNames distinct names count (needs card name in CardFacts) | ~9 | EXPR-AMOUNTS-4 | 2026-12-07 |
 | open | Amount expressions | TargetedPlayer$LifeTotal/LifeLostThisTurn/DamageThisTurn/CardsDiscardedThisTurn and PlayerCountPropertyYou$ (no per-player stats in BoardView) | ~40 | EXPR-AMOUNTS-4 | 2026-12-07 |
 | open | Amount expressions | TriggerCount$Amount/TriggerRemembered/TriggeredTarget/ReplaceCount/ChosenNumber/Intensity/Imprinted/Enchanted$ (no event or chosen-value state carried to resolve) | ~120 | EXPR-AMOUNTS-4 | 2026-12-07 |
+| open | Animate | Animate RemoveAllAbilities (Humble, Dance of the Skywise, ...): the server has no ability-stripping layer | ~16 | CONT-GRANTS-4 | 2026-12-07 |
