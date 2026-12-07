@@ -296,3 +296,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Token AttachedTo | CopyPermanent with AttachedTo (copy enters attached), doubled Roles, several token owners | ~6 | TOKEN-ATTACHED | 2026-12-07 |
 | open | ChangeZone DefinedPlayer | DefinedPlayer$ as TriggeredPlayer/TriggeredCardController (needs trigger scope in the support check) and ParentTarget | ~7 | CHANGEZONE-V5 | 2026-12-07 |
 | open | ChangeZone DefinedPlayer | DefinedPlayer$ with Chooser$ (another player's hand/graveyard picked by the caster), Imprint/RememberChanged for non-caster players | ? | CHANGEZONE-V5 | 2026-12-07 |
+| open | GainControl | LoseControl$ UntilTheEndOfYourNextTurn / EndOfCombat / UntilSourceUnattached and static StaticCommandCheck durations | ~8 | GAINCONTROL-DURATION | 2026-12-07 |
