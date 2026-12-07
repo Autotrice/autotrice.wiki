@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #362 LOCK-TOKEN-SCRIPT rebased (dropped stray ownerIsPromised from GIFT WIP), merged f6e1174ea; lock_token_script_test 3/3 (tick 0125-L)
 - 2026-12-07 PR-WATCH: #367 CI-BASELINE-SERVER merged (6efa08ebb); fixes the 4 SqliteSubmissionTest exit SEGFAULTs; dispatched Linux run 47729684005 2681/2681 (tick 0125-L)
 - ATTACHED-BY-STATIC: PR https://github.com/DanFLewis/cockatrice-commander/pull/376, static 3/3 trigger 4/4, stacks #374
 - TARGET-UNIQUE: PR #375 (includes #373), target_unique_test 4/4 pass, coverage full 17972->17973
