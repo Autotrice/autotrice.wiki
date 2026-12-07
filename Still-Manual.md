@@ -154,3 +154,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Combat | MustBlock with several attackers and no BlockAllDefined$ True (block one of them): the players pick which | ~2 | COMBAT-REQS | 2026-12-07 |
 | open | Combat | CantBlockBy residual shapes (IsPresent with X.DefenderCtrl, CheckSVar conditions, EnchantedBy/noName/cmcEven selectors) stay unchecked | ~31 | COMBAT-REQS | 2026-12-07 |
 | open | Vote | StoreVoteNum$ (vote counts) | ~9 | MINIGAMES | 2026-12-07 |
+| open | Vote | Secretly$ / VoteCard / player votes | ~9 | MINIGAMES | 2026-12-07 |
