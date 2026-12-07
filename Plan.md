@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- EXTRA-TURNS #473 a7daf2850 (AddTurn/SkipTurn ~+42) stacked on #466; conflicts in server_game.h after #461 squash-merged, PR-WATCH to resolve after #466
 - PR-WATCH: merged #461 TRIGGER-GATES-2 (993a6663f); fix: werewolf conditions read previous TurnHistory (undo-aware)
 - PLAN-NEXT-3 wrote wave9-next-candidates-2.md (8 ranked). Started MANIFEST-FAMILY, ALTER-REPEAT, PUMP-PARAMS, COMBAT-REQS, MINIGAMES; REVEAL-LOOK waits on DIG/MAYLOOKAT, TRIGGER-MODES-4 on #461/#466, DAMAGE-PARAMS on #464/#470
 - PR-WATCH: #471 GAP-GUARD-ZERO squash d469aaa3d; rebased clean, gap_guard_test 5/5 from 2 dirs, nothing new flagged
