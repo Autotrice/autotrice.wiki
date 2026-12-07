@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Server Tests red on commander-rules: effect_static TriggersSupportCheck L569 + CombatRestriction.OtherLinesAreNone (#479); PR-WATCH CI-fix PR in prep, merges held until it lands
 - MAYPLAY-STATICS-2 #497 to PR-WATCH: +30 faces (price words read, host conditions gated); MayPlayLimit (~59) still manual; effect_static_test L569 Elsewhere fails, likely base
 - REDUCECOST-X #496 to PR-WATCH: +62 faces (Permanent off-bf, Historic, YourStartingLife); Devotion and multi-zone counts still manual
 - MINIGAMES-2 #495 to PR-WATCH: +37 faces, after #483; Clashed trigger + TwoPiles FaceDown/other zones still manual
