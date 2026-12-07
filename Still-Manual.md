@@ -136,3 +136,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | SkipUntap$ | skip-untap stays manual | few | EXTRA-TURNS | 2026-12-07 |
 | open | Extra-turn queue UI | no client event or notice for the queue | 0 | EXTRA-TURNS | 2026-12-07 |
 | open | Dig | Choser$ Targeted: the target player chooses instead of the caster | ~8 | DIG-PARAMS | 2026-12-07 |
+| open | Dig | Attacking$: Dig puts the creature onto the battlefield attacking | ~7 | DIG-PARAMS | 2026-12-07 |
