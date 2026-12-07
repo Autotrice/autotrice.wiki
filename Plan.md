@@ -91,6 +91,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- TRIG-DAMAGE-ONCE: PR opened, DamageDealtOnce blocker 40->0 faces; trigger_damage_done/damage_dealt_once/damage_done_offers tests pass
 - COUNT-EXPR: PR #363, ReduceCost-only faces 62->43, expr_eval+cost_change pass
 - CONT-ADDTRIGGER: PR #365, ability_grant_test+cont_addtrigger_test pass, AddTrigger sole 76->33
 - LOCK-TOKEN-SCRIPT: PR https://github.com/DanFLewis/cockatrice-commander/pull/362, lock_token_script_test+forge_coverage pass
