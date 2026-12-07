@@ -187,3 +187,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Triggers | Defined$ TriggeredTargetLKICopy / TriggeredTarget as a card (Destroy etc.) | 26 | DISCARD-TRIGGERED | 2026-12-07 |
 | open | Clash | trigger:Clashed (Mode$ Clashed triggers after a clash) and Clash with RememberClasher or more than one WinSubAbility shape | ~4 | MINIGAMES-2 | 2026-12-07 |
 | open | Damage | DamageDone.Prevent shapes needing combat relations (blockingSource, blockedBySource, attackersBandedWith), enchanted source, withFirst Strike, ValidCause/IsPresent, CheckSVar count | ~14 | DAMAGE-PARAMS-2 | 2026-12-07 |
+| open | Damage | param:DealDamage.DamageSource non-Self: Targeted on the same link (target deals damage to itself), TriggeredAttacker(LKICopy), Enchanted, Imprinted, ChosenCard; needs server_card_effects.cpp arm changes | ~13 | DAMAGE-PARAMS-2 | 2026-12-07 |
