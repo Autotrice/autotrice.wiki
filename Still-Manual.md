@@ -275,3 +275,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Saddle | Count$Valid/Branch on Card.Self+IsSaddled, SaddledThisTurn, Saddled/BecomesSaddled triggers, Creature.IsSaddled+YouCtrl | ? | TRIGGER-VALID-SADDLE | 2026-12-07 |
 | open | Triggers | wasCastByYou in comma-alternative selectors and the Card.wasCastByYou+Self word order | ? | TRIGGER-VALID-SADDLE | 2026-12-07 |
 | open | Saddle | Saddle TapPowerValue static (saddles as though power were 2 greater) | ? | TRIGGER-VALID-SADDLE | 2026-12-07 |
+| open | EachDamage | player and planeswalker recipients, ToEachOther, DividedAsYouChoose and ControlledBy-restricted forms stay manual | ~15 | API-SMALL-2 | 2026-12-07 |
