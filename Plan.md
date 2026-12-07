@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- REPLACE-QW #451 open (6f8659f8a), +1 face (Pir), replace_qw_test 6/6; unformatted; sent to PR-WATCH
 - SET-PT-STATION #450 open (91de4e9b8), +65 faces, set_pt_test 6/6 + 14 suites; sent to PR-WATCH with re-merge + format caveat
 - #446 ATTACH-NONSPELL (review fix: CantAttach gate to manual) and #449 STAPLES-1 merged; queued CANTATTACH generic evaluator
 - - 2026-12-07 PR-WATCH: merged #446 ATTACH-NONSPELL (5a3695a7d); fix: CantAttach statics now send attaches to manual; attach/equip/nonspell tests 6/11/10 pass with and without Forge.
