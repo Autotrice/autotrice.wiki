@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- CHANGEZONE-V2 #455 open (379617dc1), +37 faces, zone_effect_test 40; #450 merged; started CONT-GRANTS-2 + MANA-QW; sent #455 to PR-WATCH
 - PR-WATCH: merged webatrice #240 (WEB-235 commander dedupe on decklist load) as 21fbb96f6; diff replayed onto main, no code changes
 - PR-WATCH: merged #450 SET-PT-STATION (11036b67b) after rebase + clang-format 0e1eeed14; set_pt 6, card_effects 289, card_script 111, forge_coverage 1 pass
 - WEB-235 webatrice#240 open (2896b6a1c), commander dedupe in decklistParser, 53 specs pass; sent to PR-WATCH
