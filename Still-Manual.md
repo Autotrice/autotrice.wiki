@@ -321,3 +321,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Amount expressions | TriggerCount$Amount/TriggerRemembered/TriggeredTarget/ReplaceCount/ChosenNumber/Intensity/Imprinted/Enchanted$ (no event or chosen-value state carried to resolve) | ~120 | EXPR-AMOUNTS-4 | 2026-12-07 |
 | open | Animate | Animate RemoveAllAbilities (Humble, Dance of the Skywise, ...): the server has no ability-stripping layer | ~16 | CONT-GRANTS-4 | 2026-12-07 |
 | open | Animate | Animate Abilities$/staticAbilities$/Replacements$ grants (Banishing Knack, Dragonrage, ...): no timed per-object grant of activated abilities | ~28 | CONT-GRANTS-4 | 2026-12-07 |
+| open | Continuous | Static AddTrigger/AddStaticAbility/AddType and RemoveLandTypes/AddAllCreatureTypes on statics (Aether Syphon, Alpine Moon, ...): not started | ~80 | CONT-GRANTS-4 | 2026-12-07 |
