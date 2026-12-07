@@ -33,3 +33,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Ward | Ward with a non-mana cost, and Ward against abilities, is paid by hand | ? | PR #149 | 2026-12-07 |
 | open | Devour | Devour X and Devoured-count cards are counted by hand | ? | PR #305 | 2026-12-07 |
 | open | Granted abilities | granted mana abilities with SubAbility or conditions are run by hand | ? | PR #301 | 2026-12-07 |
+| open | Impulse play | MayPlay without mana cost, alt-cost or library-zone grants are tracked by hand | ? | PR #288 | 2026-12-07 |
