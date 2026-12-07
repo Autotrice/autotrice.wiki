@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PUMP-PARAMS #475 open (763a52092): KWChoice, EOT durations, Shroud grant; KW.Shroud 19 + KWChoice 18 faces off blockers
 - DIG-PARAMS #474 open (3880df54e, after #466): targeted Dig, Tapped, ExileFaceDown, target DigNum; +32 faces; WithMayLook waits on MAYLOOKAT
 - PR-WATCH: #466 TRIGGER-MODES-3 restacked+formatted (841f6cf0b), tests green; held for Dan's merge OK
 - EXTRA-TURNS #473 a7daf2850 (AddTurn/SkipTurn ~+42) stacked on #466; conflicts in server_game.h after #461 squash-merged, PR-WATCH to resolve after #466
