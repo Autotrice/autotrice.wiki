@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-06 PR-WATCH: 0420-P merged #377 4599cbc53, #378 a53d3ebd6, #379 76f3141b5; #376/#380 green, waiting on #400; #375 waiting on #373
 - KW-CASCADE: split out SPELLCAST-SELF (stack-self cast watcher, on #393); Cascade stacks on it; KW-STORM resumes after
 - KW-EVOKE: allowed small additive evoked flag (like buybackPaid), stacked on #415; started VALID-SELECTOR-EXT (8B #3, no PR yet)
 - KW-STORM: parked at STEP 0, needs stack-self SpellCast watcher in server_trigger_offers.cpp (9 open PRs); kw-storm-owned.txt
