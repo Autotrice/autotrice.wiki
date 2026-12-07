@@ -173,3 +173,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | AlterAttribute | Suspected: un-suspecting (Activate$ False) and Defined$ Valid ...IsSuspected selectors | ~4 | ALTER-ATTRIBUTE | 2026-12-07 |
 | open | AlterAttribute | Saddled, Harnessed, Plotted, Solved, Commander attributes (per-card state not built) | ~10 | ALTER-ATTRIBUTE | 2026-12-07 |
 | open | AlterAttribute | Prepared attribute (copy-cast stays manual) | ~20 | ALTER-ATTRIBUTE | 2026-12-07 |
+| open | Ring | Ring-bearer is legendary and can't be blocked by creatures with greater power (type add + combat restriction keyed to the bearer flag) | ? | RING-TEMPTS | 2026-12-07 |
