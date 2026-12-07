@@ -43,3 +43,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Player counters | rad counters and targeted-player PutCounter are added by hand | ? | PR #378 | 2026-12-07 |
 | open | Alternative cost | tapXType and ManaRestriction alternative costs are paid by hand | ? | PR #208 | 2026-12-07 |
 | open | Mana abilities | mana abilities with tapXType or discard costs are paid by hand | ? | PR #152 | 2026-12-07 |
+| open | Monstrous | Adapt and BecomeRenowned trigger modes are offered by hand | ? | PR #228 | 2026-12-07 |
