@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH CI4: merged #454 (2bf2031a9): stale SetState/CumulativeUpkeep tests after #443/#447, foretell cost-changer gap from #458; #448 closed (dup of #452)
 - #462 REPLACE-QW-2 merged d829a8e4d; gap: player +1-counter replacements only apply to direct player-counter effects; CHANGEZONE-V3 told to merge it
 - 2026-12-07 PR-WATCH: merged #462 REPLACE-QW-2 (d829a8e4d), clean rebase, no build
 - SACRIFICE-PARAMS started (candidates #7, SacrificeAll bundle + SacMessage/ConditionPresent; Amount left to EXPR-AMOUNTS-3)
