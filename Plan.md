@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- TARGET-UNIQUE: PR #375 (includes #373), target_unique_test 4/4 pass, coverage full 17972->17973
 - 2026-12-07 PR-WATCH: merged webatrice #227 CI-BASELINE-WEB (620f1e46c); fixes all 8 main Web Tests integration failures; dispatched Web Tests on head green.
 - ATTACHED-BY-VALID: PR #374, attached_by_trigger_test 4 pass, coverage full 17938->18039
 - DAMAGE-MAP: PR https://github.com/DanFLewis/cockatrice-commander/pull/373, divided_damage_test 8/8, +34 faces auto
