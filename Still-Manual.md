@@ -63,3 +63,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Pump | PumpAll NumAtt$/NumDef$ Double (double each creature's power) applied by hand | ? | #441 | 2026-12-07 |
 | open | Pump Double | NumDef$ Double ignores toughness changes planned earlier in the same resolve (NumAtt$ counts them) | ? | #441 | 2026-12-07 |
 | open | Pump Double | Double on a face-down subject (falls back to manual) | ? | #441 | 2026-12-07 |
+| open | Unless costs | non-mana unless cost asked of a targeted/countered player (unless:cost under Targeted/TargetedController payer) | ~40 | unless-costs | 2026-12-07 |
