@@ -109,3 +109,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Triggered LKI | ValidTgts ControlledBy TriggeredTarget / TriggeredDefendingPlayer selectors | ~79 | LKI-TRIGGERED | 2026-12-07 |
 | open | Triggered LKI | TriggeredNewCard from Sacrificed triggers and exile-origin returns | ? | LKI-TRIGGERED | 2026-12-07 |
 | open | Triggered LKI | ConditionDefined TriggeredNewCard / TriggeredAttacker | ? | LKI-TRIGGERED | 2026-12-07 |
+| open | Targeting | Spell with TargetMin$ 0 and no arrow refuses to resolve (Baral's Expertise with no bounce target) | ? | REMEMBERED-PLAY | 2026-12-07 |
