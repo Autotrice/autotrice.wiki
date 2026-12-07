@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 FLOW-REVIEW applied: owned.sh live check, no coverage-doc commits, 6 build slots, no level flip unless <120G, maxTurns 80, CI no-cancel #429, TEST-LIST + watchdog slices started, parked KW slices restarted
 - - 2026-12-07 PR-WATCH: 0420-O held #383 (cast_modes SecondCharm resolve refused, needs code fix), released
 - - 2026-12-07 PR-WATCH: 0420-O merged #387 b6b89f27c, #368 46e870326 (earlier #373, #374, #375)
 - 2026-12-07 PR-WATCH: #425 KW-EVOKE merged d246cf0cb; fixed hard-cast no-op sac offer via generic Card.Self+evoked selector; format.sh not run (no clang-format)
