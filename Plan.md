@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- FIGHT-DIVIDED #483 to PR-WATCH, +75 faces; AURA-ATTACH started stacked on fight-divided
 - PR-WATCH: #479 COMBAT-REQS squash-merged 4cdce1176 after #480 (clean replay, no rebuild)
 - 2026-12-07 PR-WATCH: #478 MINIGAMES Vote merged f07d5f6d9 (fix: votes in seat/turn order); vote_test+gap_guard_test 5/5 x2
 - ALTER-REPEAT #482 to PR-WATCH (Repeat fixed count, +2; AlterAttribute next); repeat_each Charm test 13/14 to check on base
