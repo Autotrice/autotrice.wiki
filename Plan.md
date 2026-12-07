@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-07 PR-WATCH: 0420-S merged #389 (a7c9d5686); #388/#391/#393 tested+fixed, waiting on CI-FIX #400; #390 held on #380, #392 held on #382.
 - KW-MADNESS: parked at STEP 0, needs madness-exiled state + exile alt-cast; files owned by #368 + many (kw-madness-owned.txt); started KW-STORM
 - KW-FORETELL: parked at STEP 0, needs foretold-turn field+proto, files owned by #368 #370 etc (foretell-owned.txt); shares fix w/ Suspend/Morph
 - KW-CLASS: PR #417 (github.com/DanFLewis/cockatrice-commander/pull/417), class_test 10 + card_script + forge_coverage pass
