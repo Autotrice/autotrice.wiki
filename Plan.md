@@ -31,7 +31,7 @@ This is the shared coordination doc for every Claude session and agent working o
 
 | Who | Branch / worktree | Area / files | Since |
 |---|---|---|---|
-| rules-loop session (Opus) and its workers | recycled worktrees, claims in scratchpad claims-*.txt | wave 9: (P1) `LKI-TRIGGERED`, `CHANGEZONE-V2`, `REMEMBERED-PLAY`; (P3) `K-TAIL`, `CANTATTACH`; (P2) `BOLSTER`, `DELAYED-TRIGGER`, `REPLACE-QW`; in review: `SET-PT-STATION` #450. Merged: #442 MORPH-TIDY, #443 CONDITION-GATE, #444 KW-SUSPEND2, #445 POPULATE, #447 UNLESS-COSTS, #446 ATTACH-NONSPELL, #449 STAPLES-1. Next when a slot frees: CONT-GRANTS-2 / MAYLOOKAT-TOPLIB after SET-PT-STATION (continuous.cpp), TRIGGER-GATES-2 after LKI/DELAYED (trigger offers), Foretell {2}; mana quick-wins wait for SET-PT-STATION (mana_ability) | 2026-12-07 |
+| rules-loop session (Opus) and its workers | recycled worktrees, claims in scratchpad claims-*.txt | wave 9: (P1) `LKI-TRIGGERED`, `CHANGEZONE-V2`, `REMEMBERED-PLAY`; (P3) `K-TAIL`, `CANTATTACH`, `FORETELL-PAY`; (P2) `BOLSTER`, `DELAYED-TRIGGER`, `REPLACE-QW`; in review: `SET-PT-STATION` #450. Merged: #442 MORPH-TIDY, #443 CONDITION-GATE, #444 KW-SUSPEND2, #445 POPULATE, #447 UNLESS-COSTS, #446 ATTACH-NONSPELL, #449 STAPLES-1. Next when a slot frees: CONT-GRANTS-2 / MAYLOOKAT-TOPLIB after SET-PT-STATION (continuous.cpp), TRIGGER-GATES-2 after LKI/DELAYED (trigger offers), Foretell {2}; mana quick-wins wait for SET-PT-STATION (mana_ability) | 2026-12-07 |
 
 ## Active Wave & Direction (Wave 9 — Shared Engine Primitives, Bundle Unlocks & Webatrice Parity)
 
