@@ -186,3 +186,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Valid selectors | ControlledBy TriggeredTarget in Valid$ filters (damage-trigger target's controller) | 23 | DISCARD-TRIGGERED | 2026-12-07 |
 | open | Triggers | Defined$ TriggeredTargetLKICopy / TriggeredTarget as a card (Destroy etc.) | 26 | DISCARD-TRIGGERED | 2026-12-07 |
 | open | Clash | trigger:Clashed (Mode$ Clashed triggers after a clash) and Clash with RememberClasher or more than one WinSubAbility shape | ~4 | MINIGAMES-2 | 2026-12-07 |
+| open | Damage | DamageDone.Prevent shapes needing combat relations (blockingSource, blockedBySource, attackersBandedWith), enchanted source, withFirst Strike, ValidCause/IsPresent, CheckSVar count | ~14 | DAMAGE-PARAMS-2 | 2026-12-07 |
