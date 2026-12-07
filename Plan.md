@@ -91,6 +91,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- LOCK-TOKEN-SCRIPT: PR https://github.com/DanFLewis/cockatrice-commander/pull/362, lock_token_script_test+forge_coverage pass
 - 2026-12-06 PLAN-AUDIT (Dan): Reset plan to Wave 8 (`wave8-plan.md`), archived Wave 6s–7 log to [[Plan-Log-Archive-2026-12-05-to-06]]. No feature freeze, but P0 #1 (`CI-BASELINE-SERVER` + `CI-BASELINE-WEB`) and P0 #2 (`pr-watch` hard merge gate) are top priority; cleaned up `pr-watch-queue.md` and `pr-watch-brief.md`.
 - Resumed SUBMIT-DB (#349 merged w/ follow-ups), LOCK-TOKEN-SCRIPT, PUMP-DEFINED; #355 ready (static 793->707); #354 rerunning; started COUNT-EXPR, TRIG-DAMAGE-ONCE
 - 2026-12-06 MANUAL-TOKEN-TYPES: cockatrice-commander#361 (token-script lookup + Command_CreateToken.types) & webatrice#225 (Types field + relatedCardActions wiring); server + web unit tests verified.
