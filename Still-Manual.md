@@ -1,0 +1,8 @@
+# Still manual
+
+Parts of recognised mechanics that the server does not automate yet: the player does them by hand. `docs/forge-coverage.md` counts these cards as enabled, so this page is where the leftovers are tracked and ranked (Plan rule 15).
+
+Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area>" "<what stays manual>" "<~faces or ?>" "<PR # or slice>"`. Close one with `manual-gap.sh --done "<what>" "<PR #>"`. Rank open rows by faces, the same way as coverage blockers.
+
+| Status | Area | What stays manual | Faces | Source | Added |
+|---|---|---|---|---|---|
