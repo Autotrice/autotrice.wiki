@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Started REDUCECOST-X (X-valued ReduceCost)
 - COMBAT-REQS-2 #490 (ExchangeControl +15, CantBlockBy DefenderCtrl) to PR-WATCH
 - Started ATTACH-PARAMS (Attach Choices/TargetMin/Move, token AttachedTo)
 - REVEAL-FROM-HAND #489 (api:Reveal, +15) to PR-WATCH; started DAMAGE-PARAMS-2 (after #488) and DISCARD-TRIGGERED
