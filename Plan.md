@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- GAINCONTROL-DURATION #517 handed to PR-WATCH (head 7b3bb8b2d incl. clang-format, +24 faces, until-source/timed control return)
 - - 2026-12-07 PR-WATCH: R515 merged #515 TOKEN-ATTACHED (dc286cb09); re-cast RespContextError was a test helper picking the undo-restored spell (duplicate arrow), strong test restored; declaration moved to effect_handler.h
 - candidates-4 written; started API-SMALL-3, COMBAT-STATICS, EXPR-AMOUNTS-4
 - 2026-12-07 PR-WATCH: #513 TRIGGER-GATES-3 merged fc337cb8b (clean rebase on #514, no fixes; follow-ups: server offer test for SpellCast/Attacks from Graveyard/Command, undo restore of activationCounted)
