@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 rules-loop: wave 9 started: SIM-CI-GATE, COV-AUDIT (P0), CONDITION-GATE, EXPR-COUNT-2 (P1); KW-MORPH + KW-SUSPEND2 resumed on plain commander-rules; CHANGEZONE-V2/REMEMBERED-PLAY wait for Suspend2, LKI-TRIGGERED for a free server_card_effects lane
 - 2026-12-07 PR-MERGE-ALL (Dan): Merged all 5 open server PRs in order (#436 CI fix -> #424 PCH -> #432 Madness 09528df + #434 Suspend-prereq 8d064b6 -> #435 Ninjutsu ae5c615); all targeted tests verified locally with ccache; 0 open PRs remain across server & webatrice.
 - 2026-12-07 WAVE9 (Dan): Cut wave9-plan.md (bundle-aware shared primitives + Commander staple quick-wins + server_card_effects modularization + Webatrice Saga/Morph lane) and updated Plan.md Rule 12 / Active Wave.
 - 2026-12-07
