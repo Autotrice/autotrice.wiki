@@ -38,10 +38,9 @@ This is the shared coordination doc for every Claude session and agent working o
 Open/merged PR tracking lives directly on GitHub (`DanFLewis/cockatrice-commander`, `DanFLewis/webatrice`). Active wave plan: `C:\Users\Dan\projects\cockatrice-plans\wave9-plan.md` (full 3-layer blocker dataset: `remaining-blockers-full.md`; `2b558b2bb` / `429d65cd9` baseline: `19,421` full / `54.8%`, `3,039` partial / `8.6%`, `13,011` manual / `36.7%`).
 
 ### P0 — Green Baselines, Wave 8 Drain & CI/Coverage Guardrails
-1. **Restore green `Server Tests` (`#436` `ci-fix-3b`)** — already green in `workflow_dispatch` run `47770011616`; merges first ahead of features. Keep `Web Tests` green on `webatrice/main`.
-2. **Land `#424` (`PCH-SHARE`)** once `commander-rules` is green; keep `pr-watch` merge gate enforced (`pr-watch-brief.md`).
-3. **Drain remaining Wave 8 in-flight PRs:** `#432` (`KW-MADNESS`), `#434` + `KW-SUSPEND2` (`KW-SUSPEND`), `#435` (`KW-NINJUTSU`), `KW-MORPH`.
-4. **Orchestrator unity & CI/coverage hardening:** keep the stateful `resolveImpl`/`undo` core unified in `server_card_effects.cpp` (routing self-contained APIs into `effects/*_handler.cpp` via `EffectHandler` + `ResolveUndoStep::Handler`); wire `sim_runner --tier=a` into `server-tests.yml` for 4P runtime regression gating; add informational `ValidTgts$` selector & `Cost$` v1 payability audits to `forge_coverage_test`.
+1. **Monitor `Server Tests` (`ae5c61514`) & keep `Web Tests` green:** `#436`, `#424`, `#432`, `#434`, and `#435` merged cleanly; keep `commander-rules` and `webatrice/main` green ahead of features (`pr-watch-brief.md`).
+2. **Drain remaining Wave 8 work:** `KW-SUSPEND2`, `KW-MORPH`, and `webatrice#238` (`vendor/cockatrice` bump).
+3. **Orchestrator unity & CI/coverage hardening:** keep the stateful `resolveImpl`/`undo` core unified in `server_card_effects.cpp` (routing self-contained APIs into `effects/*_handler.cpp` via `EffectHandler` + `ResolveUndoStep::Handler`); wire `sim_runner --tier=a` into `server-tests.yml` for 4P runtime regression gating; add informational `ValidTgts$` selector & `Cost$` v1 payability audits to `forge_coverage_test`.
 
 ### P1 — Tier 1: Shared Engine Primitives (Highest Overlap & Bundle Synergy)
 Because `8,621` (`53.7%`) of blocked faces have 2+ blockers, solving these 5 shared primitives clears **~2,700–3,000+ faces** directly (and Tier 1–2 combined lift automation from `54.8%` → `~67.4%` overall / `~70%+` paper Commander):
@@ -55,9 +54,9 @@ Because `8,621` (`53.7%`) of blocked faces have 2+ blockers, solving these 5 sha
 - **Coupled bundles:** `SET-PT-STATION` (`SetPower`+`SetToughness` on Continuous & `Station`: ~100+ faces, closes `Station` in `Still-Manual.md`), `CONT-GRANTS-2` (`AddSVar`+`AddTrigger`+`AddAbility`/`grants:*`: +281 cleared), `TRIGGER-GATES-2` (`Phase.TriggerZones`/`ValidPlayer`, `TriggerZones.Graveyard/Command/Exile`, `ChangesZone.Static`, `Werewolf`: +302 cleared), `ATTACH-NONSPELL` (92 cleared), `MAYLOOKAT-TOPLIB` (22 exact-3 / 12 decks), `POPULATE` (21 exact-3), `BOLSTER` (20 exact-3), `DELAYED-TRIGGER` (18+ exact-4), `UNLESS-COSTS` (203 cleared).
 - **Commander Staple Quick-Wins (`deck-audit.md`):** `valid:hasABasicLandType` (16 decks — *Boseiju*), `ChangeZoneAll.ValidTgts` + `targets:ChangeZoneAll` (16 decks — *Bojuka Bog*/*Rakdos Charm*/*Endurance*), `expr:Mana.Amount` (15 decks — *Mana Drain*/*Nykthos*), `reflect:Is` (12 decks — *Plaza of Heroes*/*Chrome Mox*), `defined:Pump.You` + `Protection from everything` (12 decks — *Teferi's Protection*/*The One Ring*), `trigger-mana:effect` (8 decks — *Kinnan*), `mana-cost:Sac<1/Creature>` (7 decks — altars), `replacement:Moved.DBTap` (17 sole weight).
 
-### P3 — Tier 3: `Still-Manual.md` Closures & Webatrice Parity (Currently 0 Open Web PRs)
+### P3 — Tier 3: `Still-Manual.md` Closures & Webatrice Parity (`webatrice#238` + 4 Open Issues)
 - **Server:** `SpellCast` triggers firing on casts from exile (closes 3 `Still-Manual.md` rows at once: Foretell, Madness, Cascade); Foretell `{2}` payment (`~55` faces); `ETBReplacement` (`264`) / `etbCounter` (`52`) / `Class` (`46`) `K:` gaps.
-- **Webatrice:** Morph/Disguise Cast face down & Turn face up UI (`~200` faces, largest `Still-Manual.md` item); Saga bug cluster (`#200`, `#195`, `#157`, `#129`); gameplay/deck bugs (`#133` *Summon: Bahamut*, `#108` Triome mana persistence, `#217` *Resurgent Belief*, `#94` lands tapping by `#` of opponents, `#235` duplicated commander).
+- **Webatrice:** Morph/Disguise Cast face down & Turn face up UI (`~200` faces, largest `Still-Manual.md` item); open issues now narrowed to 4 (`#217` Suspend in progress, `#133` *Summon: Bahamut* needs retesting, `#157` Saga UX awaiting close/keep decision, `#235` low-priority duplicated commander; `#200`, `#195`, `#129`, `#108`, `#94` closed).
 
 ## Plans written, slices still queued
 
