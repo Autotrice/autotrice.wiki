@@ -105,6 +105,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #433 CI CCACHE_SLOPPINESS merged (f286ddc1a)
 - - 2026-12-07 PR-WATCH: #431 KW-FORETELL NEEDS-CHANGE: no own-turn check on foretell; to fix queue (worktree kw-foretell kept)
 - KW-MADNESS: PR #432 open, madness_test 7/7, alt_cast_spec ok, proto ok; still-manual rows added
 - 2026-12-07 #383 + #426 merged; KW-MORPH proto slice starting in cockatrice-kw-morph; stacked slices re-merge commander-rules only
