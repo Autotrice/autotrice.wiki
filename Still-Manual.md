@@ -148,3 +148,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Earthbend | Earthbend keyword (implicit target land + return-on-death state) | ~23 | MANIFEST-FAMILY | 2026-12-07 |
 | open | Manifest | flip a manifested non-morph creature for its mana cost | ? | MANIFEST-FAMILY | 2026-12-07 |
 | open | Manifest | RememberManifested / Defined / DefinedPlayer / ValidTgts shapes of Manifest | ? | MANIFEST-FAMILY | 2026-12-07 |
+| open | Incubate | Times and computed Amount on Incubate | ? | MANIFEST-FAMILY | 2026-12-07 |
