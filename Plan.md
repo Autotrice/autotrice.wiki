@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Wave 10 early starts: MANA-PAYCOST, PUMP-AND-SUPPORT, SELECTOR-BLOCKING (on #519), AURA-ATTACH, WEB badges; COPY-EXCEPTIONS/TOKEN-OWNER/MANA-AMOUNT held for running file owners
 - 2026-12-07 PR-WATCH: #517 GAINCONTROL-DURATION held (live tasogare claim 23:15Z); tests green on rebase over dc286cb09; fix Untap 611.2b, LoseControl baseline, static running guard before merge
 - TRIGGER-MODES-4 #520 handed to PR-WATCH (head 8f0750b11, +43 faces, UnlockDoor + Room door state proto field 45, AttackersDeclaredOneTarget); TRIGGER-MODES-5 started stacked on #520
 - 2026-12-07 WAVE10-PLAN (Dan): Planned Wave 10 (15 PRs across silent Still-Manual fixes, submitted Commander staples, coupled multi-blocker bundles & Webatrice parity; 9 combined + 6 kept separate; 7 parallel-safe alongside Round 4) in wave10-plan.md.
