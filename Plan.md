@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #417 KW-CLASS merged 297af2582 (coverage 51.3->52.9%)
 - - 2026-12-07 PR-WATCH: 0420-S merged #388 f4439eb10, #391 4a78411e4, #393 0b8a791ad, #392 5ebc9b507; #390 held on open #380.
 - 2026-12-06 PR-WATCH 0420-V: merged #397 PUMP-HIDDEN-KW 92ea7874e; all six 0420-V PRs done
 - - 2026-12-06 PR-WATCH: 0420-P merged #376 cfe7b9a7e, #380 4f355c3f1; #375 held for #373; TokenEffectsTest row tests red on base after #381
