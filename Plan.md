@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- GAP-GUARD-ZERO #471 94a7972c8 CLEAN: gap_guard_test finds sources from any cwd, fails on 0 files; tap_untap 'asked' allowlisted
 - PR-WATCH: #470 CHANGEZONE-V3 squash 16c5d5937 (clean rebase, no fixes)
 - PR-WATCH: #468 SACRIFICE-PARAMS clean rebase, no fixes, squash-merged e85899215
 - PR-WATCH: #469 STAPLES-2 player protection merged 19c9caeb5 (clean rebase, no fixes)
