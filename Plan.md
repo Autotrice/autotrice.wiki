@@ -106,6 +106,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- TRIGGER-PARAMS-REST: PR #399, trigger_zones/trigger_spec/event_triggers tests pass, faces 18134->18209
 - DICE-AND-COINS: PR https://github.com/DanFLewis/cockatrice-commander/pull/398, dice_coins_test 4/4, forge_coverage pass
 - PUMP-HIDDEN-KW: PR #397 (DanFLewis/cockatrice-commander), card_eot_buffs_test 19/19, ~147 faces
 - VALID-PLAYER: PR https://github.com/DanFLewis/cockatrice-commander/pull/396, prevent_damage_test 8/8, sole valid:Player 53->6
