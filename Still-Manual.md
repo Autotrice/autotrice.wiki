@@ -99,3 +99,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Enters tapped | Behold unless-cost (enters tapped unless you behold a card): Theorist's Sanctum | ~1 | REPLACE-QW | 2026-12-07 |
 | open | Counters | finality counter: a creature with one that would die is not exiled instead (returned-with-finality cards place the counter only) | ? | CHANGEZONE-V2 | 2026-12-07 |
 | open | etbCounter | Convoked$Amount, Count$Compare, ExactManaCostGraveyard, ValidExile ExiledWithSource, PlayerCount*, ThisTurnCast, CheckSVar Mod/OtherRedCast counts and conditions | ~20 | K-TAIL | 2026-12-07 |
+| open | Mana spent at cast | Converge/Adamant/CastTotalManaSpent on a cast moved to the stack without Command_PayCost (spend unknown) | ? | K-TAIL | 2026-12-07 |
