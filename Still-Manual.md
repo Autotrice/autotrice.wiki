@@ -92,3 +92,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Delayed triggers | RememberObjects forms the delayed spec cannot read (Targeted.YouDontCtrl, TriggeredNewCardLKICopy) | ~3 | DELAYED-TRIGGER | 2026-12-07 |
 | open | Play | Play from a library or exile pool (Valid$ without IsRemembered, ValidZone$ Library/Exile) | ? | REMEMBERED-PLAY | 2026-12-07 |
 | open | Play | ValidSA$ cmcLEY/cmcLEZ selectors (Glamdring, Press the Enemy) | 2 | REMEMBERED-PLAY | 2026-12-07 |
+| open | Station | Station-gated AddTrigger/AddAbility/AddStaticAbility grants are applied by hand | ~15 | SET-PT-STATION | 2026-12-07 |
