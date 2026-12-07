@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #513 TRIGGER-GATES-3 merged fc337cb8b (clean rebase on #514, no fixes; follow-ups: server offer test for SpellCast/Attacks from Graveyard/Command, undo restore of activationCounted)
 - 2026-12-07 PR-WATCH: #514 CHARM-CHOICE-TAIL merged a3c3489df; YourLastCombat left manual (no per-player combat history; 2 faces), Combo W Chosen offers W unchosen
 - 2026-12-07 PR-WATCH: #512 VALID-TAIL merged fd710db6f (clean rebase on #511, no fixes; enchanted/HasCounters, X bound for DestroyAll/GainControl, +98 faces)
 - CHANGEZONE-V5 #516 handed to PR-WATCH (head fbc9ffc75 incl. clang-format, +22 faces, DefinedPlayer per-player choosers; includes #512, merge after it)
