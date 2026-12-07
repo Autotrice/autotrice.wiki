@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: #499 ATTACH-CHOICES merged b5b850ddf (fix: unjudgeable Choices$ candidates refuse instead of silent drop; Move$ gates host skip)
 - 2026-12-07 PR-WATCH: #493 ATTACH-PARAMS merged dd3081a1d (review clean, clean rebase after CI #486)
 - #498 TRIGGERED-TARGET-2 to PR-WATCH at ce039b349 (rebased on #492, merged #490, tests pass)
 - 2026-12-07 PR-WATCH: #484 RING-VENTURE merged ebd80e324 after CI fix #486 (CMakeLists conflict resolved; venture 6/6, gap_guard 5/5 x2)
