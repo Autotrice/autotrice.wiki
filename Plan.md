@@ -105,6 +105,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 PR-WATCH: merged DanFLewis/cockatrice-commander#394 (COV-REGEN9 / COV-KW-FIX) -> 429d65cd9; regenerated docs/forge-coverage.md at 2b558b2bb (54.8% fully automated, 55.9% abilities supported)
 - 2026-12-07
 - KW-NINJUTSU: PR #435, ninjutsu_test 3/3 storm 8/8 card_script 110/110, rest manual-gapped
 - 2026-12-07 PR-WATCH: #424 PCH-SHARE held. Fixed the GCC -fpie PCH reject (executables keep their own PCH, 3c1a4eb07). Server Tests fails only GapGuardTest.ManualPlayNotesRouteThroughTheRecorder, which also fails on commander-rules 7a5a79938; merge once base is green.
