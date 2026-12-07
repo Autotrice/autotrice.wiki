@@ -90,3 +90,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Delayed triggers | Delayed ChangesZone from a zone other than the battlefield (Origin Graveyard/Exile/Any, e.g. Jailbreak): delayed:ChangesZone.Origin | ? | DELAYED-TRIGGER | 2026-12-07 |
 | open | Delayed triggers | Delayed ChangesZone chains that read TriggeredCard to move the dead card (Cryptek, Melira): defined:ChangeZone.TriggeredCard | ~5 | DELAYED-TRIGGER | 2026-12-07 |
 | open | Delayed triggers | RememberObjects forms the delayed spec cannot read (Targeted.YouDontCtrl, TriggeredNewCardLKICopy) | ~3 | DELAYED-TRIGGER | 2026-12-07 |
+| open | Play | Play from a library or exile pool (Valid$ without IsRemembered, ValidZone$ Library/Exile) | ? | REMEMBERED-PLAY | 2026-12-07 |
