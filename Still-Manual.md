@@ -75,3 +75,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Link conditions | gates behind an earlier board change (apply-time evaluation) | ~56 | CONDITION-GATE | 2026-12-07 |
 | open | Link conditions | ConditionDefined RememberedLKI/Sacrificed/TriggeredCardLKICopy and ConditionZone off-battlefield | ~150 | CONDITION-GATE | 2026-12-07 |
 | open | Link conditions | Effect/ChangeZone/Draw gates with unsupported selectors | ~200 | CONDITION-GATE | 2026-12-07 |
+| open | Suspend | K:Suspend:X (not expanded) | ~5 | #444 | 2026-12-07 |
