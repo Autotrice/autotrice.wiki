@@ -6,7 +6,7 @@ This is the shared coordination doc for every Claude session and agent working o
 - **Client:** DanFLewis/webatrice. PRs go into `main`; local checkout `C:\Users\Dan\projects\webatrice`.
 - **Plans:** everything lives in `C:\Users\Dan\projects\cockatrice-plans\`. Each `plan-*.md` / `design-*.md` file is one design.
 - **Protocol numbers:** `proto-numbers.md` in `C:\Users\Dan\projects\cockatrice-plans\`.
-- **PR & coverage truth:** GitHub PRs/Issues are the source of truth for open and merged work; `deck-audit.md` and `docs/forge-coverage.md` (refreshed at each wave boundary) are the source of truth for coverage rankings.
+- **PR & coverage truth:** GitHub PRs/Issues are the source of truth for open and merged work; `docs/forge-coverage.md` (enabled-face counts / sole blockers, refreshed at each wave boundary) is the primary source of truth for server feature prioritization, with `deck-audit.md` and live-play issues as secondary Commander tie-breakers.
 
 ## Rules for everyone
 - Keep as many non-colliding slices running as possible; when the queue runs dry, plan further ahead (Dan 2026-12-05).
@@ -22,7 +22,7 @@ This is the shared coordination doc for every Claude session and agent working o
 9. **Green baselines, P0 CI priority & `pr-watch` merge gate.** Never normalize red tests on `main` / `commander-rules`. Do not freeze parallel non-colliding feature slices, **but** restoring green `Server Tests` (`commander-rules`) and `Web Tests` (`main`) baselines is always **P0 (highest priority)** and merges first. Hard `pr-watch` merge gate: never ignore a compile break or regression on HEAD as "pre-existing", and run the full fast suite (`ctest -LE bench` on server / `test:integration` on webatrice) locally before merging PRs that touch core resolver, undo, static/replacement, or board-interaction/websocket files. GitHub Actions runs coalesced post-merge `push`-only checks (`server-tests.yml` on `commander-rules`, `web-tests.yml` on `main`, `cancel-in-progress: true`); inherited upstream workflows stay muted to `workflow_dispatch:` only.
 10. **State lifecycle checklist.** Any server PR that adds fields to `Server_Card` or `Server_Game` must include a 1-line check in the PR body: cleared on zone change? serialized on reconnect? reverted on undo?
 11. **Centralized state mutators.** Route core server transitions (`setCardTapped`, `moveCard`, `modifyCounters`, `dealDamage`, `changeLife`) through single authoritative helpers that emit triggers, run replacements, and record undo rather than duplicating hooks per call site.
-12. **No single-API filler slices.** New server slices must come from top items in a refreshed `deck-audit.md` or live-play bug reports; no low-frequency filler APIs as wave leaders or fillers.
+12. **Rank by enabled faces (no low-yield fillers).** New server slices are prioritized by quantity of newly enabled card faces in a refreshed `docs/forge-coverage.md` (`Sole blockers` and shared-plumbing face counts, excluding shelved non-Commander modes like schemes/contraptions/Planechase/Alchemy), plus live-play bug reports; `deck-audit.md` serves as secondary Commander tie-breaking.
 13. **GitHub is the source of truth for PRs.** Do not manually mirror open/merged PR tables in `Plan.md`. Keep `Plan.md` under ~20 KB by periodically archiving old `## Log` entries into dated archive pages.
 14. **Local resource budget (20 cores / 32 GB RAM).** Route all C++ configures/builds/compiling `ctest` runs through `bash C:/Users/Dan/projects/cockatrice-plans/build-slot.sh` (6 half-slots = 12 max jobs + memory guard: `--light` / `-j 2` for warm incremental partial builds, `--heavy` / `-j 4` for cold/proto/server builds), reuse `recycle-worktree.sh`, and build only targeted `--target`s. Route Webatrice `vitest` / `vite build` / `tsc` / `playwright` runs through `bash C:/Users/Dan/projects/cockatrice-plans/web-slot.sh` (2 slots; `--exclusive` for Playwright) and pass `--maxWorkers=3` (or `2` for single-spec runs) to Vitest instead of the 75%/15-worker default. Periodically run `clean-builds.sh` to trim stale merged build folders.
 
@@ -50,10 +50,24 @@ Open/merged PR tracking lives directly on GitHub (`DanFLewis/cockatrice-commande
   - Webatrice `#226` (submodule bump to `163d94a74`): merge after `CI-BASELINE-WEB` (or refresh to latest `commander-rules`).
   - Webatrice `#220` (`web-submissions`): rebase cleanly onto `main` after `#226`, dropping already-merged `#212`–`#215` commits and `packages/sockatrice/proto-overlay/*`.
 - **Cleanup follow-up:** Remove obsolete `scripts/pull_submissions.py` (merged in `#334`, replaced by `#349` `SUBMIT-DB`).
-- **Wave-boundary hygiene:** Prune stale merged git worktrees (currently 372 across both repos) via `clean-builds.sh` + `git worktree prune` into a small recycled pool; fix the 13 malformed seed deck `# commander:` headers in `docs/priority-decks/`; regenerate `deck-audit.md` + `docs/forge-coverage.md` (`COV-REGEN9`); wire `sim_runner --tier=a` into `server-tests.yml`.
+- **Wave-boundary hygiene:** Regenerate `docs/forge-coverage.md` (`COV-REGEN9`, priority refresh after `CI-BASELINE-SERVER` + `#362` so Wave 8B face counts reflect `#342`–`#367`) and `deck-audit.md` (after fixing the 13 malformed seed deck `# commander:` headers in `docs/priority-decks/`); prune stale merged git worktrees (currently 372 across both repos) via `clean-builds.sh` + `git worktree prune` into a small recycled pool; wire `sim_runner --tier=a` into `server-tests.yml`.
 
-### P2 — Parallel Feature & Live-Play Slices (keep moving, no freeze)
-- **Server:** Continue deck-weighted & gap-driven slices (`COUNT-EXPR`, `TRIG-DAMAGE-ONCE`, `LOCK-TOKEN-SCRIPT` `#362`, then top blockers from refreshed post-`#360` `deck-audit.md`).
+### P2 — Wave 8B: High-Yield Enabled-Face Slices (Server) & Live-Play Bugs (Webatrice)
+- **Server (ranked by newly enabled faces in `docs/forge-coverage.md` — `090babf8a` baseline, re-ranked after `COV-REGEN9`; excl. shelved modes):**
+  - **In flight:** `COUNT-EXPR` (`#363`, 545 `(expr)` sole faces), `TRIG-DAMAGE-ONCE` (40–41 sole), `CONT-ADDTRIGGER` (`#365`, 76 sole), `LOCK-TOKEN-SCRIPT` (`#362`), plus `OPT-ATTACK-COST`, `CANT-TARGET`, `ALTCOST-SVAR`, `PANHARMONICON`.
+  - **Next highest face-yield queue:**
+    1. `PUMP-HIDDEN-KW` (~147 sole faces: `can't block` 72, `doesn't untap next untap` 52, `P/T switched` 23)
+    2. `TRIGGER-PARAMS` (~186 sole faces: `SpellCast.TargetsValid` 62, `Drawn.Number` 54, `TriggerZones.Graveyard/Command` 40, `Attacks.NoResolvingCheck` 30)
+    3. `VALID-SELECTOR-EXT` (~135 sole faces / 673 group: `valid:Player` 54, `valid:cmcLEX` 31, `wasDealtDamageThisTurn` 25, `equipped`/`Attached` 25)
+    4. `CONTINUOUS-ADD-TRIGGER` (~124 sole faces: `AddTrigger` 76 via `#365`, `AddAbility.Pump` 26, `AddAbility.DealDamage` 22)
+    5. `CHANGEZONE-DURATION` (~112 sole faces: `ChangeZone.Duration` exile-until-leaves 62, `DefinedPlayer` 26, `WithCountersType` 24)
+    6. `ANIMATE-POLISH` (~95 sole faces: `animate:remove-types` 48, `animate:colors` 47)
+    7. `DICE-AND-COINS` (~98 sole faces: `RollDice` 50, `FlipCoin` 48)
+    8. `DRAW-AND-UNLESS` (~90 sole faces: `Draw.ValidTgts` 37, `unless:cost:X/Y/Discard` 53)
+    9. `REPLACEMENT-DAMAGE` (~82 sole faces: `DmgTwice` 22, `Prevent` 21, `Moved.ETBTapped` 21, `DBReplace` 18)
+    10. `PUTCOUNTER-PLAYER` (~74 sole faces: `defined:PutCounter.You` 74 — energy/experience/poison/rad/ticket)
+    11. `GENERIC-CHOICE` (62 sole faces: `api:GenericChoice`)
+    12. `TOKEN-ATEOT` (~42 sole faces: `token-param:AtEOT` 25, `RememberTokens` 17)
 - **Webatrice / Live-Play Bugs:** Triage and fix open player bug issues on `DanFLewis/webatrice`: Sagas (`#200`, `#195`, `#157`, `#129`), *Summon: Bahamut* (`#133`), MDFC tapped lands (`#110`), Triome mana persistence (`#108`), *Resurgent Belief* / Suspend (`#217`), and verify/close any already resolved (`#120`, `#107`, `#222`).
 
 ## Plans written, slices still queued
@@ -91,6 +105,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-06 DIRECTION (Dan): Rank Wave 8B server slices by enabled-face quantity in docs/forge-coverage.md (sole blockers + shared plumbing, excl. shelved modes) rather than deck-audit.md; Rule 12 and wave8-plan.md updated.
 - Tick: CI red both (#367 ready, web #227 WIP); started OPT-ATTACK-COST, CANT-TARGET, ALTCOST-SVAR, PANHARMONICON (stacked on #365/#366)
 - CI-BASELINE-SERVER: #367 verified locally (30/30, exit 0); ready for Dan to merge first
 - Slice briefs now require recycle-worktree.sh for worktrees and build-slot.sh / web-slot.sh for every build and test run (rule 14)
