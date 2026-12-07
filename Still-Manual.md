@@ -50,7 +50,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | done #444 | Suspend | RemoveCounter on a card in exile | ? | KW-SUSPEND | 2026-12-07 |
 | done #444 | Suspend | Haste for a creature cast via suspend (needs a suspended flag) | ? | KW-SUSPEND | 2026-12-07 |
 | done #444 | Suspend | Hand ability timing (sorcery speed unless instant/flash) | ? | KW-SUSPEND | 2026-12-07 |
-| open | Suspend | K:Suspend expansion into hand ability + upkeep trigger | ? | KW-SUSPEND | 2026-12-07 |
+| done #444 | Suspend | K:Suspend expansion into hand ability + upkeep trigger | ? | KW-SUSPEND | 2026-12-07 |
 | open | Modal spells | Modes chosen at cast: support still checked on every mode, so one unsupported mode makes the spell manual | ? | #383 (PR-WATCH) | 2026-12-07 |
 | open | Ninjutsu | Commander ninjutsu (K:Commander ninjutsu, activated from the command zone) stays manual | ? | KW-NINJUTSU | 2026-12-07 |
 | open | Ninjutsu | Declare-blockers-step timing is not enforced; the unblocked-attacker pick only needs blockers confirmed | ? | KW-NINJUTSU | 2026-12-07 |
