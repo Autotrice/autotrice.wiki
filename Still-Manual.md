@@ -376,3 +376,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mill | redirect to hand/library, or RememberMilled while redirected | ? | w10-mill-redirect-undo | 2026-12-08 |
 | open | Costs | BeholdExile: exiled card is not recorded as ExiledWith, so the leaves-the-battlefield return is by hand | 5 | w10-beholdexile-cost | 2026-12-08 |
 | open | Mill | library-top redirect; RememberMilled + exile redirect before a graveyard fetch; Shuffle/Reveal redirect bodies | ? | w10-mill-redirect-remember | 2026-12-08 |
+| open | Damage amounts | DividedAsYouChoose$ X and DealDamage Defined$ TriggeredPlayer / TriggeredPlayer-based and other trigger-object amounts stay manual | ? | w11-expr-deal-damage | 2026-12-08 |
