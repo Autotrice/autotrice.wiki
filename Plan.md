@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07 19:50 orchestrator: launched w10-spellcast-exile-grave, w10-graveyard-redirect-mill-counter, w10-changezone-reanimate (slice-worker/sonnet); 4 in flight; 5h 6%, weekly 55%; HEAD red, P0 #537 open
 - control-timestamp-returnto -> #540 (#517 until-source layering, #505 static recompute; owned.sh not run)
 - cardfacts-name-manacost -> #539 (Devotion, DevotionDual, DifferentCardNames; CardFacts name/manaCost)
 - w10-copy-exceptions #538: Clone exceptions AddTypes/AddKeywords/SetPT; Next: token-copy exceptions, NonLegendary, TriggeredCardLKICopy
