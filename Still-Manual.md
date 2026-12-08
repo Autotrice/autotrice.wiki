@@ -367,3 +367,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Triggers | Transformed on transforming tokens and copies of DFCs (noteTransformed skips them) | ? | #534 | 2026-12-07 |
 | open | Triggers | CounterAdded PlayerTurn$, counters on players, >50 counters in one change | ? | #534 | 2026-12-07 |
 | open | Copy | CopyPermanent TriggeredCardLKICopy when the card last seen was a token, copy, face down or other face; NonLegendary/AddTypes token exceptions (Miirym, Vaultborn Tyrant) | ? | w10-copy-lki-triggered | 2026-12-07 |
+| open | ChangeZone | OriginAlternative$ with AttachedTo/DifferentNames/DestinationAlternative/targets | ? | w10-changezone-origin-alt | 2026-12-07 |
