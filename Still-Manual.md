@@ -387,3 +387,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChooseCard | choose from hand: follow-ups unsupported (perpetual Pump/Animate on hand cards, ChangeZone Origin Hand Defined ChosenCard); parser/prompt side parked on local branch of w11-choosecard-hand | ? | w11-choosecard-hand | 2026-12-08 |
 | open | ChooseCard | choose a card from your hand: follow-ups (Pump PumpZone/Duration, Defined$ ChosenCard from Hand, Perpetual) unsupported, so reading ChoiceZone$ Hand alone adds 0 faces/abilities | ~11 | w11-choosecard-hand | 2026-12-08 |
 | open | SetState | count gate after non-token effects (needs execute-time re-read) | ? | w12-branch-removeall | 2026-12-08 |
+| open | Combat | Effect statics: AssignNoCombatDamage, Creature.RememberedPlayerCtrl, MustAttack a remembered/chosen player | ~50 | w11-static-combat | 2026-12-08 |
