@@ -339,3 +339,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Connive | Connive N (ConniveNum$ X) stays manual: multi-step draw/discard prompts | ~3 | API-SMALL-4 | 2026-12-07 |
 | open | Earthbend | Earthbend keyword stays manual: needs animate land plus return-on-death delayed trigger from the keyword | ~24 | API-SMALL-4 | 2026-12-07 |
 | open | Animate grants | Animate staticAbilities$ / Replacements$ grants | ~16 | CONT-GRANTS-5 | 2026-12-07 |
+| open | Animate grants | Animate RemoveAllAbilities$ (needs a lose-abilities layer) | ~16 | CONT-GRANTS-5 | 2026-12-07 |
