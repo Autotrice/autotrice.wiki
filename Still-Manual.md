@@ -343,3 +343,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Continuous static grants | AddType/RemoveLandTypes/AddAllCreatureTypes statics (TypeGrant lives in mana_ability.cpp, owned by W10-STAPLES-MANA-AMOUNT) and AddStaticAbility | ~45 | CONT-GRANTS-5 | 2026-12-07 |
 | open | Continuous static grants | AddTrigger grants whose own trigger line is manual (no change to the grant path) | ~25 | CONT-GRANTS-5 | 2026-12-07 |
 | open | Animate grants | Animate Abilities$ with mana abilities, activation limits or zones, or an unpayable cost | ? | CONT-GRANTS-5 | 2026-12-07 |
+| open | Token | RememberTokens chains that Pump/DestroyAll/AtEOT on the remembered tokens (Mardu Charm, Martial Coup, White Sun's Twilight, Elemental Appeal) | ~6 | TOKEN-TAIL | 2026-12-07 |
