@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- W11-REVEAL-DIG: PeekAndReveal RevealValid/RevealOptional landed (+22 faces); DigMultiple, RevealYouChoose left
 - W11-API: PermanentCreature + Earthbend landed; Empower left (needs Jace token). 5h 5%/wk 59% at launch
 - w11-targets-many-none PR #561
 - w11-expr-deal-damage PR #560
