@@ -346,3 +346,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Token | RememberTokens chains that Pump/DestroyAll/AtEOT on the remembered tokens (Mardu Charm, Martial Coup, White Sun's Twilight, Elemental Appeal) | ~6 | TOKEN-TAIL | 2026-12-07 |
 | open | Token | Attach after RememberTokens with Optional/Choices/Condition (Ajani's Chosen, Nahiri) and optional-pay Token (Dwarven Hammer) | ~4 | TOKEN-TAIL | 2026-12-07 |
 | open | Token | CopyPermanent with AttachedTo (Arna Kennerud Skycaptain, Domesticated Mammoth, Peacekeeper Avatar) | ~3 | TOKEN-TAIL | 2026-12-07 |
+| open | Webatrice badges | Ring-bearer permanent not badged (ringBearer not in ServerInfo_Card; needs proto field) | ? | webatrice #245 | 2026-12-07 |
