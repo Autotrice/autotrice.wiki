@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w10-mill-redirect-remember PR #559
 - w10-beholdexile-cost PR #558 (5h 3%+, wk 59%)
 - 2026-12-08
 - PR-WATCH: merged #551 (w10-pump-count-terms) as 7ad1538a4 after review fixes 2b3e5d1e0 (library-size test, conceded players skipped)
