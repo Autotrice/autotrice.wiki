@@ -354,3 +354,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Triggers | ValidCard Creature.DamagedBy trigger-valid | 14 | TRIGGER-MODES-5 | 2026-12-07 |
 | open | Triggers | trigger:Always state triggers | 41 | TRIGGER-MODES-5 | 2026-12-07 |
 | open | Triggers | CounterAdded ValidSource$, CounterType lists/Any; Transformed ResolvedLimit$ | ? | TRIGGER-MODES-5 | 2026-12-07 |
+| open | Selectors | inZoneBattlefield selector property | ? | TRIGGER-MODES-5 | 2026-12-07 |
