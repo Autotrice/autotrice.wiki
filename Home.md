@@ -23,7 +23,8 @@
 ---
 
 ## Active Operations & Reference
-- **[[wave10-plan]]** — Wave 10 PR backlog (silent `Still-Manual` fixes, Commander staples, coupled bundles, Webatrice parity).
+- **[[wave11-plan]]** — Active Wave 11 PR backlog (`17` disjoint slices ranked from `COV-REGEN11`).
+- **[[wave10-plan]]** — Wave 10 PR backlog (nearly complete; see [[Current-Priorities]]).
 - **[[proto-numbers]]** — Reserved protobuf field/command/event numbers across parallel branches.
 - **[[deck-audit]]** — Priority Commander deck coverage audit (3 submitted + 51 seed decks).
 - **[[Still-Manual]]** — Silent partial-automation gaps tracked via `manual-gap.sh`.

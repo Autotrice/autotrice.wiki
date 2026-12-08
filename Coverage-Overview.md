@@ -2,22 +2,24 @@
 
 Human-readable summary of card automation across `DanFLewis/cockatrice-commander`.
 
-> **Baseline note:** Exact face counts below come from the latest regenerated `docs/forge-coverage.md` (`95d89260a`, `COV-REGEN10` on 2026-12-07, **prior to Wave 9 Rounds 4–5 and Wave 10 merges `#505`–`#544`**). Running zero-LLM `COV-REGEN11` via `regen-coverage.sh` is queued next to measure the current post-Wave-10 numbers.
+> **Baseline note (`COV-REGEN11`, `f97208904` via PR #557 on 2026-12-08):** Updated from `COV-REGEN10` (`95d89260a`). Wave 9 R4–5 and Wave 10 lifted full automation by **`+1,164` faces (`60.2%` -> `63.5%`)**.
 
 ---
 
-## 1. Latest Full Baseline (`95d89260a`)
+## 1. Latest Full Baseline (`f97208904`)
 
 ### All Magic Cards (`34,482` cards / `35,471` faces)
 
-| Metric | Count | Share | Meaning |
-|---|---:|---:|---|
-| **Fully automated** | **21,365** | **60.2%** | Every ability/static/replacement is supported (includes 2,398 vanilla faces, 6.8%) |
-| **Partly automated** | **2,970** | **8.4%** | At least one ability works automatically; another part is still blocked |
-| **Manual** | **11,136** | **31.4%** | Nothing automated yet (includes ~946 shelved non-Commander/Alchemy/Planechase/Un-set/Ante faces) |
-| **Anything automated** | **21,904** | **61.8%** | Full + faces with partial automation |
-| **Abilities supported** | 22,771 / 36,850 | 61.8% | Individual `A:`/`T:`/`S:`/`R:` abilities recognized |
-| **Spell abilities (`SP$`)** | 4,639 / 7,774 | 59.7% | Instant/sorcery/spell effects supported |
+| Metric | Count | Share | Delta vs `95d89260a` |
+|---|---:|---:|---:|
+| **Fully automated** | **22,529** | **63.5%** | **+1,164 (+3.3 pts)** |
+| **Partly automated** | **2,715** | **7.7%** | -255 (-0.7 pts) |
+| **Manual** | **10,227** | **28.8%** | -909 (-2.6 pts) |
+| **Anything automated** | **22,813** | **64.3%** | **+909 (+2.5 pts)** |
+| **Abilities supported** | 23,950 / 36,850 | 65.0% | +1,179 (+3.2 pts) |
+| **Spell abilities (`SP$`)** | 4,827 / 7,774 | 62.1% | +188 (+2.4 pts) |
+| **Vanilla / no-ability faces** | 2,398 | 6.8% | — |
+| **Vetoed by static/replacement** | 2,457 | 6.9% | -190 |
 
 ### Priority Commander Decks (`54` decks: `3` submitted + `51` seed — [[deck-audit]])
 

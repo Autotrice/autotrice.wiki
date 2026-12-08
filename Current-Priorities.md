@@ -10,31 +10,23 @@ Live operational priorities across `DanFLewis/cockatrice-commander` (`commander-
 
 ---
 
-## P1 — Active Wave 10 Backlog ([[wave10-plan]])
+## P1 — Active Wave 11 Backlog ([[wave11-plan]]) + Wave 10 Finishers
 
-### Shipped (Wave 10)
-- `#524` `W10-AURA-ATTACH` · `#525` `W10-COUPLED-PUMP-AND-SUPPORT` (`Support$ N`) · `#526` `W10-SELECTOR-BLOCKING-AND-AUDIT` · `#529` `W10-STAPLES-MANA-AMOUNT` · `#532` `W10-MANA-PAYCOST-BUNDLE` · `#536` `API-SMALL-4` (`Detain`) · `#538` `W10-COPY-EXCEPTIONS` (row 11a) · `#542` `W10-SPELLCAST-EXILE-AND-GRAVE` · `#543` `W10-CHANGEZONE-REANIMATE` (row 9a `StaticEffect`) · `#544` `W10-GRAVEYARD-REDIRECT-MILL-COUNTER` (`Counter`) · `webatrice#245` (`W10-WEB-MECHANIC-BADGES`).
+Wave 10 shipped (`#524`–`#554`, lifting full coverage `+1,164` faces to **63.5%** in `COV-REGEN11` PR `#557`). Two Wave 10 PRs remain open (`#552` `W10-COPY-EXCEPTIONS-COMMON`, `#555` `W10-EXILEDWITH-LEFTOVERS` — both awaiting rebase onto `f97208904`).
 
-### In Review / Draining
-- `#539` `cardfacts-name-manacost` (`Devotion`, `DifferentCardNames`)
-- `#540` `control-timestamp-returnto`
-- `#541` `W10-TOKEN-OWNER-TARGETED` (`server_card_effects.cpp` currently locked by `#541` until merged)
-
-### Queued Next (Disjoint Server Slices)
-1. **`w10-coupled-pump-support` (row 12a remainder):** `expr:Pump.NumAtt` + `expr:Pump.NumDef` (`effects/pump.cpp`, `effects/pump_arm.cpp`).
-2. **`w10-keyword-counters-sba` (row 5):** Keyword counters in `grantedKeywordsOf`/`combatKeywordsOf` + `SbaFinding::CounterCancel` (`CR 704.5q`).
-3. **`w10-copy-lki-triggered` (row 11b):** `defined:CopyPermanent.TriggeredCardLKICopy` (*Miirym*, *Vaultborn Tyrant*, *Astral Dragon*).
-4. **`w10-etb-triggers` (row 2):** Non-token effect ETB triggers + token `applyEnterReplacements` (`server_game.cpp`, `server_abstract_participant.cpp`).
-5. **`w10-changezone-origin-alt` (row 9b):** `param:ChangeZone.OriginAlternative` (*Finale of Devastation*, *Invasion of Ikoria*).
-6. **Held on `#541` (`server_card_effects.cpp`):** Row 8 `W10-STAPLES-CHOSENTYPE-AND-CANTCHANGELIFE` (*Roaming Throne*, *Teferi's Protection*), `W10-MILL-REDIRECT-UNDO`, and Row 14 `W10-CHANGEZONE-MILL-PICK` (after row 9 finishes).
-7. **Leftovers / Design-Heavy:** `COPY-TOKEN-EXCEPTIONS`, `COPY-NONLEGENDARY`, `W10-CHANGEZONE-EXILEDWITH` (row 9c), `SPELLCAST` Foretell cost gating / Madness flow tests, `AddPhase/SkipPhase` phase queue, `Earthbend`, `ConniveNum`, `Animate` `RemoveAllAbilities`.
+### Immediate Disjoint Wave 11 Queue ([[wave11-plan]])
+1. **Row 1 `W11-EXPR-DEAL-DAMAGE`** (`expr:DealDamage.NumDmg` / `DividedAsYouChoose`, `TriggeredPlayer`) $\rightarrow$ then Row 2 `W11-EXPR-DRAW-AND-LIFE` (91 sole faces) $\rightarrow$ Row 3 `W11-TOKEN-EXPR-AND-PUMP`.
+2. **Row 4 `W11-PUMP-DURATION-AND-HAND`** (`Pump.Duration` / `choosecard:zone.Hand`).
+3. **Row 5 `W11-TARGETS-MANY-AND-NONE`** (`targets:many` / `targets:none` / `AllValid`).
+4. **Row 6 `W11-UNTAP-PARAMS-AND-CANTPREVENT`** $\rightarrow$ then Row 12 `W11-CONT-UNTIL-HOST-LEAVES-COMBAT` $\rightarrow$ Row 13 `W11-CONT-REMOVE-TYPE-AND-SVAR`.
+5. **Row 7 `W11-TRIGGER-ABILITYCAST-EXPLOITED`** (`86` sole faces) $\rightarrow$ then Row 8 `W11-TRIGGER-PHASE-ISPRESENT` $\rightarrow$ Row 9 `W11-TRIGGER-COMMITCRIME-DAYTIME`.
+6. **Rows 14–16 (disjoint):** `W11-API-PERMANENT-CREATURE-EMPOWER` (`55` sole), `W11-STILL-MANUAL-REVEAL-DIG` (`~82` Still-Manual), `W11-STILL-MANUAL-MANA-RESTRICTED` (`~177` Still-Manual + *Kinnan*).
+7. **After `#555` merges:** Row 10 `W11-CHANGEZONE-MILL-PICK` & Row 11 `W11-CHANGEZONE-SHUFFLE-STACK`.
 
 ---
 
-## P2 — Wave 10 Boundary Hygiene (`COV-REGEN11`)
-Once the Wave 10 queue drains:
-1. Run zero-LLM `bash C:/Users/Dan/projects/cockatrice-plans/regen-coverage.sh --open-pr` to update `docs/forge-coverage.md`, `seam-map.md`, and `remaining-blockers-full.md`.
-2. Refresh [[deck-audit]] (`deck_audit_driver`) so Wave 11 ranks against post-Wave-10 numbers.
+## P2 — Merge `COV-REGEN11` (#557) & Refresh `deck-audit`
+- Merge `COV-REGEN11` (`PR #557`) into `commander-rules` and refresh [[deck-audit]] (`deck_audit_driver`) to update Commander deck percentages.
 
 ---
 
