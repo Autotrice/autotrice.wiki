@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- cmd-ghyrson-damage #609: DamageDone DamageAmount$ + DealDamage TriggeredTarget
 - cmd-tam-proliferate #608: Proliferate Amount$ + PlaneswalkerType count (5h 0%/wk 63% at launch)
 - PR drainer: merged #606 #603 (cockatrice-commander); deferred #602 (active review comment by tasogare-digitalily); webatrice 0 open PRs
 - 2026-12-08 PR #607: fetch_submissions.py + triage_gaps cursor upgrade
