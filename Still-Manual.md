@@ -366,3 +366,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Connive | discard choice is made before the draw ("The card you draw" is blind); should use the PROMPT-AFTER revealsDraw path that Draw->Discard uses, which handlers can't reach yet | ~34 | #523 | 2026-12-07 |
 | open | Triggers | Transformed on transforming tokens and copies of DFCs (noteTransformed skips them) | ? | #534 | 2026-12-07 |
 | open | Triggers | CounterAdded PlayerTurn$, counters on players, >50 counters in one change | ? | #534 | 2026-12-07 |
+| open | Copy | CopyPermanent TriggeredCardLKICopy when the card last seen was a token, copy, face down or other face; NonLegendary/AddTypes token exceptions (Miirym, Vaultborn Tyrant) | ? | w10-copy-lki-triggered | 2026-12-07 |
