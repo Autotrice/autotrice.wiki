@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w14-charm-repeat: no PR, Charm repeats need server_card_effects (held #565); retry after merge
 - #582 w12-putcounter-params opened
 - #581 w11-changezoneall-shuffle opened (staples1 Rakdos Charm failure unverified vs base)
 - #580 w13-prevent-repl opened; 5h 7%/wk 61% at launch
