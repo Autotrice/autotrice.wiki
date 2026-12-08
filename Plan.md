@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Budget: applied Fable token advice (budget-rules.md): max 6 in flight, Sonnet-only slices, 60-request cap, launch gate 5h%+2.5x(n+1)<=85, no launches before 19:31 reset
 - CHANGEZONE-V6 #531 in review (+181 faces incl. merge; TargetsWithDefinedController); ParentTarget left manual
 - TOKEN-TAIL #530 in review (+172 faces: token ActivationZone, Attach after RememberTokens, Role uniqueness)
 - REPLACE-MOVED-2 #528 in review (+27 faces: global ETBTapped, AddToken); W10-WEB-BADGES webatrice #245 in review
