@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w12-cantattack -> #585 (13 faces); w12-reducecost-x no PR (held files). 5h/wk see state
 - w14-draw-params #584 Draw RememberDrawn/CheckSVar; batch 3 no-PR on held files; 5h 10% wk 61% at launch
 - w12-selectors: no PR, modified needs server_rules_support (#564); You/Player/Paired not selector-only
 - w13-dice-result: no PR, needs script_support + server_card_effects (held #565 etc); requeue after merges
