@@ -332,3 +332,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Branch | Branch sides after an earlier effect link (branch:after-*) and Branch.ValidTgts (own target) stay manual | ~25 | BRANCH-SUBABILITY | 2026-12-07 |
 | open | Aura | Aura resolved with no arrow drawn is attached by hand; Enchant-player Curses and multi/unreadable Enchant restrictions stay manual | ? | W10-AURA-ATTACH | 2026-12-07 |
 | open | Mana | PersistentMana and RestrictValid on Mana (Klauth, Radha, Tanuki, Tundra Fumarole) | ~6 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
+| open | Mana | Count$Devotion.Chosen mana amount (Nykthos, Nyx Lotus; needs CardFacts mana cost) | 2 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
