@@ -364,3 +364,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | PayCost | snow sources not tracked: snow shard paid with any mana; Phyrexian life not checked against life total | ~20 | W10-MANA-PAYCOST-BUNDLE | 2026-12-07 |
 | open | Granted abilities | web client lacks ability_key support for granted mana sources; land-targeted AddAbility not vetoed | ? | W10-MANA-PAYCOST-BUNDLE | 2026-12-07 |
 | open | Connive | discard choice is made before the draw ("The card you draw" is blind); should use the PROMPT-AFTER revealsDraw path that Draw->Discard uses, which handlers can't reach yet | ~34 | #523 | 2026-12-07 |
+| open | Triggers | Transformed on transforming tokens and copies of DFCs (noteTransformed skips them) | ? | #534 | 2026-12-07 |
