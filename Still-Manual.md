@@ -402,3 +402,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Draw | RememberDrawn chains whose later links read the drawn cards' zone or pick among them (discard, reveal, Defined Remembered), or that follow another effect | ~28 | w14-draw-params | 2026-12-08 |
 | open | Cost statics | ReduceCost Amount$ X: remaining counts need count_expr/valid_selector nodes plus pricing-board data (exile, hand cards, commander casts, starting player, attack/damage history, chosen number, speed, modified, attackingYou) | ~35 | w12-reducecost-x | 2026-12-08 |
 | open | Combat | CantAttack(,CantBlock): attackedLastTurn, ExtraTurn, attackedBySourceThisTurn, max speed/blessing/damage-to-opps/lowest-hand SVars, soulbond, chosen direction, castSpellThisTurn selectors | ~8 | w12-cantattack | 2026-12-08 |
+| open | Dice | RollDice Amount$2 / difference, RememberSVarAmount after a roll, as-enters rolls | ~20 | w15-rolldice-resultsvar | 2026-12-08 |
