@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: merged #550 W10-CHOSENTYPE-CANTCHANGELIFE as c6ef73a6c (format fix 70f3210c6; targeted tests green both FORGE_CARDSFOLDER modes).
 - W10 pump count terms PR open
 - W10 ChosenType + CantChangeLife PR open
 - 2026-12-08 PR-WATCH: merged #547 W10-COPY-LKI after #539; rebased, targeted tests green both cardsfolder modes
