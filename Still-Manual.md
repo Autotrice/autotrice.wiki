@@ -335,3 +335,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mana | Count$Devotion.Chosen mana amount (Nykthos, Nyx Lotus; needs CardFacts mana cost) | 2 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
 | open | Mana | Mana amounts from TriggerObjectsAttackers$Amount, TriggeredAttacker$CardPower, CastTotalManaSpent, RememberCounteredCMC delayed mana (Fangorn, Mana Drain family) | ~8 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
 | open | Mana | Mana amounts needing namedX / sharesCreatureTypeWith TriggeredCard selectors (Rite of Flame, Mana Echoes) | 2 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
+| open | Turn structure | AddPhase (extra combat/main phases) and SkipPhase stay manual: need a turn-phase script queue in Server_Game | ~24 | API-SMALL-4 | 2026-12-07 |
