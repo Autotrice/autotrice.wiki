@@ -333,3 +333,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Aura | Aura resolved with no arrow drawn is attached by hand; Enchant-player Curses and multi/unreadable Enchant restrictions stay manual | ? | W10-AURA-ATTACH | 2026-12-07 |
 | open | Mana | PersistentMana and RestrictValid on Mana (Klauth, Radha, Tanuki, Tundra Fumarole) | ~6 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
 | open | Mana | Count$Devotion.Chosen mana amount (Nykthos, Nyx Lotus; needs CardFacts mana cost) | 2 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
+| open | Mana | Mana amounts from TriggerObjectsAttackers$Amount, TriggeredAttacker$CardPower, CastTotalManaSpent, RememberCounteredCMC delayed mana (Fangorn, Mana Drain family) | ~8 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
