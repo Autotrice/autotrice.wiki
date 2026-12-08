@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w10-keyword-counters-sba PR #546; 5h 14% wk 56% at launch
 - PR-WATCH: merged #543 CHANGEZONE-STATIC as 7ed6554f2 (fix 85faecec0: support check refuses StaticEffect$ from non-battlefield/graveyard origins; coverage unchanged)
 - 2026-12-07 PR-WATCH: merged #544 W10-GRAVEYARD-REDIRECT-MILL-COUNTER as 3b3ff3771 (dropped #541's stacked commits, format fix 3f0034963; #541 still open)
 - 2026-12-08 PR-WATCH: merged #536 API-SMALL-4 Detain as 4fe0e5ce5 (no fixes; api_small_4 4/4 and gap_guard 5/5, with and without cardsfolder).
