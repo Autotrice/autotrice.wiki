@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: #526 W10-SELECTOR-BLOCKING-AND-AUDIT merged 40e9a668a (fixes: audit uses TargetSpec, blocking gated on confirmed blocks; ValidTgts 97.1%)
 - 2026-12-08 PR-WATCH: #530 TOKEN-TAIL merged be6b43e13 after #535; fix 4ea553eb4 (older Role leaves only when the new Role attaches)
 - 2026-12-08 PR-WATCH: #527 BRANCH-SUBABILITY merged 7a6798f99 after CI fix #535; card_script_test green on merge
 - 2026-12-07 PR-WATCH merged #528 REPLACE-MOVED-2 as c285147 (fixes: AddToken that-many, 616.1 refusals, 614.12 self/simultaneous)
