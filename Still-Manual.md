@@ -337,3 +337,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mana | Mana amounts needing namedX / sharesCreatureTypeWith TriggeredCard selectors (Rite of Flame, Mana Echoes) | 2 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
 | open | Turn structure | AddPhase (extra combat/main phases) and SkipPhase stay manual: need a turn-phase script queue in Server_Game | ~24 | API-SMALL-4 | 2026-12-07 |
 | open | Connive | Connive N (ConniveNum$ X) stays manual: multi-step draw/discard prompts | ~3 | API-SMALL-4 | 2026-12-07 |
+| open | Earthbend | Earthbend keyword stays manual: needs animate land plus return-on-death delayed trigger from the keyword | ~24 | API-SMALL-4 | 2026-12-07 |
