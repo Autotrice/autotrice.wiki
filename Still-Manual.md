@@ -390,3 +390,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Combat | Effect statics: AssignNoCombatDamage, Creature.RememberedPlayerCtrl, MustAttack a remembered/chosen player | ~50 | w11-static-combat | 2026-12-08 |
 | open | Triggers | trigger:Mutates: server has no mutate (merged permanents), so no event to fire it | 32 | w12-trigger-mutate | 2026-12-08 |
 | open | Triggers | ChangesZone Static$ True with a non-Cleanup chain (as-enters choices, remember/forget bookkeeping) stays manual | ? | w12-trigger-mutate | 2026-12-08 |
+| open | Turn structure | SkipPhase, Charm CanRepeatModes, prompts after a sacrifice (waiting on open PRs) | ? | w14-skipphase-goad-charm | 2026-12-08 |
