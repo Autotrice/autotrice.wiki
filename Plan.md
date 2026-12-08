@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR-WATCH: merged #554 W10-MILL-REDIRECT-UNDO as 46bda8638 (clang-format fix fc11eb9c1; 4 targeted tests pass both cardsfolder modes)
 - w10-exiledwith-leftovers: #555 ChangeZoneAll + spell exiles recorded; BeholdExile left
 - w10-mill-redirect-undo: #554 mill applies exile redirects (MillExile undo); 5h 27%+ weekly 58%
 - 2026-12-08 PR-WATCH: merged #553 W10-CHANGEZONE-EXILEDWITH (5a2f83003); format fix 745f1c563, targeted tests green both FORGE modes
