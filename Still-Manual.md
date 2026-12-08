@@ -360,3 +360,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | ChangeZone WithCounters | ? | CHANGEZONE-V6 | 2026-12-07 |
 | open | ChangeZone | ChangeZone AttachedTo | ? | CHANGEZONE-V6 | 2026-12-07 |
 | open | ChangeZone | ChangeZone GainControl (waits for #517) | ? | CHANGEZONE-V6 | 2026-12-07 |
+| open | PayCost | ReduceCost leaves non-generic/colored shards unchanged | ? | W10-MANA-PAYCOST-BUNDLE | 2026-12-07 |
