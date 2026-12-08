@@ -379,3 +379,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Damage amounts | DividedAsYouChoose$ X and DealDamage Defined$ TriggeredPlayer / TriggeredPlayer-based and other trigger-object amounts stay manual | ? | w11-expr-deal-damage | 2026-12-08 |
 | open | PeekAndReveal | RevealValid$ Card.sharesCreatureTypeWith (Kinship), ImprintRevealed$ | 12 | w11-reveal-dig | 2026-12-08 |
 | open | DigMultiple | api:DigMultiple needs a rules check and resolve arm | 12 | w11-reveal-dig | 2026-12-08 |
+| open | Effects | api:Empower (Jace planeswalker token with loyalty abilities) | 10 | w11-api-permcreature | 2026-12-08 |
