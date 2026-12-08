@@ -375,3 +375,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | ExiledWith record is only made by ChangeZone moves from the source's triggers/abilities; cost exiles (BeholdExile), ChangeZoneAll and spell exiles are not recorded, and the return is refused | ? | w10-changezone-exiledwith | 2026-12-07 |
 | open | Mill | redirect to hand/library, or RememberMilled while redirected | ? | w10-mill-redirect-undo | 2026-12-08 |
 | open | Costs | BeholdExile: exiled card is not recorded as ExiledWith, so the leaves-the-battlefield return is by hand | 5 | w10-beholdexile-cost | 2026-12-08 |
+| open | Mill | library-top redirect; RememberMilled + exile redirect before a graveyard fetch; Shuffle/Reveal redirect bodies | ? | w10-mill-redirect-remember | 2026-12-08 |
