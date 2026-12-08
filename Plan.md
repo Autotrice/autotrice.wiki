@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- W10 pump count terms PR open
 - W10 ChosenType + CantChangeLife PR open
 - 2026-12-08 PR-WATCH: merged #547 W10-COPY-LKI after #539; rebased, targeted tests green both cardsfolder modes
 - W10 OriginAlternative PR open (5h/weekly at launch 20%/57%)
