@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-08 PR-WATCH: merged #525 W10-COUPLED-PUMP-AND-SUPPORT (a0537f946) after CI-fix #535; Support$ N automated, +14 faces.
 - 2026-12-08 PR-WATCH: merged #524 W10-AURA-ATTACH (a1eefba97) after CI fix #535; added protection-refusal test ae655fa6e
 - - 2026-12-08 PR-WATCH: merged #535 CI fix (stale ThisTurnEntered/Fear/GE2 expectations) as ccf2a582d; 10 test exes green both FORGE_CARDSFOLDER modes.
 - 2026-12-07
