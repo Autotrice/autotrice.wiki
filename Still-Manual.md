@@ -358,3 +358,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | ChangeZone TargetsWithDefinedController ParentTarget and DefinedPlayer ParentTarget (Krosan Reclamation) | 32 | CHANGEZONE-V6 | 2026-12-07 |
 | open | ChangeZone | ChangeZone Phase-trigger TriggeredPlayer DefinedPlayer (Braids) | ? | CHANGEZONE-V6 | 2026-12-07 |
 | open | ChangeZone | ChangeZone WithCounters | ? | CHANGEZONE-V6 | 2026-12-07 |
+| open | ChangeZone | ChangeZone AttachedTo | ? | CHANGEZONE-V6 | 2026-12-07 |
