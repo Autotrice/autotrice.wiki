@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w10-changezone-exiledwith: PR #553; also edits server_effect_statics.h, server_game.cpp, defined_spec
 - w10-copy-exceptions-common: PR #552; also edits server_sba.cpp; legendary selectors leftover after #551
 - PR-WATCH: merged #549 W10-CHANGEZONE OriginAlternative$ (f26fcb50a); clang-format fix 8139b839a
 - PR-WATCH: merged #550 W10-CHOSENTYPE-CANTCHANGELIFE as c6ef73a6c (format fix 70f3210c6; targeted tests green both FORGE_CARDSFOLDER modes).
