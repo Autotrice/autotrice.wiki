@@ -341,3 +341,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Animate grants | Animate staticAbilities$ / Replacements$ grants | ~16 | CONT-GRANTS-5 | 2026-12-07 |
 | open | Animate grants | Animate RemoveAllAbilities$ (needs a lose-abilities layer) | ~16 | CONT-GRANTS-5 | 2026-12-07 |
 | open | Continuous static grants | AddType/RemoveLandTypes/AddAllCreatureTypes statics (TypeGrant lives in mana_ability.cpp, owned by W10-STAPLES-MANA-AMOUNT) and AddStaticAbility | ~45 | CONT-GRANTS-5 | 2026-12-07 |
+| open | Continuous static grants | AddTrigger grants whose own trigger line is manual (no change to the grant path) | ~25 | CONT-GRANTS-5 | 2026-12-07 |
