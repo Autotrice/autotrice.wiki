@@ -244,7 +244,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mana | TapForMana refuses whenever a Blood Moon-style land-type-overwriting or ManaConvert static is on the battlefield (tap lands by hand) | ? | PR #39 | 2026-12-07 |
 | open | PayCost | Command_PayCost returns Unsupported for Phyrexian, snow, and twobrid mana shards (and ReduceCost leaves non-generic/colored shards unchanged) | ~60 | PR #36, #61, #79 | 2026-12-07 |
 | open | Granted keywords | Mode$ Continuous \| AddKeyword$ (and Effect \| AddKeyword$) grants of Riot, Myriad, Undying, Persist, Dethrone, Evolve, Training, Mentor, Battle cry, Cascade, Exalted, Prowess, Melee, Hexproof, Shroud, Ward:N, Flash, and Convoke are display-only | ~17+ | PR #142, #339 | 2026-12-07 |
-| open | Granted abilities | Command_PayCost auto-payer skips mana abilities granted by AddAbility$ statics (tap via Command_TapForMana or by hand) | ~96 | PR #301 | 2026-12-07 |
+| done 532 | Granted abilities | Command_PayCost auto-payer skips mana abilities granted by AddAbility$ statics (tap via Command_TapForMana or by hand) | ~96 | PR #301 | 2026-12-07 |
 | open | ChangeTargets | redirecting an activated/triggered ability on the stack (TargetType$ Activated/Triggered/SpellAbility), a multi-target spell, or a face-down spell refuses at resolve time | ~15 | PR #253 | 2026-12-07 |
 | open | Amass | Amass refuses at resolve when a token doubler/tripler creates >1 Army, an Army token was planned earlier in the resolve, or a type-changing static is out | ? | PR #252, #313 | 2026-12-07 |
 | open | Discard | Mode$ RevealYouChoose shows the target's hand only to the caster privately without revealing or logging it to the table | ~82 | PR #267 | 2026-12-07 |
