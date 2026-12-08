@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- #580 w13-prevent-repl opened; 5h 7%/wk 61% at launch
 - W14 play-exile: ChooseCard from exile, Play Defined$ ChosenCard/Imprinted/ExiledWith; +42 abilities
 - W13 chooser: Chooser$/DefinedPlayer$ targeted picks; ~+72 faces; 5h 5% wk 60%
 - W13 remembered/AtEOT: CopyPermanent AtEOT$, ImmediateTrigger RememberObjects partial; 5h 5% wk 60%
