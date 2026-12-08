@@ -362,3 +362,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | ChangeZone GainControl (waits for #517) | ? | CHANGEZONE-V6 | 2026-12-07 |
 | open | PayCost | ReduceCost leaves non-generic/colored shards unchanged | ? | W10-MANA-PAYCOST-BUNDLE | 2026-12-07 |
 | open | PayCost | snow sources not tracked: snow shard paid with any mana; Phyrexian life not checked against life total | ~20 | W10-MANA-PAYCOST-BUNDLE | 2026-12-07 |
+| open | Granted abilities | web client lacks ability_key support for granted mana sources; land-targeted AddAbility not vetoed | ? | W10-MANA-PAYCOST-BUNDLE | 2026-12-07 |
