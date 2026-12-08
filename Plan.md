@@ -4,8 +4,8 @@ This is the shared coordination doc for every Claude session and agent working o
 
 - **Server:** DanFLewis/cockatrice-commander. PRs go into `commander-rules`; local checkout `C:\Users\Dan\projects\cockatrice`.
 - **Client:** DanFLewis/webatrice. PRs go into `main`; local checkout `C:\Users\Dan\projects\webatrice`.
-- **Plans:** everything lives in `C:\Users\Dan\projects\cockatrice-plans\`. Each `plan-*.md` / `design-*.md` file is one design.
-- **Protocol numbers:** `proto-numbers.md` in `C:\Users\Dan\projects\cockatrice-plans\`.
+- **Plans:** shared plans and design docs live in this wiki (`cockatrice-commander.wiki`, e.g. [[Home]], each `plan-*` / `design-*` / `wave*-plan` page). Local helper scripts remain in `C:\Users\Dan\projects\cockatrice-plans\`.
+- **Protocol numbers:** [[proto-numbers]] in this wiki (`proto-numbers.md`).
 - **PR & coverage truth:** GitHub PRs/Issues are the source of truth for open and merged work; `docs/forge-coverage.md` (enabled-face counts / sole blockers, refreshed at each wave boundary) is the primary source of truth for server feature prioritization, with `deck-audit.md` and live-play issues as secondary Commander tie-breakers.
 
 ## Rules for everyone
@@ -60,10 +60,10 @@ Because `8,621` (`53.7%`) of blocked faces have 2+ blockers, solving these 5 sha
 
 ## Plans written, slices still queued
 
-Active planning and design docs in `C:\Users\Dan\projects\cockatrice-plans\` (`wave7-plan.md` and `wave8-plan.md` retired/draining; earlier completed subsystem `plan-*.md` files remain for reference):
-- **Active wave, blockers & PR queue:** `wave9-plan.md` (Round 4 in flight via `wave9-next-candidates-4.md`), `wave10-plan.md` (queued next: silent `Still-Manual` fixes, submitted Commander staples, coupled bundles & Webatrice parity), `remaining-blockers-full.md`, `pr-watch-queue.md`, `pr-watch-brief.md`, `deck-audit.md`.
-- **Webatrice UX:** `plan-combat-ux.md`, `plan-counters-ux.md`, `plan-webatrice-ux-polish.md`.
-- **Reference designs:** `design-i009-tgtzone-stack.md`, `design-phasing.md`, `design-4p-simulator.md`, `design-priority-decks.md`.
+Planning and design docs live in this wiki (see [[Home]]; [[wave7-plan]] and [[wave8-plan]] retired/draining; earlier completed subsystem `plan-*` files remain for reference):
+- **Active wave, blockers & PR queue:** [[wave9-plan]] (Round 4 in flight via [[wave9-next-candidates-4]]), [[wave10-plan]] (queued next: silent `Still-Manual` fixes, submitted Commander staples, coupled bundles & Webatrice parity), [[remaining-blockers-full]], [[deck-audit]] (local PR-watch queues in `cockatrice-plans\pr-watch-queue.md`, `pr-watch-brief.md`).
+- **Webatrice UX:** [[plan-combat-ux]], [[plan-counters-ux]], [[plan-webatrice-ux-polish]].
+- **Reference designs:** [[design-i009-tgtzone-stack]], [[design-phasing]], [[design-4p-simulator]], [[design-priority-decks]].
 
 ## Decisions for you
 
