@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- REPLACE-MOVED-2 #528 in review (+27 faces: global ETBTapped, AddToken); W10-WEB-BADGES webatrice #245 in review
 - BRANCH-SUBABILITY #527 in review: Branch check uses trigger scope and target (+5 faces); mana SubAbility riders left manual
 - - 2026-12-07 PR-WATCH: #522 CONT-GRANTS-4 fixed (ee0ae9c6d: Animate land types drive intrinsic mana; AddAllCreatureTypes timestamp order), tested; HOLD until CI-fix PR merges
 - W10-SELECTOR-BLOCKING #526 in review: blocking facts from CombatState, ValidTgts audit 76.7%->97.1% supported; 0 faces moved
