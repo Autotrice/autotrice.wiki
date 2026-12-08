@@ -406,3 +406,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Triggers | TriggerObjectsAttackers$ GreatestCardPower / Valid reads | ? | cmd-choco-dignum | 2026-12-08 |
 | open | Damage triggers | DamageAmount$ on DamageDoneOnce/DamageDealtOnce; DealDamage Defined$ TriggeredTargetController; emblems | ? | cmd-ghyrson-damage | 2026-12-08 |
 | open | Activated abilities | Exhaust$ True mana abilities (mana path has no once-per-object tracking); APIs with their own param allow-lists also stay manual | ? | cmd-loot-exhaust | 2026-12-08 |
+| open | Costs | ReduceCost/RaiseCost amounts: starting player, targeted-object counts, attacked/discarded this turn, library or ExiledWithSource counts | ~13 sole | reducecost-computed | 2026-12-08 |
