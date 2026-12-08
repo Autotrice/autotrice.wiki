@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Play ForgetPlayed + library cast fix (Spock)
 - phase trigger CheckDefinedPlayer + command-zone presence (Marchesa, Oloro)
 - ci-fix stale phase TriggeredPlayer expectation
 - PR Drainer (flash): commander merged 8 (#579,#588,#594,#595,#596,#597,#598,#599), skipped 2 deferred (#589,#593); webatrice (HEAD_CI RED_TESTS) merged 1 (#246).
