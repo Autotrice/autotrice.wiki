@@ -349,3 +349,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Webatrice badges | Ring-bearer permanent not badged (ringBearer not in ServerInfo_Card; needs proto field) | ? | webatrice #245 | 2026-12-07 |
 | open | Triggers | trigger:AbilityCast mode (ability activation triggers) | 28 | TRIGGER-MODES-5 | 2026-12-07 |
 | open | Triggers | trigger:Exploited mode | 23 | TRIGGER-MODES-5 | 2026-12-07 |
+| open | Triggers | trigger:RolledDie mode | 11 | TRIGGER-MODES-5 | 2026-12-07 |
