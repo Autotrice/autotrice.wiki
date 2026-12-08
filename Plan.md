@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07
 - PR-WATCH: #534 TRIGGER-MODES-5 reviewed+tested at 017646d7f, held for #535 (ready to merge)
 - 2026-12-08 PR-WATCH: #527 BRANCH-SUBABILITY reviewed OK at d3dde6090, held for CI fix #535
 - #529 W10-STAPLES-MANA-AMOUNT: Combo Any/colours with any Amount (+4 faces); count_expr.cpp untouched, CARDFACTS hold freed
