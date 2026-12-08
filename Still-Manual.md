@@ -389,3 +389,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | SetState | count gate after non-token effects (needs execute-time re-read) | ? | w12-branch-removeall | 2026-12-08 |
 | open | Combat | Effect statics: AssignNoCombatDamage, Creature.RememberedPlayerCtrl, MustAttack a remembered/chosen player | ~50 | w11-static-combat | 2026-12-08 |
 | open | Triggers | trigger:Mutates: server has no mutate (merged permanents), so no event to fire it | 32 | w12-trigger-mutate | 2026-12-08 |
+| open | Triggers | ChangesZone Static$ True with a non-Cleanup chain (as-enters choices, remember/forget bookkeeping) stays manual | ? | w12-trigger-mutate | 2026-12-08 |
