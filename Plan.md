@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w12-trigger-mutate: DamagedBy triggers, pure-Cleanup Static
 - w11-static-combat: EffectSource statics, CanAttackDefender, MustAttack You
 - w13-reveal-peek: PeekAndReveal.Defined (06:xx)
 - w12-branch-removeall: PR #569 (+3 faces; rest needs server_card_effects/count_expr)
