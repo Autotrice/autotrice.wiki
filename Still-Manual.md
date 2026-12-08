@@ -371,3 +371,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Statics | Metallic Mimic-style ETBReplacement:Other (other creatures of the chosen type enter with a counter) | ? | w10-chosentype-cantchangelife | 2026-12-07 |
 | open | Statics | CantGainLife with ValidPlayer Player.IsRemembered / EnchantedBy | 3 | w10-chosentype-cantchangelife | 2026-12-07 |
 | open | Count expressions | Pump amounts from blockingTriggeredAttacker, TriggeredAttacker/Blocker power, ChosenNumber, TopOfLibraryCMC, CardsDiscardedThisTurn | ? | w10-pump-count-terms | 2026-12-07 |
+| open | Copy | NonLegendary token copies still read as Legendary to selectors/factsOf (legend rule is handled); needs server_rules_support after #551 | ? | w10-copy-exceptions-common | 2026-12-07 |
