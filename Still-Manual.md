@@ -398,3 +398,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Combat | CombatDamageToughness static not enforced (needs server_combat damage amount, held by #567) | ~20 | w12-combat-reducecost | 2026-12-08 |
 | open | Replacement | Effect prevention lines reading remembered/chosen/EffectSource; computed or half DamageDone amounts | ? | w13-prevent-repl | 2026-12-08 |
 | open | ChangeZoneAll | library destination without Shuffle$ (LibraryPosition$ order), or Shuffle$ followed by a library-reading link; defined:ChangeZone.Parent | ? | w11-changezoneall-shuffle | 2026-12-08 |
+| open | PutCounter | PowerUp$/Exhaust$ once-per-object activation limit (and PowerUp cost reduction) | ~30 | w12-putcounter-params | 2026-12-08 |
