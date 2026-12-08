@@ -252,7 +252,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChooseType / ChooseColor | SP$ ChooseType and SP$ ChooseColor on instants and sorceries refuse at resolve (require permanent source) | ~47 | PR #113 | 2026-12-07 |
 | open | LibraryLook | Scry, Surveil, and Dig after Draw or Mill in the same chain skip at execute time when library order changed | ? | PR #91 | 2026-12-07 |
 | open | SetState | SetState (Transform / Flip) refuses token copies and face-down permanents at resolve | ? | PR #92 | 2026-12-07 |
-| open | Escape | Escape casts via Command_PayCost charge only the mana cost; exiling the other graveyard cards stays manual | ~32 | PR #131 | 2026-12-07 |
+| done 532 | Escape | Escape casts via Command_PayCost charge only the mana cost; exiling the other graveyard cards stays manual | ~32 | PR #131 | 2026-12-07 |
 | open | Unearth | Unearth activation has no undo (Command_UndoMana fails off stack and no ResolveRecord is pushed) | ? | PR #131 | 2026-12-07 |
 | open | Adventure | casting the permanent half of an Adventure card from exile (On an adventure) stays manual | ? | PR #209 | 2026-12-07 |
 | open | Fuse | split cards with K:Fuse resolve only one chosen face (active_face); fusing both halves is manual | ? | PR #209 | 2026-12-07 |
