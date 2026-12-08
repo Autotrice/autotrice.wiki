@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-08 PR-WATCH: webatrice #244 merged 9ec6f29bd (vendor 72545f7e3, includes #535; protocol same as server head)
 - 2026-12-08 PR-WATCH: commander-rules red locally: GapGuardTest.ManualPlayNotesRouteThroughTheRecorder fails on attach_handler.cpp fizzle note (#524 a1eefba97); needs a CI fix.
 - 2026-12-08 PR-WATCH: merged #517 GAINCONTROL-DURATION (0c715a7f5) with review fixes: CR 611.2b start check, LoseControl baseline, per-game guard; CR 613.7 returnTo still awaits Dan
 - 2026-12-08 PR-WATCH: merged #531 CHANGEZONE-V6 as 61e982d0d after #535; no foreign hunks; gap_guard red on base from #530 (attach_handler fizzle notice)
