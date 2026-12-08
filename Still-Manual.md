@@ -404,3 +404,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Combat | CantAttack(,CantBlock): attackedLastTurn, ExtraTurn, attackedBySourceThisTurn, max speed/blessing/damage-to-opps/lowest-hand SVars, soulbond, chosen direction, castSpellThisTurn selectors | ~8 | w12-cantattack | 2026-12-08 |
 | open | Dice | RollDice Amount$2 / difference, RememberSVarAmount after a roll, as-enters rolls | ~20 | w15-rolldice-resultsvar | 2026-12-08 |
 | open | Triggers | TriggerObjectsAttackers$ GreatestCardPower / Valid reads | ? | cmd-choco-dignum | 2026-12-08 |
+| open | Damage triggers | DamageAmount$ on DamageDoneOnce/DamageDealtOnce; DealDamage Defined$ TriggeredTargetController; emblems | ? | cmd-ghyrson-damage | 2026-12-08 |
