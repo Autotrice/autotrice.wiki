@@ -381,3 +381,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | DigMultiple | api:DigMultiple needs a rules check and resolve arm | 12 | w11-reveal-dig | 2026-12-08 |
 | open | Effects | api:Empower (Jace planeswalker token with loyalty abilities) | 10 | w11-api-permcreature | 2026-12-08 |
 | open | Triggers | Phase IsPresent gates over exile/library/command zones, hand contents or ControlledBy TriggeredPlayer, Solved-case selectors; trigger:Always state triggers | ~76 IsPresent, 65 Always | w11-phase-ispresent | 2026-12-08 |
+| open | Discard | Optional$ True on a controller-chosen discard | ~5 | PR #566 | 2026-12-08 |
