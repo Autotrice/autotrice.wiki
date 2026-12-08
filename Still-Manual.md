@@ -370,3 +370,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | OriginAlternative$ with AttachedTo/DifferentNames/DestinationAlternative/targets | ? | w10-changezone-origin-alt | 2026-12-07 |
 | open | Statics | Metallic Mimic-style ETBReplacement:Other (other creatures of the chosen type enter with a counter) | ? | w10-chosentype-cantchangelife | 2026-12-07 |
 | open | Statics | CantGainLife with ValidPlayer Player.IsRemembered / EnchantedBy | 3 | w10-chosentype-cantchangelife | 2026-12-07 |
+| open | Count expressions | Pump amounts from blockingTriggeredAttacker, TriggeredAttacker/Blocker power, ChosenNumber, TopOfLibraryCMC, CardsDiscardedThisTurn | ? | w10-pump-count-terms | 2026-12-07 |
