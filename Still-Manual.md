@@ -400,3 +400,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZoneAll | library destination without Shuffle$ (LibraryPosition$ order), or Shuffle$ followed by a library-reading link; defined:ChangeZone.Parent | ? | w11-changezoneall-shuffle | 2026-12-08 |
 | open | PutCounter | PowerUp$/Exhaust$ once-per-object activation limit (and PowerUp cost reduction) | ~30 | w12-putcounter-params | 2026-12-08 |
 | open | Draw | RememberDrawn chains whose later links read the drawn cards' zone or pick among them (discard, reveal, Defined Remembered), or that follow another effect | ~28 | w14-draw-params | 2026-12-08 |
+| open | Cost statics | ReduceCost Amount$ X: remaining counts need count_expr/valid_selector nodes plus pricing-board data (exile, hand cards, commander casts, starting player, attack/damage history, chosen number, speed, modified, attackingYou) | ~35 | w12-reducecost-x | 2026-12-08 |
