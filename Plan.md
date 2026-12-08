@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- CHANGEZONE-V6 #531 in review (+181 faces incl. merge; TargetsWithDefinedController); ParentTarget left manual
 - TOKEN-TAIL #530 in review (+172 faces: token ActivationZone, Attach after RememberTokens, Role uniqueness)
 - REPLACE-MOVED-2 #528 in review (+27 faces: global ETBTapped, AddToken); W10-WEB-BADGES webatrice #245 in review
 - BRANCH-SUBABILITY #527 in review: Branch check uses trigger scope and target (+5 faces); mana SubAbility riders left manual
