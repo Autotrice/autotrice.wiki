@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- W10 OriginAlternative PR open (5h/weekly at launch 20%/57%)
 - PR-WATCH: #539 Devotion/DifferentCardNames merged 47358fbbb after fixing hybrid double count (CR 700.5a) and 9 tests using Devotion as unsupported (eaefbf408)
 - 2026-12-08 PR-WATCH: merged #548 W10-ETB (a9e50e06e); format fix a1e2fef91, 43 movecard tests green both modes.
 - 2026-12-08 PR-WATCH: #547 W10-COPY-LKI held, stacked on #539 (changes requested by loop session); review of own commit clean
