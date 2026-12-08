@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- cardfacts-name-manacost -> #539 (Devotion, DevotionDual, DifferentCardNames; CardFacts name/manaCost)
 - w10-copy-exceptions #538: Clone exceptions AddTypes/AddKeywords/SetPT; Next: token-copy exceptions, NonLegendary, TriggeredCardLKICopy
 - ci-fix-gapguard #537 P0: gap_guard allowlist fizzle (608.3b server-applied) + 2 stale SupportCheck tests after #531; test-only
 - 19:4x launched control-timestamp-returnto (Dan-approved via PR-WATCH, R517); 5h 1%, weekly 55%; 5 in flight
