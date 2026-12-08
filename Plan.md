@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-07
 - 2026-12-07 PR-WATCH: #542 W10-SPELLCAST-EXILE-AND-GRAVE merged eeeea34af (comment/format fix f56ffcf91; 4 targeted tests green both FORGE modes)
 - 2026-12-07 w10-graveyard-redirect-mill-counter -> #544 (Counter redirects to exile; Mill refuses under a redirect; stacked on #541; Next: apply redirects to Mill)
 - 2026-12-07 w10-changezone-reanimate -> #543 (ChangeZone StaticEffect only; Next: OriginAlternative, ExiledWith)
