@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- #599 w15-rolldice-resultsvar opened
 - #597 cmd-meren-condition-targeted opened
 - #598 cmd-zur-animate-target opened
 - #579 fix: play-exile tests + nothing-remembered exemption pushed 395511d1a (5h 9%/wk 62% at launch)
