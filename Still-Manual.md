@@ -396,3 +396,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Play/ChooseCard | Effect RememberObjects ChosenCard; another player choosing; Play from stored card with nothing remembered in the resolve | ? | w14-play-exile | 2026-12-08 |
 | open | ChangeZone | Chooser$ Opponent/ChosenPlayer, DefinedPlayer$ Remembered, searching a target player's library, Hand,Graveyard origins | ? | w13-chooser | 2026-12-08 |
 | open | Combat | CombatDamageToughness static not enforced (needs server_combat damage amount, held by #567) | ~20 | w12-combat-reducecost | 2026-12-08 |
+| open | Replacement | Effect prevention lines reading remembered/chosen/EffectSource; computed or half DamageDone amounts | ? | w13-prevent-repl | 2026-12-08 |
