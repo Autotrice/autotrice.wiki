@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-08 PR #588 (Antigravity claude-sonnet-5-5-medium): W12-EXPR-PUMP-AND-TAP complete
 - 2026-12-08 PR #593 (Antigravity claude-sonnet-5-5-medium): Pantlaza 3b ChangesZone.ResolvedLimit
 - 2026-12-08 PR #592 (Antigravity claude-sonnet-5-5-medium): Pantlaza 3a expr:Discover.Num
 - 2026-12-08 merged #591 (P0 Chroma CI fix), #583 (ExiledWith), #590 (deck-audit commander weights)
