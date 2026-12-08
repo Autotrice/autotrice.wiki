@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 19:4x launched control-timestamp-returnto (Dan-approved via PR-WATCH, R517); 5h 1%, weekly 55%; 5 in flight
 - 19:33 launched ci-fix-gapguard (P0), w10-copy-exceptions, w10-token-owner-targeted, cardfacts-name-manacost; 5h 1%, weekly 55%; 4 in flight
 - 2026-12-07
 - 2026-12-07
