@@ -94,6 +94,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 
 ## Log
 - 2026-12-07
+- 2026-12-07
 - 2026-12-08 PR-WATCH: merged #533 CONT-GRANTS-5 as e6539c8f3 (restacked onto #522 squash, pushed 118b5e198).
 - 2026-12-08 PR-WATCH: webatrice #244 merged 9ec6f29bd (vendor 72545f7e3, includes #535; protocol same as server head)
 - 2026-12-08 PR-WATCH: commander-rules red locally: GapGuardTest.ManualPlayNotesRouteThroughTheRecorder fails on attach_handler.cpp fizzle note (#524 a1eefba97); needs a CI fix.
