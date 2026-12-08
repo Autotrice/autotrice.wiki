@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-08 PR-WATCH: #547 W10-COPY-LKI held, stacked on #539 (changes requested by loop session); review of own commit clean
 - w10-etb-triggers PR #548
 - w10-copy-lki-triggered PR #547 STACKED on #539; #539 breaks copy_spec_test NumCopiesThroughCountExpr (still expects Devotion unsupported)
 - w10-keyword-counters-sba PR #546; 5h 14% wk 56% at launch
