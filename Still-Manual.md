@@ -384,3 +384,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Discard | Optional$ True on a controller-chosen discard | ~5 | PR #566 | 2026-12-08 |
 | open | Combat | CanBlockAmount$ X, command-zone grants and Pump CanBlockAmount/CanBlockAny are not applied | ? | w11-canblockamount | 2026-12-08 |
 | open | Untap | UntapType with UntapExactly, computed Amount (X), or Defined TriggeredPlayer picks | ? | w11-untap-params | 2026-12-08 |
+| open | ChooseCard | choose from hand: follow-ups unsupported (perpetual Pump/Animate on hand cards, ChangeZone Origin Hand Defined ChosenCard); parser/prompt side parked on local branch of w11-choosecard-hand | ? | w11-choosecard-hand | 2026-12-08 |
