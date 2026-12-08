@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- W11-CHOOSECARD-HAND: no PR (0 face gain until ChangeZone from Hand with Defined$ ChosenCard); parked 9faa2ee18+d44842d6c in cockatrice-w11-choosecard-hand, do not recycle
 - W11-CANBLOCKAMOUNT: CanBlockAmount$ N/CanBlockAny multi-block + damage division; new rules/block_count_grant
 - W11-REVEAL-YOUCHOOSE: reveal whole hand / LookYouChoose private / RevealNumber; edits server_game.cpp, script_support.cpp
 - W11-TOKEN-EXPR-AND-PUMP: token pump + more TokenAmount values; 28 fewer blocked faces; also edits server_card_effects.cpp (overlaps #559). 5h 7% wk 59% at launch
