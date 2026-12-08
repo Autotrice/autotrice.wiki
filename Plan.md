@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- #534 TRIGGER-MODES-5: Transformed, CounterAdded (+34); rest manual
 - - 2026-12-08 PR-WATCH: #523 reviewed, Connive draw-replacement fix 20ac96d04 pushed; held for the CI-fix PR
 - #533 CONT-GRANTS-5: Animate Abilities$ grants activated abilities (+18/+22), stacked on #522
 - #532 W10-MANA-PAYCOST-BUNDLE: granted-mana PayCost, Phyrexian/snow/twobrid, Escape exile pick; 2 base failures (ThisTurnEntered expectations) noted
