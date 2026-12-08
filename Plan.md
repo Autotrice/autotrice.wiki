@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- W14 MayPlay Secondary only; rest blocked by open-PR files
 - W14 goad Defined only; SkipPhase/Charm repeat/sac prompt wait on open PRs
 - W13 Reveal Random/RevealValid; random discard redraw on re-plan is an untested follow-up
 - W11 pump slice: partial (Debuff Defined only); Pump.Duration needs script_support/server_game
