@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- W11-TOKEN-EXPR-AND-PUMP: token pump + more TokenAmount values; 28 fewer blocked faces; also edits server_card_effects.cpp (overlaps #559). 5h 7% wk 59% at launch
 - W11-PHASE-ISPRESENT: Present* params landed (+39 faces); trigger:Always left. wk 59%
 - W11-CONT-BLOCKAMOUNT: no change; needs server_combat.cpp/.h (one-block limit in setBlocker). Claim released
 - W11-REVEAL-DIG: PeekAndReveal RevealValid/RevealOptional landed (+22 faces); DigMultiple, RevealYouChoose left
