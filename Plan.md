@@ -93,6 +93,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- W10-SELECTOR-BLOCKING #526 in review: blocking facts from CombatState, ValidTgts audit 76.7%->97.1% supported; 0 faces moved
 - #523 API-SMALL-3 to PR-WATCH (+46); #518 merged; API-SMALL-4 started (Detain, ConniveNum, AddPhase/SkipPhase, Earthbend); CHANGEZONE-V6 told to ship at turn limit
 - #521 merged (squash 1366e2d2c + CreatureType fix); MANA-AMOUNT told to rebase onto commander-rules; #517 on hold for review fixes
 - 2026-12-07 PR-WATCH: #521 EXPR-AMOUNTS-4 merged 1366e2d2c (fix c7d394260: $CreatureType skips non-creature subtypes)
