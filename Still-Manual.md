@@ -391,3 +391,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Triggers | trigger:Mutates: server has no mutate (merged permanents), so no event to fire it | 32 | w12-trigger-mutate | 2026-12-08 |
 | open | Triggers | ChangesZone Static$ True with a non-Cleanup chain (as-enters choices, remember/forget bookkeeping) stays manual | ? | w12-trigger-mutate | 2026-12-08 |
 | open | Turn structure | SkipPhase, Charm CanRepeatModes, prompts after a sacrifice (waiting on open PRs) | ? | w14-skipphase-goad-charm | 2026-12-08 |
+| open | Statics | MayPlayLimit, static OptionalCost, extra Panharmonicon modes/conditions | ~130 | w14-optcost-panharmonicon | 2026-12-08 |
