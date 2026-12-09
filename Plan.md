@@ -45,6 +45,9 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- pr-loop (tasogare): merged #645 (+dd2c5b85c: TriggeredPlayer$ effect amounts stay manual, Black Vise shape), #646 (+stale Player.Other test expectations), #631. Local env fails GapLogTest.RealCards / RealTeferisProtection / RakdosCharmExileMode on base too.
+- priority-decks (tasogare): #647 folded 16 pending server deck submissions (14 new, Tom Bombadil + Ashling seeds voted 2). Audit now 68 decks; submitted commanders still blocked: Jace Multiverse Architect, Bumi (AddPhase), Kambal (copies tokens: needs token copy + ChangesZoneAll batch), Marvo, Strefan, Maralen, Magar.
+- mana-restrict (tasogare): #648 SP$/DB$ Mana RestrictValid$ added with CARD_PARTIALLY_RESOLVED notice (as mana abilities); Ashling, Rekindled now full (44/60 commanders full).
 - fix-645: usesTriggeredPlayer guards (90b912f80); pre-pr result pending
 - phase-validplayer-qualifiers: Player.Other/isMonarch on Phase; EnchantedBy deferred
 - pr-drainer: commander merged #642,#643,#644 (added Still manual on #643/#644); deferred #631 (active adversarial review); blocked #645 (missing TriggeredPlayer$ guards); webatrice 0 open PRs (HEAD_CI RED_TESTS).
