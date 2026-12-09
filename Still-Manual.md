@@ -407,3 +407,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Damage triggers | DamageAmount$ on DamageDoneOnce/DamageDealtOnce; DealDamage Defined$ TriggeredTargetController; emblems | ? | cmd-ghyrson-damage | 2026-12-08 |
 | open | Activated abilities | Exhaust$ True mana abilities (mana path has no once-per-object tracking); APIs with their own param allow-lists also stay manual | ? | cmd-loot-exhaust | 2026-12-08 |
 | open | Costs | ReduceCost/RaiseCost amounts: starting player, targeted-object counts, attacked/discarded this turn, library or ExiledWithSource counts | ~13 sole | reducecost-computed | 2026-12-08 |
+| open | MayPlay statics | Affinity (and other grants) on the spell cast via a limited permission, Card.CastSa Spell.MayPlaySource (Chiss-Goria stays manual); MayPlayLimit on a card's own static (once each turn) | ~52 | cmd-chiss-mayplay | 2026-12-08 |
