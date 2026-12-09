@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- pr-drainer: cockatrice-commander merged #615 #616 #617 (FAST_TRACK_GREEN) + #602 (merged commander-rules in pr-fix-1, 11 test targets green); webatrice 0 open PRs (HEAD_CI RED_TESTS)
 - cmd-hearthhull-station: PR #617 (wk 64%)
 - cmd-chiss-mayplay: PR #616 (wk 64%)
 - cmd-ojer-dmgplus: PR #615 (5h ~?%, wk 64%)
