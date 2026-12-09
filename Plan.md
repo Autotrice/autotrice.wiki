@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- fix-645: usesTriggeredPlayer guards (90b912f80); pre-pr result pending
 - phase-validplayer-qualifiers: Player.Other/isMonarch on Phase; EnchantedBy deferred
 - pr-drainer: commander merged #642,#643,#644 (added Still manual on #643/#644); deferred #631 (active adversarial review); blocked #645 (missing TriggeredPlayer$ guards); webatrice 0 open PRs (HEAD_CI RED_TESTS).
 - phase-checksvar-measure: TriggeredPlayer CardsInHand/LifeTotal in Phase gates (+15/+19 faces); 5h 0% wk 66%
