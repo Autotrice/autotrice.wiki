@@ -413,3 +413,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Station | Exploration Broodship 8+ granted MayPlay static | 1 | station-addstatic | 2026-12-08 |
 | open | ChangeZone | DefinedPlayer$ other players + RememberChanged$ outside hand->battlefield | ? | cmd-kynaios-definedplayer | 2026-12-08 |
 | open | Play | Cast another player's card (Dig of damaged player's library then Play; needs cross-controller move to stack and owner's graveyard) | ? | cmd-kotis-play | 2026-12-08 |
+| open | Turn history | Count$NonCombatDamageThisTurn: damage victim other than Any; damage from a source gone before its trigger resolves, from face-down sources or to planeswalkers is not counted | ? | cmd-ojer-setstate | 2026-12-08 |
