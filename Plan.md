@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- changezone-reorder: ChangeZone Reorder$ via OrderCards prompt (#629)
 - digunit-players: DigUntil for other players + Tapped (#628); 5h 4% wk 65%
 - exhaust-trigger #627: AbilityCast Activated.Exhaust triggers
 - cmd-ojer-setstate #626: SetState CheckSVar gate, NonCombatDamageThisTurn
