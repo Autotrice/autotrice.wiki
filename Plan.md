@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- zoneall-remember-changed: ChangeZoneAll RememberChanged True (Ghostway/Arjun/Asmodeus ~14 faces); coverage delta not run
 - PR drainer: merged #632, #633 on DanFLewis/cockatrice-commander (added Still manual); deferred #631 (active external review claim); webatrice 0 actionable (HEAD_CI RED_TESTS).
 - 2026-12-08 PR #634: triage_issues.py + gap envelope unwrapping
 - draw-lose-defined PR #633: Draw TargetedAndYou, TriggeredCardController
