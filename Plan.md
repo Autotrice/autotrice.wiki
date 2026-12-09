@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- phase-checksvar-measure: TriggeredPlayer CardsInHand/LifeTotal in Phase gates (+15/+19 faces); 5h 0% wk 66%
 - draw-triggeredplayer: tests-only (resolver already supports it); next: Phase ValidPlayer qualifiers
 - dig-targeted-owner: Dig Defined TargetedOwner (Audacious Swap shape); touches server_card_effects.cpp +11; coverage delta not measured
 - zoneall-remember-changed: ChangeZoneAll RememberChanged True (Ghostway/Arjun/Asmodeus ~14 faces); coverage delta not run
