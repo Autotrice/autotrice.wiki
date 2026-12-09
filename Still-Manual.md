@@ -418,3 +418,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | DigUntil | targeted/trigger-named player, Amount>1, GainControl | ? | digunit-players | 2026-12-08 |
 | open | Copy | CopyPermanent Controller$ remembered/chosen players, TargetedController, NonTargetedController, ParentTarget | ~16 | #630 | 2026-12-08 |
 | open | Token/Investigate | Count$Emerged, PlayerCountPropertyYou attack-tracking, Count$CastTotalManaSpent <Type>, TriggerObjectsAttackers$Valid<sel> amount exprs (need new BoardView/server state tracking) | ~10 | token-amount-expr | 2026-12-09 |
+| open | MayPlay | MayPlayLimit on a permanent's own continuous static (vs an Effect's stored grant) — limit can't be tracked/spent across live-derived statics yet (Maralen, Fae Ascendant) | ~3 | cmd-maralen-mayplay | 2026-12-09 |
