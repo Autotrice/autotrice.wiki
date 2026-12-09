@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-09 PR #664: cmd-marvo-clash
 - 2026-12-09 PR #663: cmd-maralen-mayplay
 - 2026-12-09 PR #662: cmd-jace-cantattack-target
 - 2026-12-09 MANA-SAC: server #654 merged as 9cfe0bd09 (Ashnod's Altar, Phyrexian Altar/Tower full; audit full 1920→1925). Client picker in webatrice#261 (vendor → 9cfe0bd09); checked by hand against local servatrice.
