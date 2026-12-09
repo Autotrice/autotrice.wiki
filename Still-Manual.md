@@ -422,3 +422,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Clash | RememberClasher$ True (clash with every opponent) and more than one WinSubAbility$/OtherwiseSubAbility$ shape still stay manual; Clash's Won/amount info is not remembered for later reads | ~4 | cmd-marvo-clash | 2026-12-09 |
 | open | Attach/Curse | a Curse that moves to a new player (TargetChanged/re-enchant) or an Attach ability shaped beyond a plain single player target (Object$/Defined$/Choices$/Move$) stays manual | ~50 cards | aura-curse-attach | 2026-12-09 |
 | open | AddPhase | ExtraPhaseDelayedTrigger$ (Bumi, Unleashed's until-end-of-turn follow-up) stays manual | ? | api-add-phase | 2026-12-09 |
+| open | Expr | Count$ChosenNumber needs ChooseNumber support | 63 | expr-card-trigger-counts | 2026-12-09 |
