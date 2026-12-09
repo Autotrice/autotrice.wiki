@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- pump-protect-each-color PR #631: Protection from each color pump keyword
 - pr-drainer: commander merged #629 #630; deferred #627 (CHANGES_REQUESTED/tasogare) #628 (claimed:tasogare); webatrice 0 actionable (RED_TESTS)
 - copy-controller: CopyPermanent Controller$ (#630)
 - changezone-reorder: ChangeZone Reorder$ via OrderCards prompt (#629)
