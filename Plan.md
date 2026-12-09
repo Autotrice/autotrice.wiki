@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- cmd-ojer-setstate #626: SetState CheckSVar gate, NonCombatDamageThisTurn
 - cmd-kotis-rest #625: cast damaged player's exiled card, owner zones, undo (5h 0% wk 65%)
 - PR Drainer: cockatrice-commander merged #623 (added Still manual), #624; deferred #622 (claimed); webatrice 0 actionable (HEAD_CI RED_TESTS).
 - cmd-chiss-affinity: Chiss-Goria STAffinity automated
