@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- cmd-hearthhull-station: PR #617 (wk 64%)
 - cmd-chiss-mayplay: PR #616 (wk 64%)
 - cmd-ojer-dmgplus: PR #615 (5h ~?%, wk 64%)
 - reducecost-computed #614: more computed ReduceCost/RaiseCost amounts
