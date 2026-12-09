@@ -50,7 +50,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - 2026-12-09 PR #664: cmd-marvo-clash
 - 2026-12-09 PR #663: cmd-maralen-mayplay
 - 2026-12-09 PR #662: cmd-jace-cantattack-target
-- 2026-12-09 MANA-SAC: server #654 merged as 9cfe0bd09 (Ashnod's Altar, Phyrexian Altar/Tower full; audit full 1920→1925). Client picker in webatrice#261 (vendor → 9cfe0bd09); checked by hand against local servatrice.
+- 2026-12-09 MANA-SAC: server #654 merged as 9cfe0bd09 (Ashnod's Altar, Phyrexian Altar/Tower full; audit full 1920→1925). Client picker webatrice#261 merged as 8df96c2b (vendor → 9cfe0bd09); checked by hand against local servatrice.
 - pr-drainer: merged commander#654 (MANA-SAC) and webatrice#257 (vendor/cockatrice bump); 0 blocked, 0 skipped
 - 2026-12-09 PR #655: cmd-aminatou-direction
 - 2026-12-09 PR #653: valid-controlledby-triggeredplayer
