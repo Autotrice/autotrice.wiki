@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- local qwen3.5:9b draft PR #672 (valid-selector-monocolor)
 - 2026-12-09 PR #671: cmd-jace-remember-player
 - 2026-12-09 PR #670: cmd-maralen-live-limit
 - 2026-12-09 PR #669: api-add-phase
