@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-09 PR #651: changezone-withcounters
 - 2026-12-09 PR #649: fix-explore-reveal
 - pr-loop (tasogare): merged #645 (+dd2c5b85c: TriggeredPlayer$ effect amounts stay manual, Black Vise shape), #646 (+stale Player.Other test expectations), #631. Local env fails GapLogTest.RealCards / RealTeferisProtection / RakdosCharmExileMode on base too.
 - priority-decks (tasogare): #647 folded 16 pending server deck submissions (14 new, Tom Bombadil + Ashling seeds voted 2). Audit now 68 decks; submitted commanders still blocked: Jace Multiverse Architect, Bumi (AddPhase), Kambal (copies tokens: needs token copy + ChangesZoneAll batch), Marvo, Strefan, Maralen, Magar.
