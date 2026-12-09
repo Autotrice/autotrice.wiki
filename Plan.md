@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- cmd-ojer-dmgplus: PR #615 (5h ~?%, wk 64%)
 - reducecost-computed #614: more computed ReduceCost/RaiseCost amounts
 - cmd-loot-exhaust #613: Exhaust activated abilities once per object; exhaust mana still manual
 - combat-damage-toughness #612: combat damage uses toughness
