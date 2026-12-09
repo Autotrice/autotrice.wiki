@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- cmd-kotis-play: partial; Kotis still manual (cross-player move to stack)
 - cmd-foxglove-drawn: Mr. Foxglove automated (also effect_support.cpp)
 - ci-fix-evendo-station: Evendo expectation now AUTOMATED (Station enforced)
 - cmd-kynaios-definedplayer: Kynaios and Tiro (wk 64%)
