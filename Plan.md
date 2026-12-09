@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-08 PR #634: triage_issues.py + gap envelope unwrapping
 - draw-lose-defined PR #633: Draw TargetedAndYou, TriggeredCardController
 - charm-repeat-modes PR #632: Charm CanRepeatModes
 - pump-protect-each-color PR #631: Protection from each color pump keyword
