@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- ci-fix-attach #673 (5h 3% / wk 74%)
 - PR Drainer: idle — commander HEAD_CI=RED_TESTS (0 actionable, 1 draft #672 skipped); webatrice HEAD_CI=RED_TESTS (0 open PRs).
 - PR Drainer (flash): cockatrice-commander=0 actionable (HEAD RED_TESTS, #672 draft skipped); webatrice=merged #258 (chore(protocol): bump vendor/cockatrice to 9cfe0bd09).
 - local qwen3.5:9b draft PR #672 (valid-selector-monocolor)
