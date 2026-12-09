@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-09 PR #668: player-spec-enchanted
 - 2026-12-09 PR #667: cmd-kambal-copy-triggeredcards
 - 2026-12-09 PR #666: cmd-strefan-changezone-attacking
 - 2026-12-09 PR #665: aura-curse-attach
