@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-09 PR #665: aura-curse-attach
 - 2026-12-09 PR #664: cmd-marvo-clash
 - 2026-12-09 PR #663: cmd-maralen-mayplay
 - 2026-12-09 PR #662: cmd-jace-cantattack-target
