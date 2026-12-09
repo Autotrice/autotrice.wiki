@@ -411,3 +411,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Replacement | DamageDone Plus.Y/Plus.Result amounts; NonCombatDamageThisTurn activation (Temple of Power) | 5 | cmd-ojer-dmgplus | 2026-12-08 |
 | open | Station | Station$ N threshold statics with AddStaticAbility$ (granted statics never run) | ~6 | cmd-hearthhull-station | 2026-12-08 |
 | open | Station | Exploration Broodship 8+ granted MayPlay static | 1 | station-addstatic | 2026-12-08 |
+| open | ChangeZone | DefinedPlayer$ other players + RememberChanged$ outside hand->battlefield | ? | cmd-kynaios-definedplayer | 2026-12-08 |
