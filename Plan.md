@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w15-phase-trigger-validplayer #691 opened; 5h 5% wk 76%
 - w15-repl-untap-prevent #690 opened; 5h 5% wk 76%
 - w15-blocker-attribution: root-cause blocker reasons (face delta 0); wk 76%
 - w15-changezone-self-default: self exile + moves out of exile; 5h 3% wk 76%
