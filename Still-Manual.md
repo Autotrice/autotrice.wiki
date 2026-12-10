@@ -450,3 +450,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Counts | PlayerCountPropertyYou discard/attacked-player/damage counts need server trackers | ~50 | w15-count-player-values | 2026-12-10 |
 | open | Continuous/Durations | MayPlay permission with Duration UntilHostLeavesPlayOrEOT | ? | w15-duration-host-leaves-eot | 2026-12-10 |
 | open | Control | GainControlVariant ChangeController$ Random / ChooseFromPlayerToTheirRight / ChooseNextPlayerInChosenDirection | 3 | w15-gain-control-variant | 2026-12-10 |
+| open | Phase triggers | CheckSVar counts unread by count_expr: counters added/discarded/damage this turn, life lost last turn, etc. | 23 | w16-phase-checksvar | 2026-12-10 |
