@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- ChangeZone DefinedPlayer: RememberChanged on picks from another player's hand/graveyard
 - P0 CI-fix: stale discard expectation + gap-guard allowlist key
 - pump-duration: Perpetual + PumpZone
 - history-counts-2: counters added + damage dealt this turn; 5h 8% wk 81%
