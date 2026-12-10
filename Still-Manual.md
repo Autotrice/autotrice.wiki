@@ -468,3 +468,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mana | web mana dialog has no X picker for storage lands (takes every counter); fixed-count SubCounter<1/CHARGE> mana costs | ~14 | storage-land-mana | 2026-12-10 |
 | open | ChangeZoneAll | exile origin: face-down exiled cards; ExiledWithSource when the source also exiles via Dig/cost; IsImprinted/IsTriggerRemembered/ChosenCard; undo drops exile counters | ? | zone-all-from-exile | 2026-12-10 |
 | open | Counts | TriggerCount$DamageAmount on batched DamageDoneOnce triggers | 5 | token-amount-counts | 2026-12-10 |
+| open | Counts | OpponentsAttackedThisTurn/ThisCombat: turn history lacks defending players | 11 | token-amount-counts | 2026-12-10 |
