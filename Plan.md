@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w15-pump-duration-zone #701 opened (Pump durations UntilUntaps/AsLongAs*/EndOfCombat); 5h 5% wk 77%
 - pr-drainer: cockatrice-commander merged 7 (#694 P0 after adding Still manual, #695-#700; skipped draft #672); webatrice 0 actionable
 - w15-changezone-definedplayer: PR #700 (GainControl/DefinedPlayer forms)
 - w15-continuous-condition: PR #699 (AddType+Condition, Monarch/FatefulHour; touched mana_ability, keyword_grant, server_mana, server_rules_support)
