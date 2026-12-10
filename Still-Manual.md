@@ -451,3 +451,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Continuous/Durations | MayPlay permission with Duration UntilHostLeavesPlayOrEOT | ? | w15-duration-host-leaves-eot | 2026-12-10 |
 | open | Control | GainControlVariant ChangeController$ Random / ChooseFromPlayerToTheirRight / ChooseNextPlayerInChosenDirection | 3 | w15-gain-control-variant | 2026-12-10 |
 | open | Phase triggers | CheckSVar counts unread by count_expr: counters added/discarded/damage this turn, life lost last turn, etc. | 23 | w16-phase-checksvar | 2026-12-10 |
+| open | Expressions | Token amounts still manual: DamageDoneOnce totals (script_support/server), subtype/tokenCreated selectors (valid_selector), commander casts, counters-added, opponents-attacked, attacker-list counts | 34 | w16-token-amount-expr | 2026-12-10 |
