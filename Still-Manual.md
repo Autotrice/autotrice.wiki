@@ -426,3 +426,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | AddPhase | Effect Duration UntilEndOfCombat (Bumi, Last Night Together); stack-using ExtraPhaseDelayedTrigger (Moraug, World at War) | 4 | cmd-bumi-extra-combat | 2026-12-09 |
 | open | RepeatEach | Breach the Multiverse shape: ImprintChosen from a spell + ChangeZone Defined Imprinted GainControl; per-player ChooseCard from hand/exile, ChooseEach, ControlledByPlayer | ? | repeat-choosecard-choices | 2026-12-09 |
 | open | Static grants | AddTrigger grants needing Paired/ChosenMode selectors, MaxSpeed, or unsupported trigger bodies | 104 | static-addtrigger-grant | 2026-12-09 |
+| open | ChangeZone | FaceDownSetType$, targeted/hand/exile face-down moves, Magar noted-name chain | 9 | cmd-magar-yarus-facedown | 2026-12-09 |
