@@ -434,3 +434,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Continuous statics | EffectZone$ Command/Stack/All on S: grants; P/T, type and block-count statics from graveyard/exile | ? | w15-continuous-effectzone | 2026-12-09 |
 | open | Triggers | Phase ValidPlayer$ You.descended / Player.IsRemembered / Chosen / CardOwner / controlsCard; Phase$ Untap, Cleanup, Declare Attackers, Upkeep-> | ~50 | w15-phase-trigger-validplayer | 2026-12-10 |
 | open | Replacements | Untap counter-removal/attackedLastTurn/CheckSVar/no-step forms; prevent ChosenCard/EffectSource/withFirst Strike/RelativeToSource | ? | w15-repl-untap-prevent | 2026-12-10 |
+| open | Remembered | Defined$ Remembered still manual for CopyPermanent/SacrificeAll/Draw/Clone; PutCounter on a card searched in the same resolve; cross-resolve remembered | ? | w15-defined-remembered | 2026-12-10 |
