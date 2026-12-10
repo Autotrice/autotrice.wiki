@@ -1,8 +1,8 @@
 # cockatrice-commander Wiki
 
 ## Start Here (Most Relevant)
-- **[[Coverage-Overview]]** — Human-readable automation breakdown across all 35,471 Magic faces, 54 priority Commander decks, and Wave 10 progress.
-- **[[Current-Priorities]]** — What we are building right now (P0 CI gates, Wave 10 active/queued slices, `COV-REGEN11`, Webatrice parity, open decisions).
+- **[[Coverage-Overview]]** — Human-readable automation breakdown across all 35,471 Magic faces, 68 priority Commander decks, and architectural pillar progress.
+- **[[Current-Priorities]]** — What we are building right now (P0 CI gates, Wave 15–18 pillar-first queue, open PRs, priority commanders, Webatrice parity).
 - **[[Prioritization-Methodology]]** — How next slices are ranked (`docs/forge-coverage.md` + `FORGE_COVERAGE_DUMP` co-occurrence bundles + `deck-audit.md` submitted-deck tie-breakers + `Still-Manual`).
 - **[[Agent-Rules]]** — Standing engineering, worktree, ownership, state-symmetry, and token-budget rules for all agents.
 - **[[Plan]]** — Lean live coordination sheet (`Claims`, `Decisions for you`, `Issues`, newest 25 `Log` entries).
@@ -13,20 +13,19 @@
 
 | File / Area | Approx Size | Why / How to Access Instead |
 |---|---|---|
-| [[remaining-blockers-full]] | ~388 KB | Full `FORGE_COVERAGE_DUMP` bundle table. Never read whole — use `pack-slice.py` or targeted `grep`. |
-| [[Still-Manual]] | ~58 KB | Append-only silent-gap ledger. Never read whole — use `manual-gap.sh` or `grep` by area. |
+| [[remaining-blockers-full]] | ~468 KB | Full `FORGE_COVERAGE_DUMP` bundle table. Never read whole — use `pack-slice.py` or targeted `grep`. |
+| [[Still-Manual]] | ~75 KB | Append-only silent-gap ledger. Never read whole — use `manual-gap.sh` or `grep` by area. |
 | `Plan-Log-Archive-*.md` (3 files) | ~190 KB total | Forensic log history (`2026-12-04` to `2026-12-07`). Do not load unless auditing past PR merges. |
 | [[Plan]] | `< 10 KB` | Live log/issues sheet — still prefer `bash C:/Users/Dan/projects/cockatrice-plans/plan.sh toc\|issues\|log\|claims`. |
-| Retired wave plans (`wave7-plan`, `wave8-plan`, `wave9-plan`, `wave9-next-candidates*`, `plan-wave3..6`, `fable-*-2026-12-05`) | ~15–35 KB each | Superseded by [[Current-Priorities]] and [[wave10-plan]]; read only if explicitly cited. |
+| Retired wave plans (`wave7-plan`..`wave11-plan`, `wave9-next-candidates*`, `plan-wave3..6`, `fable-*-2026-12-05`) | ~9–35 KB each | Superseded by [[Current-Priorities]] and [[wave15-plan]]; read only if explicitly cited. |
 | Code repo mega-files (`card_effects_test.cpp`, `server_card_effects.cpp`, `card_script_test.cpp`) | 132–316 KB | Never read whole or append to `card_effects_test.cpp` / `card_script_test.cpp`; use `seam-map.md` + line-range reads. |
 
 ---
 
 ## Active Operations & Reference
-- **[[wave11-plan]]** — Active Wave 11 PR backlog (`17` disjoint slices ranked from `COV-REGEN11`).
-- **[[wave10-plan]]** — Wave 10 PR backlog (nearly complete; see [[Current-Priorities]]).
+- **[[wave15-plan]]** — Pillar-first engine roadmap (`15` cross-cutting slices; Wave 15–18 execution and follow-up batches tracked in [[Current-Priorities]] and [[Plan]]).
 - **[[proto-numbers]]** — Reserved protobuf field/command/event numbers across parallel branches.
-- **[[deck-audit]]** — Priority Commander deck coverage audit (3 submitted + 51 seed decks).
+- **[[deck-audit]]** — Priority Commander deck coverage audit (68 deduplicated decks: 17 submitted + 51 seed).
 - **[[Still-Manual]]** — Silent partial-automation gaps tracked via `manual-gap.sh`.
 
 ## Design Docs & Subsystem Plans
@@ -36,6 +35,5 @@
 
 ## Historical Waves, Audits & Log Archives
 - **Log archives:** [[Plan-Log-Archive-2026-12-06-to-07]] · [[Plan-Log-Archive-2026-12-05-to-06]] · [[Plan-Log-Archive-2026-12-04-to-05]]
-- **Past waves:** [[wave9-plan]] · [[wave9-next-candidates]] · [[wave9-next-candidates-2]] · [[wave9-next-candidates-3]] · [[wave9-next-candidates-4]] · [[wave8-plan]] · [[wave7-plan]] · [[plan-wave6]] · [[plan-wave5]] · [[plan-wave4-batch]] · [[plan-wave3]] · [[fable-step7-plan]] · [[fable-step7b-plan]]
+- **Past waves:** [[wave11-plan]] · [[wave10-plan]] · [[wave9-plan]] · [[wave9-next-candidates]] · [[wave9-next-candidates-2]] · [[wave9-next-candidates-3]] · [[wave9-next-candidates-4]] · [[wave8-plan]] · [[wave7-plan]] · [[plan-wave6]] · [[plan-wave5]] · [[plan-wave4-batch]] · [[plan-wave3]] · [[fable-step7-plan]] · [[fable-step7b-plan]]
 - **Shape & historical audits:** [[coverage-blockers]] · [[ui-e2e-candidates]] · [[saga-audit-2026-12-06]] · [[fable-priorities-2026-12-05]] · [[fable-local-verification-2026-12-05]] · [[continuous-shapes]] · [[expr-shapes]] · [[static-count-shapes]] · [[targets-many-shapes]] · [[targets-none-shapes]]
-- **Issue notes:** [[I-003]] · [[I-004]] · [[I-005]]

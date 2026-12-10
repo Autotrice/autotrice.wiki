@@ -3,6 +3,7 @@
 Human-readable summary of card automation across `DanFLewis/cockatrice-commander`.
 
 > **Latest Baseline (`09f9de5fc`, 2026-12-09):** `23,517 / 35,471` faces fully automated (**`66.3%`**), `23,680` with anything automated (**`66.8%`**). Priority decks (`68` deduplicated: `17` submitted + `51` seed) hit **`49 / 60`** commanders full and **`78.1%`** weighted deck-slots full.
+> **Note (2026-12-10):** Waves 15–18 (`#673`–`#735`) have merged since this full audit snapshot (an intermediate local regen at `1aa48ea24` already reached `23,880 / 35,471` = `67.3%` anything automated, `21,347` = `60.2%` all-automated abilities). Run `regen-coverage.sh` + `deck_audit_driver` to refresh the tables below.
 
 ---
 
@@ -60,7 +61,7 @@ Out of `11,954` blocked faces: **`828` (`6.9%`)** are strictly non-Commander/she
 | **05. Expressions, Counts & Amounts** | 1,133 | 511 | 113 | Signed `+X`/`-X`, `TriggerCount$*`, `Count$ResolvedThisTurn`, `Count$RememberedNumber` |
 | **09. Distinct Unimplemented APIs & Mechanics** | 1,023 | **273** | 263 | Long tail (`ChooseSource`, `NameCard`, `ChooseNumber`, `Empower`, `Airbend`, etc.) |
 
-See `[[remaining-blockers-full]]` for the full pillar tables, cross-API parameter diagnostic audit, and rule list, and `[[wave15-plan]]` for the 15-slice roadmap addressing them.
+See `[[remaining-blockers-full]]` for the full pillar tables, cross-API parameter diagnostic audit, and rule list, `[[wave15-plan]]` for the 15-slice pillar roadmap addressing them, and `[[Current-Priorities]]` for Waves 15–18 execution progress.
 
 ---
 

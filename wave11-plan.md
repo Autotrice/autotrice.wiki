@@ -1,5 +1,7 @@
 # Wave 11 Plan (2026-12-08 — Post-`COV-REGEN11` High-Yield Expressions, Triggers, Continuous & `Still-Manual` Closures)
 
+> **Status: Retired / Historical** — superseded by `[[wave15-plan]]` (pillar-first roadmap) and `[[Current-Priorities]]`.
+
 Generated from `COV-REGEN11` (`PR #557`, `commander-rules` `f97208904`), `build/coverage-dump.tsv`, `deck-audit.md`, and `Still-Manual.md`.
 
 **Updated Baseline (`COV-REGEN11`, `f97208904` vs `COV-REGEN10` `95d89260a`):**

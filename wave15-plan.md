@@ -3,6 +3,7 @@
 > **Live Baseline (`09f9de5fc`, 2026-12-09):** `23,517 / 35,471` full (**`66.3%`**), `23,680` anything automated (**`66.8%`**), `11,954` blocked (`11,126` real Commander-eligible + `828` shelved non-Commander).
 > **Priority Deck Audit (`68` deduplicated decks: `17` submitted + `51` seed):** **`49 / 60`** unique commanders automated (`16 / 19` submitted), **`78.1%`** weighted deck-slots full (`4,893 / 6,265`).
 > **In-flight at plan creation (keep out of their file lanes until merged):** `#673` (P0 CI-fix), `#674` (`deal-damage-self`), `#675` (`expr-card-trigger-counts`), `cmd-bumi-extra-combat`, `repeat-choosecard-choices`, `static-addtrigger-grant`.
+> **Execution Status (2026-12-10):** Core Wave 15 slices landed across PRs `#673`–`#712` and continued into Wave 16 (`#713`–`#717`), Wave 17 (`#723`–`#724`), and Wave 18 (`#731`–`#734`) follow-up batches, plus `KW-OVERLOAD` (`#718`), `EXTRA-PHASE-TRIGGERS` (`#733`), and `PRERELEASE-POOL`/`SWISS` (`#726`, `#735`). See `[[Current-Priorities]]` and `[[Plan]]` for the live queue.
 
 ---
 

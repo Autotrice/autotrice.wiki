@@ -1,5 +1,7 @@
 # Wave 10 plan (2026-12-07 — High-Impact Silent Fixes, Commander Staples, Coupled Bundles & Webatrice UI Parity)
 
+> **Status: Retired / Historical** — superseded by `[[wave15-plan]]` (pillar-first roadmap) and `[[Current-Priorities]]`.
+
 Queued next after Wave 9 Round 4 drains ([wave9-next-candidates-4.md](wave9-next-candidates-4)). Picks up the highest-ROI tracks outside Round 4's `Sole Faces` list: silent runtime gaps in [Still-Manual.md](Still-Manual), submitted-deck Commander staples in [deck-audit.md](deck-audit), invisible multi-blocker bundles in [remaining-blockers-full.md](remaining-blockers-full), and Webatrice UI parity.
 
 **Baseline (post-`COV-REGEN10` `#504` at `95d89260a`, prior to `#505`–`#515` + Round 4):**

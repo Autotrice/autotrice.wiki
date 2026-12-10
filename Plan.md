@@ -3,7 +3,7 @@
 Lean live coordination sheet for `DanFLewis/cockatrice-commander` (`commander-rules`) and `DanFLewis/webatrice` (`main`).
 
 - **Start here:** [[Home]] · [[Coverage-Overview]] · [[Current-Priorities]] · [[Prioritization-Methodology]] · [[Agent-Rules]]
-- **Active wave & proto:** [[wave11-plan]] · [[wave10-plan]] · [[proto-numbers]] · [[deck-audit]] · [[Still-Manual]]
+- **Active wave & proto:** [[wave15-plan]] · [[proto-numbers]] · [[deck-audit]] · [[Still-Manual]]
 
 ## Rules for everyone
 - All engineering, worktree, ownership, state-lifecycle, and token-budget rules live in **[[Agent-Rules]]**.
@@ -14,7 +14,7 @@ Lean live coordination sheet for `DanFLewis/cockatrice-commander` (`commander-ru
 - Do not maintain a manual PR/claims table here; protected worktrees (`pr-fix-1`, `pr-fix-2`, `pr-fix-web-1`, `cockatrice-cov-regen`) belong exclusively to the drainer/coverage scripts.
 
 ## Active Wave & Direction
-- **Current priorities & queue:** see **[[Current-Priorities]]** and **[[wave11-plan]]** (P0 CI green baselines $\rightarrow$ Wave 11 C++ slices $\rightarrow$ `COV-REGEN11` PR `#557` merge $\rightarrow$ Webatrice parity).
+- **Current priorities & queue:** see **[[Current-Priorities]]** and **[[wave15-plan]]** (P0 CI green baselines $\rightarrow$ Wave 15–18 pillar-first C++ slices & player bug/feature fixes $\rightarrow$ coverage/deck-audit regen $\rightarrow$ Webatrice parity).
 - **Coverage & methodology:** see **[[Coverage-Overview]]** and **[[Prioritization-Methodology]]**.
 
 ## Decisions for you
