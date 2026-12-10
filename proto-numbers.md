@@ -106,3 +106,4 @@
 - KW-MORPH (branch kw-morph, 2026-12-07): message-local only: Command_FlipCard field 5 `pay_cost`. No global numbers.
 - EXTRA-TURNS (branch extra-turns, 2026-12-07): message-local only: Event_GameStateChanged fields 33 extra_turn_players, 34 skip_turn_players. No global numbers.
 - ALTER-ATTRIBUTE (branch alter-attribute, 2026-12-07): ServerInfo_Card field 44 suspected. No others.
+- PRERELEASE-POOL (branch prerelease-event-pool, 2026-12-10): SessionCommand ext 1042 Command_PrereleasePoolSubmit (PRERELEASE_POOL_SUBMIT), 1043 Command_PrereleasePoolGet (PRERELEASE_POOL_GET), 1044 Command_PrereleasePoolClear (PRERELEASE_POOL_CLEAR); Response ext 1116 Response_PrereleasePool (PRERELEASE_POOL). Message-local: PrereleasePoolCard, all three commands' fields, Response_PrereleasePool fields and Status. No others.
