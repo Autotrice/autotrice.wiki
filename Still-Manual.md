@@ -460,4 +460,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mana | Web mana picker applies one colour to every mana: filter lands cannot make one of each (U+B); needs per-mana picks in webatrice | ? | fix-658-filterland-mana | 2026-12-10 |
 | done #746 | ChangeZone | ForgetOtherRemembered with Origin Graveyard,Exile picks, or Defined Remembered plus RememberChanged | ? | changezone-forgetother | 2026-12-10 |
 | open | ChangeZone | Graveyard,Exile picks without IsRemembered, to exile, targeting a player, or after a mill redirected to exile | ? | changezone-forget-leftovers | 2026-12-10 |
-| open | Phase triggers | history counts still unread: counters added this turn (needs who put them), damage-dealt tallies, LastTurnEntered/attacked-you-last-turn | ~15 | phase-history-counts | 2026-12-10 |
+| done #748 | Phase triggers | history counts still unread: counters added this turn (needs who put them), damage-dealt tallies, LastTurnEntered/attacked-you-last-turn | ~15 | phase-history-counts | 2026-12-10 |
