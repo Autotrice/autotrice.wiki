@@ -444,3 +444,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Pump | Duration Perpetual/UntilYourNextUpkeep; PumpZone off the battlefield | ~100 | w15-pump-duration-zone | 2026-12-10 |
 | open | Mana | Unspent mana (persistent included) is never emptied by the server; players empty pools by hand, also at end of turn | ? | w15-persistent-mana | 2026-12-10 |
 | open | Phase gates | this-turn trackers: counters added, discards, tokens created, life lost last turn | ~15 | w15-phase-checksvar | 2026-12-10 |
+| open | Triggers | Exploit: granted Exploit (AddKeyword/Henry Wu), TriggeredExploited$ amounts, Card.exploited | ? | w15-trigger-exploited | 2026-12-10 |
