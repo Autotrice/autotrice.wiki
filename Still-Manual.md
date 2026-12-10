@@ -7,7 +7,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | Status | Area | What stays manual | Faces | Source | Added |
 |---|---|---|---|---|---|
 | done #458 | Foretell | the {2} foretell payment is not charged (pay by hand) | ~55 | KW-FORETELL | 2026-12-07 |
-| open | Foretell | SpellCast triggers do not fire for casts from exile | ? | KW-FORETELL | 2026-12-07 |
+| done #542 | Foretell | SpellCast triggers do not fire for casts from exile | ? | KW-FORETELL | 2026-12-07 |
 | open | Foretell | Foretold/ForetellAnyTurn/Mode$ Foretell trigger and MayPlay Foretold shapes | ~10 | KW-FORETELL | 2026-12-07 |
 | open | Madness | discard as a cost or by cycling is not exiled for madness | ? | KW-MADNESS | 2026-12-07 |
 | open | Madness | dragging a card to the graveyard by hand is not exiled for madness | ? | KW-MADNESS | 2026-12-07 |
@@ -22,7 +22,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Crew | Crew X (variable crew power) is crewed by hand | ? | PR #411 | 2026-12-07 |
 | open | Convoke | face-down or unscripted creatures are tapped for convoke by hand | ? | PR #415 | 2026-12-07 |
 | open | Protection | protection with undecidable selector or source colours is not enforced | ? | PR #414 | 2026-12-07 |
-| open | Dice and coins | RollDice with modifiers, result SVars or several dice is rolled by hand | ? | PR #398 | 2026-12-07 |
+| open | Dice and coins | RollDice with modifiers or several dice is rolled by hand | ? | PR #398 | 2026-12-07 |
 | open | Dice and coins | FlipCoin with FlipUntilYouLose, Amount or per-player flips by hand | ? | PR #398 | 2026-12-07 |
 | open | Generic choice | AtRandom choices are rolled and applied by hand | ? | PR #395 | 2026-12-07 |
 | open | Loyalty cost | X loyalty costs (SubCounter X) are paid by hand | ? | PR #385 | 2026-12-07 |
@@ -66,11 +66,11 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Unless costs | non-mana unless cost asked of a targeted/countered player (unless:cost under Targeted/TargetedController payer) | ~40 | unless-costs | 2026-12-07 |
 | open | Unless costs | PayEnergy, Return, ExileFromGrave, AddCounter/SubCounter unless costs | ~60 | unless-costs | 2026-12-07 |
 | open | Unless costs | X/ChosenNumber life, discard or sacrifice amounts and mixed mana+part unless costs | ~30 | unless-costs | 2026-12-07 |
-| open | Unless costs | Ward with a non-mana cost (life, discard, sacrifice) | ~25 | unless-costs | 2026-12-07 |
+| done dup L33 | Unless costs | Ward with a non-mana cost (life, discard, sacrifice) | ~25 | unless-costs | 2026-12-07 |
 | done #499 | Attach | DB$ Attach with Choices$ (player picks the host from a list) | ~22 | ATTACH-NONSPELL | 2026-12-07 |
 | done #493 | Attach | DB$ Attach with TargetMin/TargetMax (optional or multiple hosts) | ~16 | ATTACH-NONSPELL | 2026-12-07 |
-| open | Attach | tokens created attached (AttachedTo on Token/ChangeZone) | ~80 | ATTACH-NONSPELL | 2026-12-07 |
-| open | Attach | DB$ Attach naming a host by Defined$ while also targeting (Defined + ValidTgts), several hosts, player hosts/curses, Move$ | ~15 | ATTACH-NONSPELL | 2026-12-07 |
+| open | Attach | AttachedTo on ChangeZone (remaining Token AttachedTo$ shapes tracked on line 294) | ~80 | ATTACH-NONSPELL | 2026-12-07 |
+| open | Attach | DB$ Attach naming a host by Defined$ while also targeting (Defined + ValidTgts), several hosts, player hosts | ~15 | ATTACH-NONSPELL | 2026-12-07 |
 | open | Attach | an Aura or other attacher whose host legality the server can't read (non-Equipment, non-Fortification, unparsed Enchant) | ? | ATTACH-NONSPELL | 2026-12-07 |
 | open | Link conditions | gates behind an earlier board change (apply-time evaluation) | ~56 | CONDITION-GATE | 2026-12-07 |
 | open | Link conditions | ConditionDefined RememberedLKI/Sacrificed/TriggeredCardLKICopy and ConditionZone off-battlefield | ~150 | CONDITION-GATE | 2026-12-07 |
@@ -81,7 +81,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Suspend | Suspend as a special action without the stack (CR 116.2f) | ? | #444 | 2026-12-07 |
 | open | Attach | a Defined$ host (e.g. TriggeredCardLKICopy) that left the battlefield before the attach resolves: refused | ? | ATTACH-NONSPELL | 2026-12-07 |
 | open | Copy/Populate | populate whose token copy attacks (TokenAttacking$) | 1 | POPULATE | 2026-12-07 |
-| open | Copy/Populate | populate whose copy gains keywords and is sacrificed at end of turn (PumpKeywords$/AtEOT$) | 1 | POPULATE | 2026-12-07 |
+| open | Copy/Populate | populate whose copy gains keywords (PumpKeywords$; AtEOT$ done in #577) | 1 | POPULATE | 2026-12-07 |
 | open | Copy/Populate | populate when a creature token you control is scriptless, face down, in another face or a copy with exceptions (whole populate stays manual) | ? | POPULATE | 2026-12-07 |
 | open | ChangeZoneAll | targeted player with a battlefield origin (River's Rebuke, Hurkyl's Recall) | ~10 | STAPLES-1 | 2026-12-07 |
 | open | ChangeZoneAll | optional player target (TargetMin 0) or library destination (Endurance); card targets | ~15 | STAPLES-1 | 2026-12-07 |
@@ -89,10 +89,10 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Delayed triggers | Delayed ChangesZone with ValidCard Card.Self / StrictlySelf / EnchantedBy (Animate Dead family): delayed:ChangesZone.ValidCard | ~9 | DELAYED-TRIGGER | 2026-12-07 |
 | open | Delayed triggers | Delayed ChangesZone from a zone other than the battlefield (Origin Graveyard/Exile/Any, e.g. Jailbreak): delayed:ChangesZone.Origin | ? | DELAYED-TRIGGER | 2026-12-07 |
 | open | Delayed triggers | Delayed ChangesZone chains that read TriggeredCard to move the dead card (Cryptek, Melira): defined:ChangeZone.TriggeredCard | ~5 | DELAYED-TRIGGER | 2026-12-07 |
-| open | Delayed triggers | RememberObjects forms the delayed spec cannot read (Targeted.YouDontCtrl, TriggeredNewCardLKICopy) | ~3 | DELAYED-TRIGGER | 2026-12-07 |
-| open | Play | Play from a library or exile pool (Valid$ without IsRemembered, ValidZone$ Library/Exile) | ? | REMEMBERED-PLAY | 2026-12-07 |
+| open | Delayed triggers | RememberObjects forms the delayed spec cannot read (TriggeredNewCardLKICopy and other non-Targeted.<filter> forms) | ~3 | DELAYED-TRIGGER | 2026-12-07 |
+| open | Play | Play from a library pool (Valid$ without IsRemembered, ValidZone$ Library) | ? | REMEMBERED-PLAY | 2026-12-07 |
 | open | Play | ValidSA$ cmcLEY/cmcLEZ selectors (Glamdring, Press the Enemy) | 2 | REMEMBERED-PLAY | 2026-12-07 |
-| open | Station | Station-gated AddTrigger/AddAbility/AddStaticAbility grants are applied by hand | ~15 | SET-PT-STATION | 2026-12-07 |
+| open | Station | Station-gated AddStaticAbility grants beyond keyword/P/T/land-play statics (e.g. MayPlay on Exploration Broodship) are applied by hand | ~15 | SET-PT-STATION | 2026-12-07 |
 | open | SetPower | Set P/T statics combined with SetColor, RemoveAllAbilities or AffectedX amounts, and Effect-created Set statics, are applied by hand | ? | SET-PT-STATION | 2026-12-07 |
 | done #462 | Counter replacements | One-more-counter lines limited to counters you put (ValidSource$ You \| ValidObject$): Doc Samson, Lae'zel | ~2 | REPLACE-QW | 2026-12-07 |
 | done #462 | Counter replacements | One more counter on players (ValidPlayer$ You counter lines): Winding Constrictor, Lae'zel | ~2 | REPLACE-QW | 2026-12-07 |
@@ -105,8 +105,8 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Equip | Equip:N:Flavor Name lines read as a selector | 7 | K-TAIL | 2026-12-07 |
 | open | Bolster | bolster when a candidate creature's P/T has a static the server can't work out, an unreadable toughness, or an unknown creature match (refused, bolster by hand) | ? | BOLSTER | 2026-12-07 |
 | open | Bolster | Bolster$ with RememberCards$ or with a subject param (Defined$/ValidTgts$/Choices$) | ~1 | BOLSTER | 2026-12-07 |
-| open | Triggered LKI | Defined$ TriggeredPlayer for Discard and DealDamage (TriggeredTarget on DamageDone done in #492/#498) | ~55 | LKI-TRIGGERED | 2026-12-07 |
-| open | Triggered LKI | ValidTgts ControlledBy TriggeredDefendingPlayer selector (ControlledBy TriggeredTarget done in #498) | ~56 | LKI-TRIGGERED | 2026-12-07 |
+| done #596 | Triggered LKI | Defined$ TriggeredPlayer for Discard and DealDamage (TriggeredTarget on DamageDone done in #492/#498) | ~55 | LKI-TRIGGERED | 2026-12-07 |
+| done #589 | Triggered LKI | ValidTgts ControlledBy TriggeredDefendingPlayer selector (ControlledBy TriggeredTarget done in #498) | ~56 | LKI-TRIGGERED | 2026-12-07 |
 | open | Triggered LKI | TriggeredNewCard from Sacrificed triggers and exile-origin returns | ? | LKI-TRIGGERED | 2026-12-07 |
 | open | Triggered LKI | ConditionDefined TriggeredNewCard / TriggeredAttacker | ? | LKI-TRIGGERED | 2026-12-07 |
 | open | Targeting | Spell with TargetMin$ 0 and no arrow refuses to resolve (Baral's Expertise with no bounce target) | ? | REMEMBERED-PLAY | 2026-12-07 |
@@ -119,33 +119,33 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mana | TapsForMana reflected bonus when the tap produced 2+ kinds of mana (player picks) | ? | MANA-QW | 2026-12-07 |
 | open | Triggers | Werewolf last-turn spell count ignores spells cast from graveyard/exile | ? | TRIGGER-GATES-2 | 2026-12-07 |
 | open | Player protection | A player with protection from everything can't be enchanted, and the Pump isn't blocked by it for other actors; targeting a protected player by an opponent's spell isn't refused (only damage is prevented) | ~12 | STAPLES-2 | 2026-12-07 |
-| open | Effects | Connive (draw, discard, +1/+1 counter if nonland discarded) | 35 | API-SMALL-1 | 2026-12-07 |
+| done #523 | Effects | Connive (draw, discard, +1/+1 counter if nonland discarded) | 35 | API-SMALL-1 | 2026-12-07 |
 | open | Effects | Fog and Goad state is not shown to a reconnecting client (fillRulesGameState in server_game.cpp) | ? | API-SMALL-1 | 2026-12-07 |
 | open | Effects | Debuff of keywords read through facts.keywords selectors (not combatKeywordsOf), Indestructible/Hexproof | ? | API-SMALL-1 | 2026-12-07 |
 | open | triggers | CounterAddedOnce ValidSource$ (what put the counters) | 13 | TRIGGER-MODES-3 coverage dump | 2026-12-07 |
 | open | triggers | LandPlayed Static$ (land-play statics) and ValidSA$ | 15 | TRIGGER-MODES-3 coverage dump | 2026-12-07 |
-| open | triggers | Scry/Surveil limits and gates (ActivationLimit, FirstTime, ToBottom) | 8 | TRIGGER-MODES-3 coverage dump | 2026-12-07 |
+| open | triggers | Scry/Surveil limits and gates (FirstTime, ToBottom) | 8 | TRIGGER-MODES-3 coverage dump | 2026-12-07 |
 | open | SacrificeAll | Defined$ Targeted/Remembered/Triggered/ChosenCard forms and Controller$ TriggeredPlayer/OriginalHostController stay manual | ~15 | SACRIFICE-PARAMS | 2026-12-07 |
 | open | Seek | Zone Battlefield/Library MakeCard, Seek from another player's library, Seek count expressions beyond X, multi-selector Types$ | ? | SEEK-MAKECARD | 2026-12-07 |
 | open | MakeCard | DefinedName$ / Name$ ChosenName, Spellbook$, Booster$, RememberMade$, TokenCard$, ImprintFound$, Zone Battlefield/Library | ? | SEEK-MAKECARD | 2026-12-07 |
 | open | ChangeZone | WithCounters on graveyard ChangeType picks (LeaveRememberedEffect) and library searches | ? | CHANGEZONE-V3 | 2026-12-07 |
 | open | ChangeZone | LibraryPosition 1 (second from top) for spells on the stack | ? | CHANGEZONE-V3 | 2026-12-07 |
-| open | AddPhase | extra combat/main phases stay manual | 11 | EXTRA-TURNS | 2026-12-07 |
+| done #669 | AddPhase | extra combat/main phases stay manual | 11 | EXTRA-TURNS | 2026-12-07 |
 | open | SkipPhase | skipped phases stay manual | 11 | EXTRA-TURNS | 2026-12-07 |
 | open | ExtraTurnDelayedTrigger$ | delayed extra-turn triggers stay manual | few | EXTRA-TURNS | 2026-12-07 |
 | open | SkipUntap$ | skip-untap stays manual | few | EXTRA-TURNS | 2026-12-07 |
-| open | Extra-turn queue UI | no client event or notice for the queue | 0 | EXTRA-TURNS | 2026-12-07 |
+| open | Extra-turn queue UI | Desktop client has no UI for Event_GameStateChanged extra_turn_players/skip_turn_players queue (server proto in #473, Webatrice TurnQueueStatus in webatrice #245) | 0 | EXTRA-TURNS | 2026-12-07 |
 | open | Dig | Choser$ Targeted: the target player chooses instead of the caster | ~8 | DIG-PARAMS | 2026-12-07 |
 | open | Dig | Attacking$: Dig puts the creature onto the battlefield attacking | ~7 | DIG-PARAMS | 2026-12-07 |
 | open | Dig | DigNum count shapes count_expr can't read (ThisTurnEntered, Bargained, CardTypes, TargetedPlayer$CardsInLibrary/HalfUp, ...) | ~28 (12 sole) | DIG-PARAMS -> EXPR-AMOUNTS | 2026-12-07 |
 | open | Dig | WithMayLook: looking at the face-down exiled cards after the Dig resolves (shown once at exile; later via manual peek / MayLookAt static) | ? | DIG-PARAMS -> MAYLOOKAT-TOPLIB | 2026-12-07 |
 | open | Dig | Targeted Dig putting another player's cards into a hand or onto the battlefield (refused at resolve) | ~0 | DIG-PARAMS | 2026-12-07 |
-| open | Pump | Duration$ Perpetual, UntilEndOfCombat, UntilHostLeavesPlayOrEOT, UntilUntaps, AsLongAsControl/InPlay, UntilYourNextUpkeep: apply and end the pump by hand | ~95 | PUMP-PARAMS | 2026-12-07 |
+| open | Pump | Duration$ Perpetual, UntilHostLeavesPlayOrEOT, UntilYourNextUpkeep: apply and end the pump by hand | ~95 | PUMP-PARAMS | 2026-12-07 |
 | open | Pump | KWChoice$ offering a keyword the server can't grant (Fear, landwalk, protection...): choose and apply by hand | ? | PUMP-PARAMS | 2026-12-07 |
 | open | Pump | Shroud or Hexproof granted to a player (Defined$ You or the player part of a combined Defined): the player's keyword is a manual note | ? | PUMP-PARAMS | 2026-12-07 |
 | open | MayLookAt top of library | Look-only (MayLookAt You) cards: casting/playing from the top stays by hand unless reveal is turned on; server_play_permissions needs a public top card | ~14 | MAYLOOKAT-TOPLIB | 2026-12-07 |
 | open | MayLookAt top of library | Desktop client has no look-at-top zone property; it shows a private look-at as reveal (player_event_handler) | ? | MAYLOOKAT-TOPLIB | 2026-12-07 |
-| open | Earthbend | Earthbend keyword (implicit target land + return-on-death state) | ~23 | MANIFEST-FAMILY | 2026-12-07 |
+| done #562 | Earthbend | Earthbend keyword (implicit target land + return-on-death state) | ~23 | MANIFEST-FAMILY | 2026-12-07 |
 | open | Manifest | flip a manifested non-morph creature for its mana cost | ? | MANIFEST-FAMILY | 2026-12-07 |
 | open | Manifest | RememberManifested / Defined / DefinedPlayer / ValidTgts shapes of Manifest | ? | MANIFEST-FAMILY | 2026-12-07 |
 | open | Incubate | Times and computed Amount on Incubate | ? | MANIFEST-FAMILY | 2026-12-07 |
@@ -161,13 +161,13 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | done #487 | AlterAttribute | Suspected/Saddled/Prepared/Commander/Plotted attribute flags not started (split into #487 rows) | ~36 | ALTER-REPEAT | 2026-12-07 |
 | open | Divided counters | PutCounter divided via Choices$/ChoiceAmount (no targets), RemovePhase$, and X-sized DividedAsYouChoose on other APIs (PreventDamage, DealDamage expr) | ~35 | FIGHT-DIVIDED | 2026-12-07 |
 | open | Fight | Defined$ ParentTarget with no earlier targeted link is not detected by the audit (the resolve refuses it at play time); TriggeredTarget forms unchanged | ? | FIGHT-DIVIDED | 2026-12-07 |
-| open | Reveal/Look | Reveal (cards from hand: RevealValid/RevealDefined/AnyNumber/Random) is not automated | 23 | REVEAL-LOOK | 2026-12-07 |
+| done #489/#574 dup L170 | Reveal/Look | Reveal (cards from hand: RevealValid/RevealDefined/AnyNumber/Random) is not automated | 23 | REVEAL-LOOK | 2026-12-07 |
 | open | Reveal/Look | RevealHand with Optional, ImprintRevealed, RememberRevealedPlayer, RememberTargets, UnlessCost | ~10 | REVEAL-LOOK | 2026-12-07 |
 | open | Reveal/Look | RearrangeTopOfLibrary with RearrangePlayer (another player rearranges) | 1 | REVEAL-LOOK | 2026-12-07 |
 | open | Aura | Auras put onto the battlefield without being cast (choose host on ETB) are attached by hand | ? | AURA-ATTACH | 2026-12-07 |
-| open | Aura | Enchant-player Curses (attach:player / attach:curse) are attached by hand | ? | AURA-ATTACH | 2026-12-07 |
-| open | Aura | Aura swap / moving an Aura (Attach Move, Aura Graft shapes) stays manual | 6 | AURA-ATTACH | 2026-12-07 |
-| open | Reveal | Reveal Random$ (random hand card), RevealDefined$ (reveal Remembered/Self/Chosen cards), RevealAllValid$ (target player's matching cards, look + choose follow-up) | ~30 | REVEAL-FROM-HAND | 2026-12-07 |
+| done #665 | Aura | Enchant-player Curses (attach:player / attach:curse) are attached by hand | ? | AURA-ATTACH | 2026-12-07 |
+| open | Aura | Aura swap / Aura Graft / non-Choices moving of an Aura stays manual | 6 | AURA-ATTACH | 2026-12-07 |
+| open | Reveal | RevealDefined$ (reveal Remembered/Self/Chosen cards), RevealAllValid$ (target player's matching cards, look + choose follow-up) | ~30 | REVEAL-FROM-HAND | 2026-12-07 |
 | open | Reveal | Reveal Optional with OptionalDecider, RevealToAll/RevealTitle/PlayerTurn/BecomeStartingPlayer (pregame reveals) | ~3 | REVEAL-FROM-HAND | 2026-12-07 |
 | open | Damage | ReplaceDyingDefined other Defined forms; DamageDone.Prevent leftovers; DamageSource non-Self forms; manual (non-automated) moves ignore the exile-instead-of-dying mark | ~40 | DAMAGE-PARAMS | 2026-12-07 |
 | open | AlterAttribute | Suspected: un-suspecting (Activate$ False) and Defined$ Valid ...IsSuspected selectors | ~4 | ALTER-ATTRIBUTE | 2026-12-07 |
@@ -181,64 +181,64 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | done #499 | Attach | Attach with a chosen host or Aura (Choices$/ChoiceTitle$/Chooser$/Optional$ pick prompt) | ~22 | ATTACH-PARAMS | 2026-12-07 |
 | done #499 | Attach | Move$ True re-attach of an existing Aura or Equipment (needs Choices$ prompt) | ~6 | ATTACH-PARAMS | 2026-12-07 |
 | open | Attach | RememberAttached$ and Object$ forms other than Self/Targeted/ParentTarget | ~10 | ATTACH-PARAMS | 2026-12-07 |
-| open | Tokens | A token created attached (token AttachedTo$ Targeted/Remembered/Self); blocked: needs server_card_effects.cpp CreateTokens hunks owned by #483/#488 | ~41 (8 sole) | ATTACH-PARAMS | 2026-12-07 |
+| done #515 dup L294 | Tokens | A token created attached (token AttachedTo$ Targeted/Remembered/Self); blocked: needs server_card_effects.cpp CreateTokens hunks owned by #483/#488 | ~41 (8 sole) | ATTACH-PARAMS | 2026-12-07 |
 | open | Triggers | Defined$ TriggeredTarget outside DamageDone (e.g. spell-target and BecomesTarget triggers); damage to a permanent names no player (card-valued DamageDone TriggeredTarget done in #498) | ? | DISCARD-TRIGGERED | 2026-12-07 |
 | done #498 | Valid selectors | ControlledBy TriggeredTarget in Valid$ filters (damage-trigger target's controller) | 23 | DISCARD-TRIGGERED | 2026-12-07 |
 | done #498 | Triggers | Defined$ TriggeredTargetLKICopy / TriggeredTarget as a card (Destroy etc.) | 26 | DISCARD-TRIGGERED | 2026-12-07 |
-| open | Clash | trigger:Clashed (Mode$ Clashed triggers after a clash) and Clash with RememberClasher or more than one WinSubAbility shape | ~4 | MINIGAMES-2 | 2026-12-07 |
-| open | Damage | DamageDone.Prevent shapes needing combat relations (blockingSource, blockedBySource, attackersBandedWith), enchanted source, withFirst Strike, ValidCause/IsPresent, CheckSVar count | ~14 | DAMAGE-PARAMS-2 | 2026-12-07 |
-| open | Damage | param:DealDamage.DamageSource non-Self: Targeted on the same link (target deals damage to itself), TriggeredAttacker(LKICopy), Enchanted, Imprinted, ChosenCard; needs server_card_effects.cpp arm changes | ~13 | DAMAGE-PARAMS-2 | 2026-12-07 |
+| done #664 (remainder on L422) | Clash | trigger:Clashed (Mode$ Clashed triggers after a clash) and Clash with RememberClasher or more than one WinSubAbility shape | ~4 | MINIGAMES-2 | 2026-12-07 |
+| open | Damage | DamageDone.Prevent shapes needing combat relations (attackersBandedWith, Effect-hosted blockingSource/blockedBySource), enchanted source, withFirst Strike, ValidCause/IsPresent, CheckSVar count | ~14 | DAMAGE-PARAMS-2 | 2026-12-07 |
+| open | Damage | param:DealDamage.DamageSource non-Self: Imprinted, ChosenCard (and other unread forms on L449) | ~13 | DAMAGE-PARAMS-2 | 2026-12-07 |
 | open | TwoPiles | TwoPiles with FaceDown, Zone$ (non-library piles), DefinedCards$ Targeted, RememberChosen (the piles stay by hand) | ~20 | MINIGAMES-2 | 2026-12-07 |
-| open | ReduceCost amount X | Devotion, multi-zone (Exile/Hand/Library) counts, StartingPlayer, CommanderCastFromCommandZone, DifferentCardNames, CreatureType, modified, canProduceManaColor counts in cost amounts | ~28 | REDUCECOST-X | 2026-12-07 |
-| open | MayPlay statics | MayPlayLimit (once per turn) permissions; need per-turn use state | ~59 | MAYPLAY-STATICS-2 | 2026-12-07 |
+| open | ReduceCost amount X | Library counts, StartingPlayer, and canProduceManaColor counts in cost amounts | ~28 | REDUCECOST-X | 2026-12-07 |
+| done #670 | MayPlay statics | MayPlayLimit (once per turn) permissions; need per-turn use state | ~59 | MAYPLAY-STATICS-2 | 2026-12-07 |
 | open | MayPlay statics | AffectedZone Hand, ValidSA (Blitz/Warp/Sneak/Mutate/Bestow), EffectZone Command, MayPlayDontGrantZonePermissions, MayPlayPlayer, ValidAfterStack | ~60 | MAYPLAY-STATICS-2 | 2026-12-07 |
 | open | MayPlay statics | MayPlay price words are read but the cost itself (free cast, alt cost, any-type mana) is paid by hand | ~110 | MAYPLAY-STATICS-2 | 2026-12-07 |
-| open | MayPlay statics | Effect-hosted MayPlay with ExiledWithSource / IsImprinted / ChosenCard / remembered selectors and MayLookAt on private tops | ~80 | MAYPLAY-STATICS-2 | 2026-12-07 |
-| open | Triggered target | TriggeredTarget on triggers other than DamageDone (BecomesTarget, ChangesZone, Attached) | ~10 | TRIGGERED-TARGET-2 | 2026-12-07 |
+| open | MayPlay statics | Effect-hosted MayPlay with IsImprinted / ChosenCard / other unread remembered selectors and MayLookAt on private tops | ~80 | MAYPLAY-STATICS-2 | 2026-12-07 |
+| done dup L185 | Triggered target | TriggeredTarget on triggers other than DamageDone (BecomesTarget, ChangesZone, Attached) | ~10 | TRIGGERED-TARGET-2 | 2026-12-07 |
 | open | Triggered target | ControlledBy TriggeredTarget in handlers with their own fact building (ChangeZone/GainControl pickers); OwnedBy TriggeredTarget | ~10 | TRIGGERED-TARGET-2 | 2026-12-07 |
 | open | Attach | Choices$ with another chooser (Chooser$ TriggeredCardController): the controller of the triggering card picks | 2 | ATTACH-CHOICES | 2026-12-07 |
 | open | Attach | Choices$ / Move$ whose ValidTgts or Choices use AttachedTo or Targeted-relative selectors (move an Aura, same controller as the target) | 5 | ATTACH-CHOICES | 2026-12-07 |
-| open | Attach | Player hosts (Choices$ Player / Opponent, PlayerChoices$, Curses) | 4 | ATTACH-CHOICES | 2026-12-07 |
-| open | Attach | RememberAttached$ True (the attached card is not remembered for later links) | 7 | ATTACH-CHOICES | 2026-12-07 |
-| open | Replacements | Global 'others enter tapped' (Kismet, Authority of the Consuls, Blind Obedience, Archon of Emeria): needs a Server_Game::applyEnterReplacements hook, parked while server_game.cpp has 5 open PRs | ~13 | #500 REPLACE-MOVED | 2026-12-07 |
-| open | Replacements | Conditional 'doesn't untap' (IsPresent, CheckSVar, attackedLastTurn, ChosenType, monarch): needs effect_support.cpp, held by #488/#494/#498 | ~9 | #500 REPLACE-MOVED | 2026-12-07 |
+| open | Attach | Player hosts (Choices$ Player / Opponent, PlayerChoices$) | 4 | ATTACH-CHOICES | 2026-12-07 |
+| done dup L183 | Attach | RememberAttached$ True (the attached card is not remembered for later links) | 7 | ATTACH-CHOICES | 2026-12-07 |
+| done #528 | Replacements | Global 'others enter tapped' (Kismet, Authority of the Consuls, Blind Obedience, Archon of Emeria): needs a Server_Game::applyEnterReplacements hook, parked while server_game.cpp has 5 open PRs | ~13 | #500 REPLACE-MOVED | 2026-12-07 |
+| open | Replacements | Conditional 'doesn't untap' (CheckSVar, attackedLastTurn, monarch) | ~9 | #500 REPLACE-MOVED | 2026-12-07 |
 | open | Replacements | Moved-to-exile redirects with a SubAbility (Ravenous Slime, Kalitas, Head of the Hunt, Nemata) or an Other selector (Void Maw) | ~8 | #500 REPLACE-MOVED | 2026-12-07 |
 | open | Destroy | targeted Destroy RememberDestroyed (remember the destroyed card for later links) | 11 | DESTROY-REMEMBER | 2026-12-07 |
 | open | Scry | ScryNum from a trigger/target-dependent or unsupported Count expression | ? | DESTROY-REMEMBER | 2026-12-07 |
-| open | Continuous | Continuous.CanBlockAmount (can block an additional N creatures) stays manual; server_combat_restrictions.cpp held by #490 | ~20 | CONT-GRANTS-3 | 2026-12-07 |
+| done #567 | Continuous | Continuous.CanBlockAmount (can block an additional N creatures) stays manual; server_combat_restrictions.cpp held by #490 | ~20 | CONT-GRANTS-3 | 2026-12-07 |
 | open | Damage | Defined$ Targeted on Draw, Discard, Sacrifice, Mill (the same earlier-target form, not read there); LoseLife/DealDamage Targeted that names a card for a life effect, ParentTarget, TargetedOwner/TargetedPlayer forms | ~70 | LOSELIFE-TARGETED | 2026-12-07 |
 | open | Venture | 704.5t dungeon completion SBA and "completed a dungeon" conditions (DungeonCompleted) stay manual | ~17 | PR #484 | 2026-12-07 |
 | open | Venture | targeted dungeon rooms (Mad Mage, Phandelver, Undercity target lists) and Undercity/Initiative-only dungeons are resolved/entered by hand | ~45 | PR #484 | 2026-12-07 |
 | open | Venture | CantVenture and Venture for other players (Defined$ other than You) stay manual | ~1 | PR #484 | 2026-12-07 |
-| open | Counters | keyword counters (Flying, Lifelink, Deathtouch, Indestructible, ...) do not grant keywords (and WithCounters keyword counters on graveyard returns are refused) | ~94 | PR #455 | 2026-12-07 |
-| open | Aura | Aura spells with only K:Enchant: resolve onto the battlefield unattached and are attached by hand (CantAttach does not run on resolve) | ~1268 | PR #459 | 2026-12-07 |
+| open | Counters | WithCounters decayed/exalted keyword counters on graveyard returns are refused (other keyword counters grant keywords and work on graveyard returns since #546) | ~94 | PR #455 | 2026-12-07 |
+| done #524 | Aura | Aura spells with only K:Enchant: resolve onto the battlefield unattached and are attached by hand (CantAttach does not run on resolve) | ~1268 | PR #459 | 2026-12-07 |
 | open | Combat | MustBlock ValidTgts$ with Creature.DefenderCtrl (e.g. Avalanche Tusker attack triggers) stays manual | ~3 | PR #479 | 2026-12-07 |
 | open | Triggers | DamageDoneOnce card-valued TriggeredTarget and ControlledBy Spawner>TriggeredTarget stay manual | ? | PR #498 | 2026-12-07 |
 | open | Triggers | TriggerCount$DamageAmount on DamageDoneOnce triggers (total batched damage is not recorded) | ~45 | PR #472 | 2026-12-07 |
 | open | Crew | Mode$ Crewed triggers ("whenever this crews a Vehicle") do not fire (only Taps fires) and unknown-power (*) creatures cannot crew | ~7 | PR #427 | 2026-12-07 |
 | open | SetPower | two SetPower/SetToughness statics setting the same side to different numbers make P/T uncertain/manual (no timestamp order) | ? | PR #450 | 2026-12-07 |
-| open | Replacement | Command-zone damage replacement lines, Hellbent/Chosen/Remembered conditions, and ReplaceToken \| Type$ AddToken lines (Academy Manufactor, Chatterfang) stay manual | ~37 | PR #405 | 2026-12-07 |
+| open | Replacement | Command-zone damage replacement lines, Hellbent/Chosen/Remembered conditions, and multi-token/ReplaceToken replacement lines (e.g. Academy Manufactor; single-token AddToken like Chatterfang done in #528) stay manual | ~37 | PR #405 | 2026-12-07 |
 | open | Copy spell | copies of permanent spells on the stack resolve onto the battlefield by hand, and copying a face-down spell on the stack is refused | ? | PR #236 | 2026-12-07 |
 | open | Enters as a copy | SetColor, IntoPlayTapped, Duration, SubAbility, RememberCloneOrigin, computed SetPower (X), Defined/CloneTarget stay manual, and added keywords are not seen by targeting/SBA | ~19 | PR #416 | 2026-12-07 |
 | open | Attach | DB$ Attach with multiple/computed TargetMax$ (e.g. Armory Automaton) and Object$ + Defined$ together on Choices$ stay manual | ~2 | PR #493 / #499 | 2026-12-07 |
 | open | Planeswalker | combat damage to planeswalkers and 0-loyalty graveyard SBA stay manual (DealDamage/DamageAll removes loyalty/defense only with 1 counter kind) | ? | PR #15, #45, #204 | 2026-12-07 |
 | open | Modal spells | SpellCast triggers fire before cast-time Charm mode prompt completes, and modes-at-cast only probes single-SP Charm spells | ? | PR #383 | 2026-12-07 |
-| open | ChangeZone | WithCounters on Defined$/Remembered returns, comma type lists (Perennation), and X amounts stay manual | ~5 | PR #455 | 2026-12-07 |
+| open | ChangeZone | WithCounters on Defined$ returns (outside Remembered/ExiledWith/Hand), comma type lists (Perennation), and X amounts stay manual | ~5 | PR #455 | 2026-12-07 |
 | open | Combat | combat damage with Toxic or a commander with Infect is refused (deal by hand) | ~48 | PR #45 | 2026-12-07 |
 | open | Combat | combat damage to Battles (defense counter loss) stays manual (adjust by hand) | ~37 | PR #45, #97 | 2026-12-07 |
 | open | Fight / Damage | Fight, DealDamage, DamageAll, and RepeatCards (DamageSource$) refuse when a fighter or source has printed Lifelink, Infect, Wither, or Deathtouch | ~25+ | PR #15, #95, #219, #332, #346 | 2026-12-07 |
 | open | Fight | Fight damage does not fire Mode$ DamageDone / DamageDoneOnce triggers, and FightHandler refuses when either fighter has a damage prevention shield | ? | PR #107, #124 | 2026-12-07 |
 | open | Damage | DamageSource$ TriggeredCard refuses if the entering permanent left the battlefield, Targeted/ParentTarget refuse if earlier link had >1 target, and RepeatCards Remembered skips ValidSource$ prevention | ? | PR #219, #332, #346 | 2026-12-07 |
-| open | Replacements | GraveyardRedirect (Rest in Peace, Leyline of the Void) is bypassed by Mill, Counter, and manual moves | ? | PR #98 | 2026-12-07 |
-| open | ETB triggers | non-token cards put onto the battlefield by an effect (ChangeZone, ChangeZoneAll, Dig, DigUntil, library search) offer no ChangesZone ETB triggers (exilelinks::returnOrphaned excepted) | ? | PR #9, #110, #224 | 2026-12-07 |
-| open | Token ETB | tokens created by an effect (Token, Investigate, CopyPermanent) do not run applyEnterReplacements (no etbCounter or enters-tapped replacements beyond TokenTapped$) | ? | PR #224 | 2026-12-07 |
+| open | Replacements | GraveyardRedirect (Rest in Peace, Leyline of the Void) is bypassed by manual moves | ? | PR #98 | 2026-12-07 |
+| done #548 | ETB triggers | non-token cards put onto the battlefield by an effect (ChangeZone, ChangeZoneAll, Dig, DigUntil, library search) offer no ChangesZone ETB triggers (exilelinks::returnOrphaned excepted) | ? | PR #9, #110, #224 | 2026-12-07 |
+| done #548 | Token ETB | tokens created by an effect (Token, Investigate, CopyPermanent) do not run applyEnterReplacements (no etbCounter or enters-tapped replacements beyond TokenTapped$) | ? | PR #224 | 2026-12-07 |
 | open | Triggers | GainLife / lifelink, Tap / TapAll, and SacrificeAll effects do not fire LifeGained, Taps, or Sacrificed triggers | ? | PR #104, #194 | 2026-12-07 |
-| open | SpellCast triggers | SpellCast triggers do not fire for casts from graveyard or library, spell copies, or face-down casts | ? | PR #93 | 2026-12-07 |
+| open | SpellCast triggers | SpellCast triggers do not fire for spell copies or face-down casts | ? | PR #93 | 2026-12-07 |
 | open | ChangeZone | putting Planeswalkers, Battles, face-down/copy cards, or unscripted cards onto the battlefield via effects refuses (resolve by hand) | ? | PR #94, #100, #109, #204 | 2026-12-07 |
 | open | ChangeZone | Origin$ Stack refuses graveyard casts (Flashback/Escape), commanders to non-exile, and face-down spells; CounterSpell undo does not redraw targeting arrows | ? | PR #299 | 2026-12-07 |
 | open | GainControl | GainControl refuses stealing an attached permanent (e.g. an attached Equipment or Aura) | ~73 | PR #102 | 2026-12-07 |
 | done #526 | ValidSelector | .blocking in ValidTgts$/ValidCards$ evaluates to Unknown outside combat-trigger events and refuses at resolve | ~185 | PR #37 | 2026-12-07 |
-| open | SBA | +1/+1 and -1/-1 counter annihilation (CR 704.5q) is skipped; Legend rule, unattached Auras, and finished Sagas emit advisory notices only (never auto-moved) | ? | PR #58, #83, #103, #198 | 2026-12-07 |
+| open | SBA | Legend rule, unattached Auras, and finished Sagas emit advisory notices only (never auto-moved) | ? | PR #58, #83, #103, #198 | 2026-12-07 |
 | open | Saga DFC | double-faced Saga final-chapter exile-and-return transformed stays manual on Saga triggers, and effect Transformed$ True refuses stolen Sagas (owner != caster), copies/face-down cards, or back faces needing counters/hosts | ~42 | PR #117, #140 | 2026-12-07 |
 | open | Mana abilities | AB$ Mana abilities with RestrictValid$ (mana.restricted) add unrestricted pool mana with an advisory flag only | ~177 | PR #39, #141, #152 | 2026-12-07 |
 | open | Mana | TapForMana refuses whenever a Blood Moon-style land-type-overwriting or ManaConvert static is on the battlefield (tap lands by hand) | ? | PR #39 | 2026-12-07 |
@@ -270,93 +270,93 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Continuous | Continuous.AddTrigger grants: every remaining face fails on its own inner trigger/effect reason (Attacks.CheckSVar, Taps.PlayerTurn, ...) | ~27 | CONT-GRANTS-3 | 2026-12-07 |
 | open | Continuous | Continuous.AddStaticAbility grants: no server reader runs a granted static (cost, P/T, untap, equipment) | ~13 | CONT-GRANTS-3 | 2026-12-07 |
 | open | Continuous | RemoveAllAbilities (static and Animate): no 'loses all abilities' concept in the server | ~20 | CONT-GRANTS-3 | 2026-12-07 |
-| open | GainControl | GainControl durations (until untaps, until host leaves/loses control): control stays until changed by hand | ~32 | PUMP-TAIL | 2026-12-07 |
+| done #517 | GainControl | GainControl durations (until untaps, until host leaves/loses control): control stays until changed by hand | ~32 | PUMP-TAIL | 2026-12-07 |
 | open | Pump | AtEOT Library/ExileCombat; Animate RemoveKeywords for non-combat keywords (Hexproof, Indestructible, Enchant) | ~15 | PUMP-TAIL | 2026-12-07 |
 | open | Saddle | Count$Valid/Branch on Card.Self+IsSaddled, SaddledThisTurn, Saddled/BecomesSaddled triggers, Creature.IsSaddled+YouCtrl | ? | TRIGGER-VALID-SADDLE | 2026-12-07 |
 | open | Triggers | wasCastByYou in comma-alternative selectors and the Card.wasCastByYou+Self word order | ? | TRIGGER-VALID-SADDLE | 2026-12-07 |
 | open | Saddle | Saddle TapPowerValue static (saddles as though power were 2 greater) | ? | TRIGGER-VALID-SADDLE | 2026-12-07 |
 | open | EachDamage | player and planeswalker recipients, ToEachOther, DividedAsYouChoose and ControlledBy-restricted forms stay manual | ~15 | API-SMALL-2 | 2026-12-07 |
-| open | RemoveFromCombat | creatures with other blockers (Disharmony, Bill Ferny, Goblin Cadets), and blocking selectors (Hollowhenge Spirit, Labyrinth of Skophos: factsOf never sets blockingKnown, server_rules_support.cpp is held by #491) | ~6 | API-SMALL-2 | 2026-12-07 |
+| open | RemoveFromCombat | creatures with other blockers (Disharmony, Bill Ferny, Goblin Cadets) | ~6 | API-SMALL-2 | 2026-12-07 |
 | open | Learn | a card drawn earlier in the same resolve is not offered for the rummage discard (hand read at plan time) | ? | API-SMALL-2 | 2026-12-07 |
-| open | Valid selectors | ThisTurnEntered (needs a per-card entered-this-turn record) | ~21 | VALID-TAIL | 2026-12-07 |
-| open | Valid selectors | types:ChosenType (Animate Types$ ChosenType type grant) | ~14 | VALID-TAIL | 2026-12-07 |
+| done #519 | Valid selectors | ThisTurnEntered (needs a per-card entered-this-turn record) | ~21 | VALID-TAIL | 2026-12-07 |
+| done #522 | Valid selectors | types:ChosenType (Animate Types$ ChosenType type grant) | ~14 | VALID-TAIL | 2026-12-07 |
 | open | Valid selectors | cmcLEX/cmcEQX on ChangeZone targets, Discard/Sacrifice picks, CopySpellAbility, Clone, and X from trigger values | ~14 | VALID-TAIL | 2026-12-07 |
-| open | ChangeZone | DefinedPlayer$ (each player / opponent / triggered player moves their own cards) | ~30 sole | CHANGEZONE-V4 | 2026-12-07 |
-| open | ChangeZone | TargetsWithDefinedController$ (targets restricted to a triggered player's graveyard) | ~24 sole | CHANGEZONE-V4 | 2026-12-07 |
+| done #516/#531 | ChangeZone | DefinedPlayer$ (each player / opponent / triggered player moves their own cards) | ~30 sole | CHANGEZONE-V4 | 2026-12-07 |
+| done #531 | ChangeZone | TargetsWithDefinedController$ (targets restricted to a triggered player's graveyard) | ~24 sole | CHANGEZONE-V4 | 2026-12-07 |
 | open | ChangeZone | Shuffle$ True with no target or Defined (Cerulean Sphinx), from a hand, or Credit Voucher/See Beyond shapes; WithCountersType shapes, ConditionCheckSVar, Mandatory leftovers | ~3 sole + coupled | CHANGEZONE-V4 | 2026-12-07 |
 | open | Charm | ChoiceRestriction when every mode is already barred (refuses: no legal choice of modes) and the cast-time modes path ignores ChoiceRestriction | ? | CHARM-CHOICE-TAIL | 2026-12-07 |
 | open | Mana | Produced$ Chosen on DB$ Mana riders/triggers and bonus-path chosen mana (grant:Mana.chosen); chosen colour not set means tap by hand | ? | CHARM-CHOICE-TAIL | 2026-12-07 |
-| open | Trigger gates | ActivationLimit on effect-granted/created triggers is not counted; cardless leaver watchers count per command only | ? | TRIGGER-GATES-3 | 2026-12-07 |
+| open | Trigger gates | ActivationLimit on Effect-created triggers (fromEffect) is not counted; cardless leaver watchers count per command only | ? | TRIGGER-GATES-3 | 2026-12-07 |
 | open | Trigger gates | OptionalDecider for another player's creature or other decider values (True, TriggeredPlayer) | ~6 | TRIGGER-GATES-3 | 2026-12-07 |
 | open | Trigger gates | ChangesZone CheckSVar cast-history gates | ~15 | TRIGGER-GATES-3 | 2026-12-07 |
 | open | Trigger gates | Attacks IsPresent with YourTeamCtrl selector (VALID-TAIL) | ~9 | TRIGGER-GATES-3 | 2026-12-07 |
 | open | Trigger gates | Exile TriggerZones for SpellCast and Attacks watchers | ? | TRIGGER-GATES-3 | 2026-12-07 |
 | open | Token AttachedTo | AttachedTo hosts that are Remembered, a Valid group or a Combined set; tapped, attacking, remembered or end-step attached tokens | ~15 | TOKEN-ATTACHED | 2026-12-07 |
-| open | Token AttachedTo | A second Role from the same player on one host: the token is left unattached for the player to settle by hand | ? | TOKEN-ATTACHED | 2026-12-07 |
+| done #530 | Token AttachedTo | A second Role from the same player on one host: the token is left unattached for the player to settle by hand | ? | TOKEN-ATTACHED | 2026-12-07 |
 | open | Token AttachedTo | CopyPermanent with AttachedTo (copy enters attached), doubled Roles, several token owners | ~6 | TOKEN-ATTACHED | 2026-12-07 |
-| open | ChangeZone DefinedPlayer | DefinedPlayer$ as TriggeredPlayer/TriggeredCardController (needs trigger scope in the support check) and ParentTarget | ~7 | CHANGEZONE-V5 | 2026-12-07 |
-| open | ChangeZone DefinedPlayer | DefinedPlayer$ with Chooser$ (another player's hand/graveyard picked by the caster), Imprint/RememberChanged for non-caster players | ? | CHANGEZONE-V5 | 2026-12-07 |
+| done #531/#578 | ChangeZone DefinedPlayer | DefinedPlayer$ as TriggeredPlayer/TriggeredCardController (needs trigger scope in the support check) and ParentTarget | ~7 | CHANGEZONE-V5 | 2026-12-07 |
+| open | ChangeZone DefinedPlayer | Imprint for non-caster DefinedPlayer$, and RememberChanged for non-caster DefinedPlayer$ outside Hand->Battlefield | ? | CHANGEZONE-V5 | 2026-12-07 |
 | open | GainControl | LoseControl$ UntilTheEndOfYourNextTurn / EndOfCombat / UntilSourceUnattached and static StaticCommandCheck durations | ~8 | GAINCONTROL-DURATION | 2026-12-07 |
 | open | GainControl | NewController$ naming Triggered* players, TargetedController, Player.withMostLife, NextPlayerToYourRight (only You, ParentTarget, TargetedPlayer, ChosenPlayer are read) | ~20 | GAINCONTROL-DURATION | 2026-12-07 |
-| open | GainControl | An until-source steal of a permanent already under another timed or until-source steal, or a timed steal of one already stolen until its source leaves | ? | GAINCONTROL-DURATION | 2026-12-07 |
+| open | GainControl | An until-source steal of a permanent already under a timed steal, or a timed steal of one already stolen until its source leaves | ? | GAINCONTROL-DURATION | 2026-12-07 |
 | open | GainControl | GainControl from a spell whose duration is tied to another permanent (no source permanent to follow) | ? | GAINCONTROL-DURATION | 2026-12-07 |
 | open | Valid selectors | Card.ThisTurnEnteredYourHand (entered the zone this turn, in its owner's hand) trigger-valid form stays manual | 1 | THIS-TURN-ENTERED | 2026-12-07 |
-| open | Combat | Continuous.CanBlockAmount (block an additional creature) not enforced | ~20 | COMBAT-STATICS | 2026-12-07 |
-| open | Combat | CombatDamageToughness (assign damage by toughness) not applied in damage plan | ~16 | COMBAT-STATICS | 2026-12-07 |
+| done #567 | Combat | Continuous.CanBlockAmount (block an additional creature) not enforced | ~20 | COMBAT-STATICS | 2026-12-07 |
+| done #612 | Combat | CombatDamageToughness (assign damage by toughness) not applied in damage plan | ~16 | COMBAT-STATICS | 2026-12-07 |
 | open | Combat | AssignCombatDamageAsUnblocked optional choice in damage step | ~13 | COMBAT-STATICS | 2026-12-07 |
 | open | Combat | IgnoreLandWalk, CantAttack/CantBlockBy residual shapes, CantAttack+CantBlock residual | ~45 | COMBAT-STATICS | 2026-12-07 |
 | open | Combat | HIDDEN must-be-blocked / all creatures able to block lure keywords from Pump | ~21 | COMBAT-STATICS | 2026-12-07 |
 | open | Combat | Fear/Intimidate/Skulk/Shadow/Horsemanship blocks are only flagged, not checked | ? | COMBAT-STATICS | 2026-12-07 |
-| open | Earthbend | animate land + counters + return-tapped delayed trigger (api:Earthbend) | 24 | API-SMALL-3 | 2026-12-07 |
-| open | AddPhase | extra combat/main phases (api:AddPhase) need turn-structure hooks | 13 | API-SMALL-3 | 2026-12-07 |
-| open | SkipPhase | skip a step or phase (api:SkipPhase) needs turn-structure hooks | 11 | API-SMALL-3 | 2026-12-07 |
-| open | Detain | until-your-next-turn can't attack/block/activate restriction (api:Detain); touches combat restrictions COMBAT-STATICS owns | 11 | API-SMALL-3 | 2026-12-07 |
+| done #562 | Earthbend | animate land + counters + return-tapped delayed trigger (api:Earthbend) | 24 | API-SMALL-3 | 2026-12-07 |
+| done #669 | AddPhase | extra combat/main phases (api:AddPhase) need turn-structure hooks | 13 | API-SMALL-3 | 2026-12-07 |
+| done dup L134 | SkipPhase | skip a step or phase (api:SkipPhase) needs turn-structure hooks | 11 | API-SMALL-3 | 2026-12-07 |
+| done #536 | Detain | until-your-next-turn can't attack/block/activate restriction (api:Detain); touches combat restrictions COMBAT-STATICS owns | 11 | API-SMALL-3 | 2026-12-07 |
 | open | ProtectionAll | ValidPlayers$ player protection and Gains$ TargetedCardColor; ChosenColor needs a ChooseColor on a spell | ~5 | API-SMALL-3 | 2026-12-07 |
-| open | Connive | ConniveNum$ X (connive N) | ~3 | API-SMALL-3 | 2026-12-07 |
+| done dup L339 | Connive | ConniveNum$ X (connive N) | ~3 | API-SMALL-3 | 2026-12-07 |
 | open | Rooms | Paying a locked door's mana cost to unlock it from the battlefield (sorcery-speed special action); only casting a half or switching the shown half unlocks a door | ? | TRIGGER-MODES-4 | 2026-12-07 |
 | open | Combat triggers | AttackersDeclaredOneTarget cards whose body needs an enchanted-player or attacked-target Defined/Valid shape the effect parsers do not read yet (e.g. Aura attached to a player) | ~20 | TRIGGER-MODES-4 | 2026-12-07 |
-| open | Amount expressions | Count$Devotion/DevotionDual/Chroma (needs mana-cost text in CardFacts, filled by server_rules_support) | ~17 | EXPR-AMOUNTS-4 | 2026-12-07 |
-| open | Amount expressions | $DifferentCardNames distinct names count (needs card name in CardFacts) | ~9 | EXPR-AMOUNTS-4 | 2026-12-07 |
-| open | Amount expressions | TargetedPlayer$LifeTotal/LifeLostThisTurn/DamageThisTurn/CardsDiscardedThisTurn and PlayerCountPropertyYou$ (no per-player stats in BoardView) | ~40 | EXPR-AMOUNTS-4 | 2026-12-07 |
-| open | Amount expressions | TriggerCount$Amount/TriggerRemembered/TriggeredTarget/ReplaceCount/ChosenNumber/Intensity/Imprinted/Enchanted$ (no event or chosen-value state carried to resolve) | ~120 | EXPR-AMOUNTS-4 | 2026-12-07 |
-| open | Animate | Animate RemoveAllAbilities (Humble, Dance of the Skywise, ...): the server has no ability-stripping layer | ~16 | CONT-GRANTS-4 | 2026-12-07 |
-| open | Animate | Animate Abilities$/staticAbilities$/Replacements$ grants (Banishing Knack, Dragonrage, ...): no timed per-object grant of activated abilities | ~28 | CONT-GRANTS-4 | 2026-12-07 |
+| done #539/#565 | Amount expressions | Count$Devotion/DevotionDual/Chroma (needs mana-cost text in CardFacts, filled by server_rules_support) | ~17 | EXPR-AMOUNTS-4 | 2026-12-07 |
+| done #539 | Amount expressions | $DifferentCardNames distinct names count (needs card name in CardFacts) | ~9 | EXPR-AMOUNTS-4 | 2026-12-07 |
+| open | Amount expressions | TargetedPlayer$DamageThisTurn/CardsDiscardedThisTurn and remaining PlayerCountPropertyYou$ counts | ~40 | EXPR-AMOUNTS-4 | 2026-12-07 |
+| open | Amount expressions | TriggerCount$TriggerRemembered/TriggeredTarget/ReplaceCount/ChosenNumber/Intensity/Imprinted (and TriggerCount$Amount on DiscardedAll/MilledAll/CounterRemovedOnce/CounterAddedAll) | ~120 | EXPR-AMOUNTS-4 | 2026-12-07 |
+| done dup L272 | Animate | Animate RemoveAllAbilities (Humble, Dance of the Skywise, ...): the server has no ability-stripping layer | ~16 | CONT-GRANTS-4 | 2026-12-07 |
+| done #533 dup L341/L345 | Animate | Animate Abilities$/staticAbilities$/Replacements$ grants (Banishing Knack, Dragonrage, ...): no timed per-object grant of activated abilities | ~28 | CONT-GRANTS-4 | 2026-12-07 |
 | open | Continuous | Static AddTrigger/AddStaticAbility/AddType and RemoveLandTypes/AddAllCreatureTypes on statics (Aether Syphon, Alpine Moon, ...): not started | ~80 | CONT-GRANTS-4 | 2026-12-07 |
-| open | Replacements | Untap lines with IsPresent/CheckSVar/ChosenType/attackedLastTurn conditions (Alirios, Winter's Rest, An-Zerrin Ruins, Goblin Rock Sled, Tsabo's Web); needs conditions in the untap-step hold (effect_support.cpp, CHANGEZONE-V6 file) | ~10 | REPLACE-MOVED-2 | 2026-12-07 |
-| open | Replacements | DamageDone prevent-then-remove-counter / counters-instead lines (Phantom creatures, Phytohydra, Lichenthrope), source-colour prevent lines (Spheres, GreenSource) and prevent-all-but-N / half: need a damage side-effect hook in server_combat and effect_support plus Card.<Color>Source in valid_selector | ~30 | REPLACE-MOVED-2 | 2026-12-07 |
+| open | Replacements | Untap lines with CheckSVar/attackedLastTurn conditions (Goblin Rock Sled, Tsabo's Web) | ~10 | REPLACE-MOVED-2 | 2026-12-07 |
+| open | Replacements | DamageDone prevent-then-remove-counter / counters-instead lines (Phantom creatures, Phytohydra, Lichenthrope) and prevent-all-but-N / half | ~30 | REPLACE-MOVED-2 | 2026-12-07 |
 | open | Replacements | Enters-tapped lines with ValidCause/Origin (Fetching Garden, Uphill Battle), EnchantedPlayerCtrl (Radiant Restraints) and enters-tapped-with-stun-counters (Baloth Prime, Sleep-Cursed Faerie) | ~5 | REPLACE-MOVED-2 | 2026-12-07 |
-| open | Pump amounts | Pump NumAtt/NumDef counted from a count term (blockingTriggeredAttacker, Devotion, graveyard-named, Bargained, IfCastInOwnMainPhase, etc.): needs count_expr.cpp terms | ~37 exact-2 | W10-COUPLED-PUMP-AND-SUPPORT | 2026-12-07 |
+| open | Pump amounts | Pump NumAtt/NumDef counted from a count term (blockingTriggeredAttacker, Bargained, IfCastInOwnMainPhase, etc.): needs count_expr.cpp terms | ~37 exact-2 | W10-COUPLED-PUMP-AND-SUPPORT | 2026-12-07 |
 | open | PutCounter Support | Support$ X (non-numeric count: Blitzball Stadium, The Crowd Goes Wild) needs a variable TargetMax | 2 | W10-COUPLED-PUMP-AND-SUPPORT | 2026-12-07 |
-| open | Branch | BranchConditionSVar count terms not in count_expr: TriggeredAttacker, AltCost, Monarch, StartingPlayer, CastTotalManaSpent Treasure, DungeonsCompleted, ManaColorsPaid, PlayerCountOpponents/PropertyYou, ValidCommand, DifferentCardNames, greatestPower, Foretold, Intensity, Targeted CardCounters | ~30 | BRANCH-SUBABILITY | 2026-12-07 |
+| open | Branch | BranchConditionSVar count terms not in count_expr: AltCost, StartingPlayer, CastTotalManaSpent Treasure, DungeonsCompleted, ManaColorsPaid, remaining PlayerCountPropertyYou, ValidCommand, Foretold, Intensity, Targeted CardCounters | ~30 | BRANCH-SUBABILITY | 2026-12-07 |
 | open | Mana ability SubAbility | AB$ Mana with a SubAbility$ rider other than self-damage/simple riders: Effect (doesn't-untap, 15 faces), DelayedTrigger (4), EndOfTurn (2), ChooseColor, LoseLife, Pump, GainControl, RemoveFromMatch | ~26 | BRANCH-SUBABILITY | 2026-12-07 |
 | open | Branch | Branch sides after an earlier effect link (branch:after-*) and Branch.ValidTgts (own target) stay manual | ~25 | BRANCH-SUBABILITY | 2026-12-07 |
-| open | Aura | Aura resolved with no arrow drawn is attached by hand; Enchant-player Curses and multi/unreadable Enchant restrictions stay manual | ? | W10-AURA-ATTACH | 2026-12-07 |
-| open | Mana | PersistentMana and RestrictValid on Mana (Klauth, Radha, Tanuki, Tundra Fumarole) | ~6 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
+| open | Aura | Aura resolved with no arrow drawn is attached by hand; multi/unreadable Enchant restrictions stay manual | ? | W10-AURA-ATTACH | 2026-12-07 |
+| done #648/#704 | Mana | PersistentMana and RestrictValid on Mana (Klauth, Radha, Tanuki, Tundra Fumarole) | ~6 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
 | open | Mana | Count$Devotion.Chosen mana amount (Nykthos, Nyx Lotus; needs CardFacts mana cost) | 2 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
-| open | Mana | Mana amounts from TriggerObjectsAttackers$Amount, TriggeredAttacker$CardPower, CastTotalManaSpent, RememberCounteredCMC delayed mana (Fangorn, Mana Drain family) | ~8 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
-| open | Mana | Mana amounts needing namedX / sharesCreatureTypeWith TriggeredCard selectors (Rite of Flame, Mana Echoes) | 2 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
-| open | Turn structure | AddPhase (extra combat/main phases) and SkipPhase stay manual: need a turn-phase script queue in Server_Game | ~24 | API-SMALL-4 | 2026-12-07 |
+| open | Mana | Mana amounts from CastTotalManaSpent <Type> and RememberCounteredCMC delayed mana (Mana Drain family) | ~8 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
+| open | Mana | Mana amounts needing sharesCreatureTypeWith TriggeredCard selectors (Mana Echoes) | 2 | W10-STAPLES-MANA-AMOUNT | 2026-12-07 |
+| done #669 dup L134 | Turn structure | AddPhase (extra combat/main phases) and SkipPhase stay manual: need a turn-phase script queue in Server_Game | ~24 | API-SMALL-4 | 2026-12-07 |
 | open | Connive | Connive N (ConniveNum$ X) stays manual: multi-step draw/discard prompts | ~3 | API-SMALL-4 | 2026-12-07 |
-| open | Earthbend | Earthbend keyword stays manual: needs animate land plus return-on-death delayed trigger from the keyword | ~24 | API-SMALL-4 | 2026-12-07 |
+| done #562 | Earthbend | Earthbend keyword stays manual: needs animate land plus return-on-death delayed trigger from the keyword | ~24 | API-SMALL-4 | 2026-12-07 |
 | open | Animate grants | Animate staticAbilities$ / Replacements$ grants | ~16 | CONT-GRANTS-5 | 2026-12-07 |
-| open | Animate grants | Animate RemoveAllAbilities$ (needs a lose-abilities layer) | ~16 | CONT-GRANTS-5 | 2026-12-07 |
+| done dup L272 | Animate grants | Animate RemoveAllAbilities$ (needs a lose-abilities layer) | ~16 | CONT-GRANTS-5 | 2026-12-07 |
 | open | Continuous static grants | AddType/RemoveLandTypes/AddAllCreatureTypes statics (TypeGrant lives in mana_ability.cpp, owned by W10-STAPLES-MANA-AMOUNT) and AddStaticAbility | ~45 | CONT-GRANTS-5 | 2026-12-07 |
-| open | Continuous static grants | AddTrigger grants whose own trigger line is manual (no change to the grant path) | ~25 | CONT-GRANTS-5 | 2026-12-07 |
+| done dup L428 | Continuous static grants | AddTrigger grants whose own trigger line is manual (no change to the grant path) | ~25 | CONT-GRANTS-5 | 2026-12-07 |
 | open | Animate grants | Animate Abilities$ with mana abilities, activation limits or zones, or an unpayable cost | ? | CONT-GRANTS-5 | 2026-12-07 |
-| open | Token | RememberTokens chains that Pump/DestroyAll/AtEOT on the remembered tokens (Mardu Charm, Martial Coup, White Sun's Twilight, Elemental Appeal) | ~6 | TOKEN-TAIL | 2026-12-07 |
-| open | Token | Attach after RememberTokens with Optional/Choices/Condition (Ajani's Chosen, Nahiri) and optional-pay Token (Dwarven Hammer) | ~4 | TOKEN-TAIL | 2026-12-07 |
-| open | Token | CopyPermanent with AttachedTo (Arna Kennerud Skycaptain, Domesticated Mammoth, Peacekeeper Avatar) | ~3 | TOKEN-TAIL | 2026-12-07 |
+| open | Token | RememberTokens chains that AtEOT on the remembered tokens (Elemental Appeal) | ~6 | TOKEN-TAIL | 2026-12-07 |
+| open | Token | Attach after RememberTokens with Choices$ or ConditionDefined$ Remembered, and optional-pay Token (Dwarven Hammer) | ~4 | TOKEN-TAIL | 2026-12-07 |
+| done dup L296 | Token | CopyPermanent with AttachedTo (Arna Kennerud Skycaptain, Domesticated Mammoth, Peacekeeper Avatar) | ~3 | TOKEN-TAIL | 2026-12-07 |
 | open | Webatrice badges | Ring-bearer permanent not badged (ringBearer not in ServerInfo_Card; needs proto field) | ? | webatrice #245 | 2026-12-07 |
 | open | Triggers | trigger:AbilityCast mode (ability activation triggers) | 28 | TRIGGER-MODES-5 | 2026-12-07 |
-| open | Triggers | trigger:Exploited mode | 23 | TRIGGER-MODES-5 | 2026-12-07 |
+| done #706 | Triggers | trigger:Exploited mode | 23 | TRIGGER-MODES-5 | 2026-12-07 |
 | open | Triggers | trigger:RolledDie mode | 11 | TRIGGER-MODES-5 | 2026-12-07 |
 | open | Triggers | trigger:DiscardedAll mode | 11 | TRIGGER-MODES-5 | 2026-12-07 |
-| open | Triggers | ValidCard Creature.DamagedBy trigger-valid | 14 | TRIGGER-MODES-5 | 2026-12-07 |
-| open | Triggers | trigger:Always state triggers | 41 | TRIGGER-MODES-5 | 2026-12-07 |
-| open | Triggers | CounterAdded ValidSource$, CounterType lists/Any; Transformed ResolvedLimit$ | ? | TRIGGER-MODES-5 | 2026-12-07 |
+| done #572 | Triggers | ValidCard Creature.DamagedBy trigger-valid | 14 | TRIGGER-MODES-5 | 2026-12-07 |
+| done dup L383 | Triggers | trigger:Always state triggers | 41 | TRIGGER-MODES-5 | 2026-12-07 |
+| open | Triggers | CounterAdded ValidSource$, CounterType lists/Any | ? | TRIGGER-MODES-5 | 2026-12-07 |
 | open | Selectors | inZoneBattlefield selector property | ? | TRIGGER-MODES-5 | 2026-12-07 |
-| open | ChangeZone | ChangeZone TargetsWithDefinedController ParentTarget and DefinedPlayer ParentTarget (Krosan Reclamation) | 32 | CHANGEZONE-V6 | 2026-12-07 |
-| open | ChangeZone | ChangeZone Phase-trigger TriggeredPlayer DefinedPlayer (Braids) | ? | CHANGEZONE-V6 | 2026-12-07 |
+| open | ChangeZone | ChangeZone TargetsWithDefinedController ParentTarget (Krosan Reclamation) | 32 | CHANGEZONE-V6 | 2026-12-07 |
+| done #596 | ChangeZone | ChangeZone Phase-trigger TriggeredPlayer DefinedPlayer (Braids) | ? | CHANGEZONE-V6 | 2026-12-07 |
 | open | ChangeZone | ChangeZone WithCounters | ? | CHANGEZONE-V6 | 2026-12-07 |
 | open | ChangeZone | ChangeZone AttachedTo | ? | CHANGEZONE-V6 | 2026-12-07 |
 | open | ChangeZone | ChangeZone GainControl (waits for #517) | ? | CHANGEZONE-V6 | 2026-12-07 |
@@ -366,17 +366,17 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Connive | discard choice is made before the draw ("The card you draw" is blind); should use the PROMPT-AFTER revealsDraw path that Draw->Discard uses, which handlers can't reach yet | ~34 | #523 | 2026-12-07 |
 | open | Triggers | Transformed on transforming tokens and copies of DFCs (noteTransformed skips them) | ? | #534 | 2026-12-07 |
 | open | Triggers | CounterAdded PlayerTurn$, counters on players, >50 counters in one change | ? | #534 | 2026-12-07 |
-| open | Copy | CopyPermanent TriggeredCardLKICopy when the card last seen was a token, copy, face down or other face; NonLegendary/AddTypes token exceptions (Miirym, Vaultborn Tyrant) | ? | w10-copy-lki-triggered | 2026-12-07 |
+| open | Copy | CopyPermanent TriggeredCardLKICopy when the card last seen was a token, copy, face down or other face | ? | w10-copy-lki-triggered | 2026-12-07 |
 | open | ChangeZone | OriginAlternative$ with AttachedTo/DifferentNames/DestinationAlternative/targets | ? | w10-changezone-origin-alt | 2026-12-07 |
 | open | Statics | Metallic Mimic-style ETBReplacement:Other (other creatures of the chosen type enter with a counter) | ? | w10-chosentype-cantchangelife | 2026-12-07 |
 | open | Statics | CantGainLife with ValidPlayer Player.IsRemembered / EnchantedBy | 3 | w10-chosentype-cantchangelife | 2026-12-07 |
-| open | Count expressions | Pump amounts from blockingTriggeredAttacker, TriggeredAttacker/Blocker power, ChosenNumber, TopOfLibraryCMC, CardsDiscardedThisTurn | ? | w10-pump-count-terms | 2026-12-07 |
-| open | Copy | NonLegendary token copies still read as Legendary to selectors/factsOf (legend rule is handled); needs server_rules_support after #551 | ? | w10-copy-exceptions-common | 2026-12-07 |
-| open | ChangeZone | ExiledWith record is only made by ChangeZone moves from the source's triggers/abilities; cost exiles (BeholdExile), ChangeZoneAll and spell exiles are not recorded, and the return is refused | ? | w10-changezone-exiledwith | 2026-12-07 |
-| open | Mill | redirect to hand/library, or RememberMilled while redirected | ? | w10-mill-redirect-undo | 2026-12-08 |
+| open | Count expressions | Pump amounts from blockingTriggeredAttacker, TriggeredBlocker power, ChosenNumber, TopOfLibraryCMC, CardsDiscardedThisTurn | ? | w10-pump-count-terms | 2026-12-07 |
+| done #552 | Copy | NonLegendary token copies still read as Legendary to selectors/factsOf (legend rule is handled); needs server_rules_support after #551 | ? | w10-copy-exceptions-common | 2026-12-07 |
+| done #583 dup L377 | ChangeZone | ExiledWith record is only made by ChangeZone moves from the source's triggers/abilities; cost exiles (BeholdExile), ChangeZoneAll and spell exiles are not recorded, and the return is refused | ? | w10-changezone-exiledwith | 2026-12-07 |
+| done #559 dup L378 | Mill | redirect to hand/library, or RememberMilled while redirected | ? | w10-mill-redirect-undo | 2026-12-08 |
 | open | Costs | BeholdExile: exiled card is not recorded as ExiledWith, so the leaves-the-battlefield return is by hand | 5 | w10-beholdexile-cost | 2026-12-08 |
 | open | Mill | library-top redirect; RememberMilled + exile redirect before a graveyard fetch; Shuffle/Reveal redirect bodies | ? | w10-mill-redirect-remember | 2026-12-08 |
-| open | Damage amounts | DividedAsYouChoose$ X and DealDamage Defined$ TriggeredPlayer / TriggeredPlayer-based and other trigger-object amounts stay manual | ? | w11-expr-deal-damage | 2026-12-08 |
+| open | Damage amounts | DividedAsYouChoose$ X and other trigger-object DealDamage amounts stay manual | ? | w11-expr-deal-damage | 2026-12-08 |
 | open | PeekAndReveal | RevealValid$ Card.sharesCreatureTypeWith (Kinship), ImprintRevealed$ | 12 | w11-reveal-dig | 2026-12-08 |
 | open | DigMultiple | api:DigMultiple needs a rules check and resolve arm | 12 | w11-reveal-dig | 2026-12-08 |
 | open | Effects | api:Empower (Jace planeswalker token with loyalty abilities) | 10 | w11-api-permcreature | 2026-12-08 |
@@ -384,49 +384,49 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Discard | Optional$ True on a controller-chosen discard | ~5 | PR #566 | 2026-12-08 |
 | open | Combat | CanBlockAmount$ X, command-zone grants and Pump CanBlockAmount/CanBlockAny are not applied | ? | w11-canblockamount | 2026-12-08 |
 | open | Untap | UntapType with UntapExactly, computed Amount (X), or Defined TriggeredPlayer picks | ? | w11-untap-params | 2026-12-08 |
-| open | ChooseCard | choose from hand: follow-ups unsupported (perpetual Pump/Animate on hand cards, ChangeZone Origin Hand Defined ChosenCard); parser/prompt side parked on local branch of w11-choosecard-hand | ? | w11-choosecard-hand | 2026-12-08 |
+| done dup L388 | ChooseCard | choose from hand: follow-ups unsupported (perpetual Pump/Animate on hand cards, ChangeZone Origin Hand Defined ChosenCard); parser/prompt side parked on local branch of w11-choosecard-hand | ? | w11-choosecard-hand | 2026-12-08 |
 | open | ChooseCard | choose a card from your hand: follow-ups (Pump PumpZone/Duration, Defined$ ChosenCard from Hand, Perpetual) unsupported, so reading ChoiceZone$ Hand alone adds 0 faces/abilities | ~11 | w11-choosecard-hand | 2026-12-08 |
 | open | SetState | count gate after non-token effects (needs execute-time re-read) | ? | w12-branch-removeall | 2026-12-08 |
 | open | Combat | Effect statics: AssignNoCombatDamage, Creature.RememberedPlayerCtrl, MustAttack a remembered/chosen player | ~50 | w11-static-combat | 2026-12-08 |
 | open | Triggers | trigger:Mutates: server has no mutate (merged permanents), so no event to fire it | 32 | w12-trigger-mutate | 2026-12-08 |
 | open | Triggers | ChangesZone Static$ True with a non-Cleanup chain (as-enters choices, remember/forget bookkeeping) stays manual | ? | w12-trigger-mutate | 2026-12-08 |
-| open | Turn structure | SkipPhase, Charm CanRepeatModes, prompts after a sacrifice (waiting on open PRs) | ? | w14-skipphase-goad-charm | 2026-12-08 |
-| open | Statics | MayPlayLimit, static OptionalCost, extra Panharmonicon modes/conditions | ~130 | w14-optcost-panharmonicon | 2026-12-08 |
+| open | Turn structure | SkipPhase, prompts after a sacrifice (waiting on open PRs) | ? | w14-skipphase-goad-charm | 2026-12-08 |
+| open | Statics | MayPlayLimit > 1, static OptionalCost, extra Panharmonicon modes/conditions | ~130 | w14-optcost-panharmonicon | 2026-12-08 |
 | open | Triggers | ImmediateTrigger chains that read RememberObjects$ (needs script_support + carried-object record) | ~50 | w13-remembered-ateot | 2026-12-08 |
 | open | Play/ChooseCard | Effect RememberObjects ChosenCard; another player choosing; Play from stored card with nothing remembered in the resolve | ? | w14-play-exile | 2026-12-08 |
 | open | ChangeZone | Chooser$ Opponent/ChosenPlayer, DefinedPlayer$ Remembered, searching a target player's library, Hand,Graveyard origins | ? | w13-chooser | 2026-12-08 |
-| open | Combat | CombatDamageToughness static not enforced (needs server_combat damage amount, held by #567) | ~20 | w12-combat-reducecost | 2026-12-08 |
-| open | Replacement | Effect prevention lines reading remembered/chosen/EffectSource; computed or half DamageDone amounts | ? | w13-prevent-repl | 2026-12-08 |
+| done #612 | Combat | CombatDamageToughness static not enforced (needs server_combat damage amount, held by #567) | ~20 | w12-combat-reducecost | 2026-12-08 |
+| open | Replacement | Effect prevention lines reading chosen/EffectSource; computed or half DamageDone amounts | ? | w13-prevent-repl | 2026-12-08 |
 | open | ChangeZoneAll | library destination without Shuffle$ (LibraryPosition$ order), or Shuffle$ followed by a library-reading link; defined:ChangeZone.Parent | ? | w11-changezoneall-shuffle | 2026-12-08 |
-| open | PutCounter | PowerUp$/Exhaust$ once-per-object activation limit (and PowerUp cost reduction) | ~30 | w12-putcounter-params | 2026-12-08 |
+| open | PutCounter | PowerUp$ once-per-object activation limit (and PowerUp cost reduction) | ~30 | w12-putcounter-params | 2026-12-08 |
 | open | Draw | RememberDrawn chains whose later links read the drawn cards' zone or pick among them (discard, reveal, Defined Remembered), or that follow another effect | ~28 | w14-draw-params | 2026-12-08 |
-| open | Cost statics | ReduceCost Amount$ X: remaining counts need count_expr/valid_selector nodes plus pricing-board data (exile, hand cards, commander casts, starting player, attack/damage history, chosen number, speed, modified, attackingYou) | ~35 | w12-reducecost-x | 2026-12-08 |
+| open | Cost statics | ReduceCost Amount$ X: remaining counts need count_expr/valid_selector nodes plus pricing-board data (starting player, attack/damage history, chosen number, speed, attackingYou) | ~35 | w12-reducecost-x | 2026-12-08 |
 | open | Combat | CantAttack(,CantBlock): attackedLastTurn, ExtraTurn, attackedBySourceThisTurn, max speed/blessing/damage-to-opps/lowest-hand SVars, soulbond, chosen direction, castSpellThisTurn selectors | ~8 | w12-cantattack | 2026-12-08 |
 | open | Dice | RollDice Amount$2 / difference, RememberSVarAmount after a roll, as-enters rolls | ~20 | w15-rolldice-resultsvar | 2026-12-08 |
 | open | Triggers | TriggerObjectsAttackers$ GreatestCardPower / Valid reads | ? | cmd-choco-dignum | 2026-12-08 |
 | open | Damage triggers | DamageAmount$ on DamageDoneOnce/DamageDealtOnce; DealDamage Defined$ TriggeredTargetController; emblems | ? | cmd-ghyrson-damage | 2026-12-08 |
-| open | Activated abilities | Exhaust$ True mana abilities (mana path has no once-per-object tracking); APIs with their own param allow-lists also stay manual | ? | cmd-loot-exhaust | 2026-12-08 |
+| open | Activated abilities | Exhaust$ True on APIs with their own param allow-lists stays manual | ? | cmd-loot-exhaust | 2026-12-08 |
 | open | Costs | ReduceCost/RaiseCost amounts: starting player, targeted-object counts, attacked/discarded this turn, library or ExiledWithSource counts | ~13 sole | reducecost-computed | 2026-12-08 |
-| open | MayPlay statics | Affinity (and other grants) on the spell cast via a limited permission, Card.CastSa Spell.MayPlaySource (Chiss-Goria stays manual); MayPlayLimit on a card's own static (once each turn) | ~52 | cmd-chiss-mayplay | 2026-12-08 |
-| open | Replacement | DamageDone Plus.Y/Plus.Result amounts; NonCombatDamageThisTurn activation (Temple of Power) | 5 | cmd-ojer-dmgplus | 2026-12-08 |
-| open | Station | Station$ N threshold statics with AddStaticAbility$ (granted statics never run) | ~6 | cmd-hearthhull-station | 2026-12-08 |
+| open | MayPlay statics | Non-Affinity grants on a spell cast via a limited play permission; MayPlayLimit > 1 on a card's own static | ~52 | cmd-chiss-mayplay | 2026-12-08 |
+| open | Replacement | DamageDone Plus.Y/Plus.Result amounts | 5 | cmd-ojer-dmgplus | 2026-12-08 |
+| done #619 | Station | Station$ N threshold statics with AddStaticAbility$ (granted statics never run) | ~6 | cmd-hearthhull-station | 2026-12-08 |
 | open | Station | Exploration Broodship 8+ granted MayPlay static | 1 | station-addstatic | 2026-12-08 |
 | open | ChangeZone | DefinedPlayer$ other players + RememberChanged$ outside hand->battlefield | ? | cmd-kynaios-definedplayer | 2026-12-08 |
-| open | Play | Cast another player's card (Dig of damaged player's library then Play; needs cross-controller move to stack and owner's graveyard) | ? | cmd-kotis-play | 2026-12-08 |
+| done #625 | Play | Cast another player's card (Dig of damaged player's library then Play; needs cross-controller move to stack and owner's graveyard) | ? | cmd-kotis-play | 2026-12-08 |
 | open | Turn history | Count$NonCombatDamageThisTurn: damage victim other than Any; damage from a source gone before its trigger resolves, from face-down sources or to planeswalkers is not counted | ? | cmd-ojer-setstate | 2026-12-08 |
 | open | Play | stolen spell countered by non-targeted Counter handlers or moved by hand stays in holder's zones | ? | cmd-kotis-rest | 2026-12-08 |
 | open | DigUntil | targeted/trigger-named player, Amount>1, GainControl | ? | digunit-players | 2026-12-08 |
 | open | Copy | CopyPermanent Controller$ remembered/chosen players, TargetedController, NonTargetedController, ParentTarget | ~16 | #630 | 2026-12-08 |
 | open | Token/Investigate | Count$Emerged, PlayerCountPropertyYou attack-tracking, Count$CastTotalManaSpent <Type>, TriggerObjectsAttackers$Valid<sel> amount exprs (need new BoardView/server state tracking) | ~10 | token-amount-expr | 2026-12-09 |
-| open | MayPlay | MayPlayLimit on a permanent's own continuous static (vs an Effect's stored grant) — limit can't be tracked/spent across live-derived statics yet (Maralen, Fae Ascendant) | ~3 | cmd-maralen-mayplay | 2026-12-09 |
+| done #670 | MayPlay | MayPlayLimit on a permanent's own continuous static (vs an Effect's stored grant) — limit can't be tracked/spent across live-derived statics yet (Maralen, Fae Ascendant) | ~3 | cmd-maralen-mayplay | 2026-12-09 |
 | open | Clash | RememberClasher$ True (clash with every opponent) and more than one WinSubAbility$/OtherwiseSubAbility$ shape still stay manual; Clash's Won/amount info is not remembered for later reads | ~4 | cmd-marvo-clash | 2026-12-09 |
 | open | Attach/Curse | a Curse that moves to a new player (TargetChanged/re-enchant) or an Attach ability shaped beyond a plain single player target (Object$/Defined$/Choices$/Move$) stays manual | ~50 cards | aura-curse-attach | 2026-12-09 |
-| open | AddPhase | ExtraPhaseDelayedTrigger$ (Bumi, Unleashed's until-end-of-turn follow-up) stays manual | ? | api-add-phase | 2026-12-09 |
+| open | AddPhase | Non-BeginCombat and stack-using ExtraPhaseDelayedTrigger$ stays manual | ? | api-add-phase | 2026-12-09 |
 | open | Expr | Count$ChosenNumber needs ChooseNumber support | 63 | expr-card-trigger-counts | 2026-12-09 |
-| open | AddPhase | Effect Duration UntilEndOfCombat (Bumi, Last Night Together); stack-using ExtraPhaseDelayedTrigger (Moraug, World at War) | 4 | cmd-bumi-extra-combat | 2026-12-09 |
-| open | RepeatEach | Breach the Multiverse shape: ImprintChosen from a spell + ChangeZone Defined Imprinted GainControl; per-player ChooseCard from hand/exile, ChooseEach, ControlledByPlayer | ? | repeat-choosecard-choices | 2026-12-09 |
+| open | AddPhase | stack-using ExtraPhaseDelayedTrigger (Moraug, World at War) | 4 | cmd-bumi-extra-combat | 2026-12-09 |
+| open | RepeatEach | Breach the Multiverse shape: ImprintChosen from a spell + ChangeZone Defined Imprinted GainControl; per-player ChooseCard from hand/exile | ? | repeat-choosecard-choices | 2026-12-09 |
 | open | Static grants | AddTrigger grants needing Paired/ChosenMode selectors, MaxSpeed, or unsupported trigger bodies | 104 | static-addtrigger-grant | 2026-12-09 |
-| open | ChangeZone | FaceDownSetType$, targeted/hand/exile face-down moves, Magar noted-name chain | 9 | cmd-magar-yarus-facedown | 2026-12-09 |
+| open | ChangeZone | Hand/exile face-down ChangeZone moves; Magar AddReplacementEffect$ exile-instead (tracked on L459) | 9 | cmd-magar-yarus-facedown | 2026-12-09 |
 | open | Continuous, Layers, Durations & Grants | DB$ Effect replacement-only links with unsupported replacement shapes; Effect with only Abilities$ (emblem abilities) | ~420 links | effectstatic-multi | 2026-12-09 |
 | open | Combat | static:combat: remembered/chosen player (RememberedPlayerCtrl, Target$ Player.IsRemembered, MustAttack$ ChosenPlayer/RememberedPlayer); needs effect_static to store players | ~30 | w15-static-combat | 2026-12-09 |
 | open | Targets | valid:Player left: ChangeZone/Effect/PutCounter player targets, Continuous Affected$ Player, GainControl AllValid$ by targeted player and Player.!CardOwner | ~115 | w15-playerspec-valid | 2026-12-09 |
@@ -435,26 +435,26 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Triggers | Phase ValidPlayer$ You.descended / Player.IsRemembered / Chosen / CardOwner / controlsCard; Phase$ Untap, Cleanup, Declare Attackers, Upkeep-> | ~50 | w15-phase-trigger-validplayer | 2026-12-10 |
 | open | Replacements | Untap counter-removal/attackedLastTurn/CheckSVar/no-step forms; prevent ChosenCard/EffectSource/withFirst Strike/RelativeToSource | ? | w15-repl-untap-prevent | 2026-12-10 |
 | open | Remembered | Defined$ Remembered still manual for CopyPermanent/SacrificeAll/Draw/Clone; PutCounter on a card searched in the same resolve; cross-resolve remembered | ? | w15-defined-remembered | 2026-12-10 |
-| open | Replacements | enters tapped with stun counters (stun untap rule CR 122.1d not applied) | 2 | w15-replacement-untap-moved | 2026-12-10 |
+| done dup L327 | Replacements | enters tapped with stun counters (stun untap rule CR 122.1d not applied) | 2 | w15-replacement-untap-moved | 2026-12-10 |
 | open | Targets | player qualifiers needing game history (LostLifeThisTurn, !CardOwner, OpponentOf TriggeredPlayer+..., controlsX); targets:many on Animate/Counter/Draw/Mill | ~60 | w15-targets-playerspec | 2026-12-10 |
 | open | Effects | Effect replacement lines: ReplaceWith prevention, remembered Moved/Untap | ~160 | w15-effectstatic-multi-repl | 2026-12-10 |
-| open | Phase triggers | intervening-if reading attacked/dealt-damage-this-turn, graveyard order, ControlledBy TriggeredPlayer selectors, last-turn/discard/counter history | ~55 | w15-phase-trigger-gates | 2026-12-10 |
+| open | Phase triggers | intervening-if reading attacked/dealt-damage-this-turn, graveyard order, last-turn/discard/counter history | ~55 | w15-phase-trigger-gates | 2026-12-10 |
 | open | Continuous statics | Condition$ MaxSpeed/Blessing/EnduringStory: server tracks no speed, city's blessing or enduring story | ~53 | w15-continuous-condition | 2026-12-10 |
 | open | Zone moves | GainControl$ ChosenPlayer/remembered players, GainControl on Exile/Library picks and targets; non-GainControl 'from a graveyard' picks only search your own | ? | w15-changezone-definedplayer | 2026-12-10 |
 | open | Pump | Duration Perpetual/UntilYourNextUpkeep; PumpZone off the battlefield | ~100 | w15-pump-duration-zone | 2026-12-10 |
 | open | Mana | Unspent mana (persistent included) is never emptied by the server; players empty pools by hand, also at end of turn | ? | w15-persistent-mana | 2026-12-10 |
-| open | Phase gates | this-turn trackers: counters added, discards, tokens created, life lost last turn | ~15 | w15-phase-checksvar | 2026-12-10 |
+| done dup L453 | Phase gates | this-turn trackers: counters added, discards, tokens created, life lost last turn | ~15 | w15-phase-checksvar | 2026-12-10 |
 | open | Triggers | Exploit: granted Exploit (AddKeyword/Henry Wu), TriggeredExploited$ amounts, Card.exploited | ? | w15-trigger-exploited | 2026-12-10 |
-| open | 06. Zone-Move | Face-down move with granted trigger/replacement StaticEffect, Animate RememberObjects, Play a copy of the noted card | 1 | w15-magar-facedown | 2026-12-10 |
+| done #714/#724 dup L459 | 06. Zone-Move | Face-down move with granted trigger/replacement StaticEffect, Animate RememberObjects, Play a copy of the noted card | 1 | w15-magar-facedown | 2026-12-10 |
 | open | DealDamage | DamageSource$ TriggeredSource, Remembered, Valid, Imprinted, ChosenCard, Spawner | ? | w15-damage-source | 2026-12-10 |
 | open | Counts | PlayerCountPropertyYou discard/attacked-player/damage counts need server trackers | ~50 | w15-count-player-values | 2026-12-10 |
 | open | Continuous/Durations | MayPlay permission with Duration UntilHostLeavesPlayOrEOT | ? | w15-duration-host-leaves-eot | 2026-12-10 |
 | open | Control | GainControlVariant ChangeController$ Random / ChooseFromPlayerToTheirRight / ChooseNextPlayerInChosenDirection | 3 | w15-gain-control-variant | 2026-12-10 |
-| open | Phase triggers | CheckSVar counts unread by count_expr: counters added/discarded/damage this turn, life lost last turn, etc. | 23 | w16-phase-checksvar | 2026-12-10 |
+| open | Phase triggers | CheckSVar counts unread by count_expr: counters added/discarded/damage/tokens created this turn, life lost last turn, etc. | 23 | w16-phase-checksvar | 2026-12-10 |
 | open | Expressions | Token amounts still manual: DamageDoneOnce totals (script_support/server), subtype/tokenCreated selectors (valid_selector), commander casts, counters-added, opponents-attacked, attacker-list counts | 34 | w16-token-amount-expr | 2026-12-10 |
-| open | Continuous/StaticEffect | ChangeZone StaticEffect$ AddReplacementEffect/AddStaticAbility/RemoveAllAbilities, remembered-card triggers (Magar noted name + Play copy), Hidden/Chosen/Imprinted moves | ~13 | w16-magar-static-remember | 2026-12-10 |
+| open | Continuous/StaticEffect | ChangeZone StaticEffect$ AddReplacementEffect/AddStaticAbility/RemoveAllAbilities, Hidden/Chosen/Imprinted moves | ~13 | w16-magar-static-remember | 2026-12-10 |
 | open | Replacements | Prevent-and-make-tokens: non-combat damage, one-shot 'next time' form with SubAbility (Ria Ivor) | 1 | w16-prevent-token | 2026-12-10 |
 | open | Tokens | RememberTokens read by Effect/DelayedTrigger/AlterAttribute/PutCounterAll/Fight/RepeatEach/conditions | ? | w16-remember-tokens | 2026-12-10 |
-| open | Flow | RepeatEach StartingWith$ order, and ChooseCard Choices !IsRemembered/!RememberedPlayerCtrl/Library/Exile pools inside RepeatEach | 8 | w16-repeat-choose | 2026-12-10 |
+| open | Flow | RepeatEach StartingWith$ values other than You/Opponent, and ChooseCard Choices !IsRemembered/!RememberedPlayerCtrl/Library/Exile pools inside RepeatEach | 8 | w16-repeat-choose | 2026-12-10 |
 | open | Context: Remembered/LKI | ChangeZone StaticEffect$ AddReplacementEffect$ (Magar's exile-instead); noted Play after the permanent left or with several noted cards | 1 | w17-magar-note | 2026-12-10 |
 | open | Mana | Web mana picker applies one colour to every mana: filter lands cannot make one of each (U+B); needs per-mana picks in webatrice | ? | fix-658-filterland-mana | 2026-12-10 |
