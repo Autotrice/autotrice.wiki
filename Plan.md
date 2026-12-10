@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- ci-fix-defined-gate PR #681 (tests-only, 3 red tests); 5h 10% wk 75%
 - #680 Strefan lost-life count; 5h/wk at launch 9/75
 - Magar/Yarus face-down returns (unparked by Dan); FaceDownSetType and noted-name chain still manual
 - pr-drainer: cockatrice-commander merged #673 (P0, body fix), #674, #676, #677, #678, and #675 (conflict resolved in pr-fix-1); skipped draft #672; webatrice 0 actionable
