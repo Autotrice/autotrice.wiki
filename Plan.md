@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w15-phase-trigger-gates: PR #698 (11 faces; added count_expr.cpp). 5h 3% wk 77% at launch
 - Player.Other/EnchantedBy/Opponent+Active; wk 76%
 - Effect prevention naming remembered cards; wk 76%
 - enters-tapped counters + Untap AddSVar; wk 76%
