@@ -436,3 +436,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Replacements | Untap counter-removal/attackedLastTurn/CheckSVar/no-step forms; prevent ChosenCard/EffectSource/withFirst Strike/RelativeToSource | ? | w15-repl-untap-prevent | 2026-12-10 |
 | open | Remembered | Defined$ Remembered still manual for CopyPermanent/SacrificeAll/Draw/Clone; PutCounter on a card searched in the same resolve; cross-resolve remembered | ? | w15-defined-remembered | 2026-12-10 |
 | open | Replacements | enters tapped with stun counters (stun untap rule CR 122.1d not applied) | 2 | w15-replacement-untap-moved | 2026-12-10 |
+| open | Targets | player qualifiers needing game history (LostLifeThisTurn, !CardOwner, OpponentOf TriggeredPlayer+..., controlsX); targets:many on Animate/Counter/Draw/Mill | ~60 | w15-targets-playerspec | 2026-12-10 |
