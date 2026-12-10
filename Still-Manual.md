@@ -454,3 +454,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Expressions | Token amounts still manual: DamageDoneOnce totals (script_support/server), subtype/tokenCreated selectors (valid_selector), commander casts, counters-added, opponents-attacked, attacker-list counts | 34 | w16-token-amount-expr | 2026-12-10 |
 | open | Continuous/StaticEffect | ChangeZone StaticEffect$ AddReplacementEffect/AddStaticAbility/RemoveAllAbilities, remembered-card triggers (Magar noted name + Play copy), Hidden/Chosen/Imprinted moves | ~13 | w16-magar-static-remember | 2026-12-10 |
 | open | Replacements | Prevent-and-make-tokens: non-combat damage, one-shot 'next time' form with SubAbility (Ria Ivor) | 1 | w16-prevent-token | 2026-12-10 |
+| open | Tokens | RememberTokens read by Effect/DelayedTrigger/AlterAttribute/PutCounterAll/Fight/RepeatEach/conditions | ? | w16-remember-tokens | 2026-12-10 |
