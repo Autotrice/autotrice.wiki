@@ -17,7 +17,7 @@
 - 2024 Event_PromptRequest, 2025 Event_PromptClosed (step 4)
 - 2030-2039 combat (Event_CombatChanged 2030)
 - 2040-2049 stack/priority
-- 2050-2059 prerelease events (Event_PrereleasePairings 2050, Event_PrereleaseStandings 2051)
+- 2050-2059 prerelease events (Event_PrereleasePairings 2050, Event_PrereleaseStandings 2051, Event_DrawOffer 2052, Event_MatchScore 2053)
 ## Event_GameStateChanged fields
 - 10 pending_prompt (step 4)
 - 20 combat
@@ -109,3 +109,4 @@
 - ALTER-ATTRIBUTE (branch alter-attribute, 2026-12-07): ServerInfo_Card field 44 suspected. No others.
 - PRERELEASE-POOL (branch prerelease-event-pool, 2026-12-10): SessionCommand ext 1042 Command_PrereleasePoolSubmit (PRERELEASE_POOL_SUBMIT), 1043 Command_PrereleasePoolGet (PRERELEASE_POOL_GET), 1044 Command_PrereleasePoolClear (PRERELEASE_POOL_CLEAR); Response ext 1116 Response_PrereleasePool (PRERELEASE_POOL). Message-local: PrereleasePoolCard, all three commands' fields, Response_PrereleasePool fields and Status. No others.
 - PRERELEASE-LOBBY (branch prerelease-lobby, 2026-12-10): RoomCommand ext 1005 Command_PrereleaseNextRound (PRERELEASE_NEXT_ROUND = 1005); GameEvent ext 2050 Event_PrereleasePairings, 2051 Event_PrereleaseStandings (block 2050-2059 for prerelease events); Command_CreateGame field 18 prerelease_event; ServerInfo_Game field 19 prerelease_event, 20 prerelease_event_id. Message-local: ServerInfo_PrereleaseTable, ServerInfo_PrereleaseStanding and both events' fields. No others.
+- PRERELEASE-RESULTS (branch prerelease-results, 2026-12-10): GameCommand ext 1363 Command_OfferDraw (OFFER_DRAW), 1364 Command_AcceptDraw (ACCEPT_DRAW); RoomCommand ext 1006 Command_PrereleaseSetResult (PRERELEASE_SET_RESULT); GameEvent ext 2052 Event_DrawOffer, 2053 Event_MatchScore. Message-local: ServerInfo_MatchScoreLine and all their fields. No others.
