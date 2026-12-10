@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w15-playerspec-valid: GainControl ValidTgts player + Defined card; 8 faces
 - w15-static-combat: MustAttack player forms; small yield; 5h 0% wk 75%
 - cmd-ojer-return-transformed: dies-trigger return tapped+transformed (Ojer)
 - effectstatic-multi: Effect Duration UntilEndOfCombat (+expiry); multi-static already supported; 5h 11% wk 75%
