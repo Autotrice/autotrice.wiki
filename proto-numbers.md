@@ -17,6 +17,7 @@
 - 2024 Event_PromptRequest, 2025 Event_PromptClosed (step 4)
 - 2030-2039 combat (Event_CombatChanged 2030)
 - 2040-2049 stack/priority
+- 2050-2059 prerelease events (Event_PrereleasePairings 2050, Event_PrereleaseStandings 2051)
 ## Event_GameStateChanged fields
 - 10 pending_prompt (step 4)
 - 20 combat
@@ -107,3 +108,4 @@
 - EXTRA-TURNS (branch extra-turns, 2026-12-07): message-local only: Event_GameStateChanged fields 33 extra_turn_players, 34 skip_turn_players. No global numbers.
 - ALTER-ATTRIBUTE (branch alter-attribute, 2026-12-07): ServerInfo_Card field 44 suspected. No others.
 - PRERELEASE-POOL (branch prerelease-event-pool, 2026-12-10): SessionCommand ext 1042 Command_PrereleasePoolSubmit (PRERELEASE_POOL_SUBMIT), 1043 Command_PrereleasePoolGet (PRERELEASE_POOL_GET), 1044 Command_PrereleasePoolClear (PRERELEASE_POOL_CLEAR); Response ext 1116 Response_PrereleasePool (PRERELEASE_POOL). Message-local: PrereleasePoolCard, all three commands' fields, Response_PrereleasePool fields and Status. No others.
+- PRERELEASE-LOBBY (branch prerelease-lobby, 2026-12-10): RoomCommand ext 1005 Command_PrereleaseNextRound (PRERELEASE_NEXT_ROUND = 1005); GameEvent ext 2050 Event_PrereleasePairings, 2051 Event_PrereleaseStandings (block 2050-2059 for prerelease events); Command_CreateGame field 18 prerelease_event; ServerInfo_Game field 19 prerelease_event, 20 prerelease_event_id. Message-local: ServerInfo_PrereleaseTable, ServerInfo_PrereleaseStanding and both events' fields. No others.
