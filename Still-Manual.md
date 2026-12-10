@@ -440,3 +440,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Effects | Effect replacement lines: ReplaceWith prevention, remembered Moved/Untap | ~160 | w15-effectstatic-multi-repl | 2026-12-10 |
 | open | Phase triggers | intervening-if reading attacked/dealt-damage-this-turn, graveyard order, ControlledBy TriggeredPlayer selectors, last-turn/discard/counter history | ~55 | w15-phase-trigger-gates | 2026-12-10 |
 | open | Continuous statics | Condition$ MaxSpeed/Blessing/EnduringStory: server tracks no speed, city's blessing or enduring story | ~53 | w15-continuous-condition | 2026-12-10 |
+| open | Zone moves | GainControl$ ChosenPlayer/remembered players, GainControl on Exile/Library picks and targets; non-GainControl 'from a graveyard' picks only search your own | ? | w15-changezone-definedplayer | 2026-12-10 |
