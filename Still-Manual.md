@@ -423,3 +423,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Attach/Curse | a Curse that moves to a new player (TargetChanged/re-enchant) or an Attach ability shaped beyond a plain single player target (Object$/Defined$/Choices$/Move$) stays manual | ~50 cards | aura-curse-attach | 2026-12-09 |
 | open | AddPhase | ExtraPhaseDelayedTrigger$ (Bumi, Unleashed's until-end-of-turn follow-up) stays manual | ? | api-add-phase | 2026-12-09 |
 | open | Expr | Count$ChosenNumber needs ChooseNumber support | 63 | expr-card-trigger-counts | 2026-12-09 |
+| open | AddPhase | Effect Duration UntilEndOfCombat (Bumi, Last Night Together); stack-using ExtraPhaseDelayedTrigger (Moraug, World at War) | 4 | cmd-bumi-extra-combat | 2026-12-09 |
