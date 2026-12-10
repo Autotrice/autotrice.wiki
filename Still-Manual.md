@@ -463,3 +463,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | done #748 | Phase triggers | history counts still unread: counters added this turn (needs who put them), damage-dealt tallies, LastTurnEntered/attacked-you-last-turn | ~15 | phase-history-counts | 2026-12-10 |
 | open | Turn history | LastTurnEntered, attackedYouTheirLastTurn, ...DamageThisTurnBy <sources>, NumDamageThisTurn | ~15 | history-counts-2 | 2026-12-10 |
 | open | Turn history | counters put via prompt answers are credited to the permanent's controller; client increment-counter not recorded | ? | history-counts-2 | 2026-12-10 |
+| open | Pump | PumpZone Library/Stack/All and non-perpetual zone grants (flashback, suspend); UntilYourNextUpkeep; perpetual P/T off battlefield | ~60 | pump-duration | 2026-12-10 |
