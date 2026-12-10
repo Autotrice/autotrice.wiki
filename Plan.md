@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- fix-658 filter-land mana: PR #731 (5h 12%+, wk 80%)
 - w17-magar-note: Animate noted card + Play CopyCard, PR 724; w17-beamtown no-op (done in 702)
 - w17-repeat-startingwith: RepeatEach StartingWith You/Opponent, PR 723; 5h 10% wk 79%
 - 2026-12-10 loop: merged #713 (tested locally, no new fails); KW-OVERLOAD #718 merged 6ff504b92 (Cyclonic Rift etc., fixes #661; player-target/Targeted-sub overloads stay manual). #714-#717 testing.
