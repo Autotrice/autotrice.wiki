@@ -274,3 +274,8 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - PR-WATCH: #526 W10-SELECTOR-BLOCKING-AND-AUDIT merged 40e9a668a (fixes: audit uses TargetSpec, blocking gated on confirmed blocks; ValidTgts 97.1%)
 
 Older log entries archived in [[Plan-Log-Archive-2026-12-06-to-07]], [[Plan-Log-Archive-2026-12-05-to-06]], and [[Plan-Log-Archive-2026-12-04-to-05]].
+- 2026-12-10 prerelease (webatrice#262):
+  - webatrice#271 merged (closes #264): sealed deckbuilder. It adds the meta.prerelease pool record, sealed validation (40+ main, pool-only non-basics, copy limits, basics unlimited), the "Sealed: N" chip and move-one-copy row actions.
+  - webatrice#273 merged (closes #265, #266): Sealed deck panel with shape and curve advice, plus basic steppers that use the event set's own printings, full art included.
+  - cockatrice-commander#726 merged (closes #719): Server_PrereleasePools with SessionCommand 1042-1044 and Response 1116. Events register with their host through registerEvent; until #720 lands, no events exist at runtime.
+  - Next: #720 Swiss lobby (calls registerEvent/unregisterEvent), then webatrice#267 (pool submit flow, needs the vendor proto bump), #268, #269, and server #721, #722.
