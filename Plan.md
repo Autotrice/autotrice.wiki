@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- 2026-12-10 loop: merged #713 (tested locally, no new fails); KW-OVERLOAD #718 merged 6ff504b92 (Cyclonic Rift etc., fixes #661; player-target/Targeted-sub overloads stay manual). #714-#717 testing.
 - PR drainer: cockatrice-commander HEAD_CI GREEN, squash-merged 5 FAST_TRACK_GREEN PRs (#713, #714, #715, #716, #717), skipped draft #672; webatrice HEAD_CI RED_TESTS (0 open PRs).
 - w16-repeat-choose #717: ChooseEach, ControlledByPlayer Remembered; Tragic Arrogance
 - w16-remember-tokens #716: DestroyAll !IsRemembered, pump/attach remembered tokens
