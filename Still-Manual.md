@@ -429,3 +429,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | FaceDownSetType$, targeted/hand/exile face-down moves, Magar noted-name chain | 9 | cmd-magar-yarus-facedown | 2026-12-09 |
 | open | Continuous, Layers, Durations & Grants | DB$ Effect replacement-only links with unsupported replacement shapes; Effect with only Abilities$ (emblem abilities) | ~420 links | effectstatic-multi | 2026-12-09 |
 | open | Combat | static:combat: remembered/chosen player (RememberedPlayerCtrl, Target$ Player.IsRemembered, MustAttack$ ChosenPlayer/RememberedPlayer); needs effect_static to store players | ~30 | w15-static-combat | 2026-12-09 |
+| open | Targets | valid:Player left: ChangeZone/Effect/PutCounter player targets, Continuous Affected$ Player, GainControl AllValid$ by targeted player and Player.!CardOwner | ~115 | w15-playerspec-valid | 2026-12-09 |
