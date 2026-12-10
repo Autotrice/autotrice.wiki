@@ -427,3 +427,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | RepeatEach | Breach the Multiverse shape: ImprintChosen from a spell + ChangeZone Defined Imprinted GainControl; per-player ChooseCard from hand/exile, ChooseEach, ControlledByPlayer | ? | repeat-choosecard-choices | 2026-12-09 |
 | open | Static grants | AddTrigger grants needing Paired/ChosenMode selectors, MaxSpeed, or unsupported trigger bodies | 104 | static-addtrigger-grant | 2026-12-09 |
 | open | ChangeZone | FaceDownSetType$, targeted/hand/exile face-down moves, Magar noted-name chain | 9 | cmd-magar-yarus-facedown | 2026-12-09 |
+| open | Continuous, Layers, Durations & Grants | DB$ Effect replacement-only links with unsupported replacement shapes; Effect with only Abilities$ (emblem abilities) | ~420 links | effectstatic-multi | 2026-12-09 |
