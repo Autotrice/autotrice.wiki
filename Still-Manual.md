@@ -453,3 +453,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Phase triggers | CheckSVar counts unread by count_expr: counters added/discarded/damage this turn, life lost last turn, etc. | 23 | w16-phase-checksvar | 2026-12-10 |
 | open | Expressions | Token amounts still manual: DamageDoneOnce totals (script_support/server), subtype/tokenCreated selectors (valid_selector), commander casts, counters-added, opponents-attacked, attacker-list counts | 34 | w16-token-amount-expr | 2026-12-10 |
 | open | Continuous/StaticEffect | ChangeZone StaticEffect$ AddReplacementEffect/AddStaticAbility/RemoveAllAbilities, remembered-card triggers (Magar noted name + Play copy), Hidden/Chosen/Imprinted moves | ~13 | w16-magar-static-remember | 2026-12-10 |
+| open | Replacements | Prevent-and-make-tokens: non-combat damage, one-shot 'next time' form with SubAbility (Ria Ivor) | 1 | w16-prevent-token | 2026-12-10 |
