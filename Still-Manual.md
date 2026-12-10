@@ -459,3 +459,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Context: Remembered/LKI | ChangeZone StaticEffect$ AddReplacementEffect$ (Magar's exile-instead); noted Play after the permanent left or with several noted cards | 1 | w17-magar-note | 2026-12-10 |
 | open | Mana | Web mana picker applies one colour to every mana: filter lands cannot make one of each (U+B); needs per-mana picks in webatrice | ? | fix-658-filterland-mana | 2026-12-10 |
 | done #746 | ChangeZone | ForgetOtherRemembered with Origin Graveyard,Exile picks, or Defined Remembered plus RememberChanged | ? | changezone-forgetother | 2026-12-10 |
+| open | ChangeZone | Graveyard,Exile picks without IsRemembered, to exile, targeting a player, or after a mill redirected to exile | ? | changezone-forget-leftovers | 2026-12-10 |
