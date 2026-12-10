@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- AddTrigger grants: comma AddSVar + granted ActivationLimit; blocker mostly not cleared (105->104)
 - RepeatEach ChooseCard choices (Soul Shatter, Onyx -3); Breach still manual. Worker also edited repeat_each/choose/zone_all_handler beyond packed files.
 - AddPhase static BeginCombat delayed trigger runs; Bumi still needs Effect UntilEndOfCombat (effect_static.cpp). 5h 5% wk 74%
 - expr-card-trigger-counts #675
