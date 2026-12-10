@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w15-phase-checksvar #705: 10 faces unblocked; next needs server trackers after #701
 - w15-persistent-mana #704: PersistentMana gate (pools never auto-empty); 5h 8% wk 77%
 - w15-gaincontrol-direction #703 opened (Aminatou ultimate); 5h 5% wk 77%
 - w15-delayed-remember-targeted #702 opened (Beamtown delayed exile); 5h 5% wk 77%
