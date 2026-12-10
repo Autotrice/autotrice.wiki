@@ -448,3 +448,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | 06. Zone-Move | Face-down move with granted trigger/replacement StaticEffect, Animate RememberObjects, Play a copy of the noted card | 1 | w15-magar-facedown | 2026-12-10 |
 | open | DealDamage | DamageSource$ TriggeredSource, Remembered, Valid, Imprinted, ChosenCard, Spawner | ? | w15-damage-source | 2026-12-10 |
 | open | Counts | PlayerCountPropertyYou discard/attacked-player/damage counts need server trackers | ~50 | w15-count-player-values | 2026-12-10 |
+| open | Continuous/Durations | MayPlay permission with Duration UntilHostLeavesPlayOrEOT | ? | w15-duration-host-leaves-eot | 2026-12-10 |
