@@ -456,3 +456,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Replacements | Prevent-and-make-tokens: non-combat damage, one-shot 'next time' form with SubAbility (Ria Ivor) | 1 | w16-prevent-token | 2026-12-10 |
 | open | Tokens | RememberTokens read by Effect/DelayedTrigger/AlterAttribute/PutCounterAll/Fight/RepeatEach/conditions | ? | w16-remember-tokens | 2026-12-10 |
 | open | Flow | RepeatEach StartingWith$ order, and ChooseCard Choices !IsRemembered/!RememberedPlayerCtrl/Library/Exile pools inside RepeatEach | 8 | w16-repeat-choose | 2026-12-10 |
+| open | Context: Remembered/LKI | ChangeZone StaticEffect$ AddReplacementEffect$ (Magar's exile-instead); noted Play after the permanent left or with several noted cards | 1 | w17-magar-note | 2026-12-10 |
