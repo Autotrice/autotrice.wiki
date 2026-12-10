@@ -446,3 +446,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Phase gates | this-turn trackers: counters added, discards, tokens created, life lost last turn | ~15 | w15-phase-checksvar | 2026-12-10 |
 | open | Triggers | Exploit: granted Exploit (AddKeyword/Henry Wu), TriggeredExploited$ amounts, Card.exploited | ? | w15-trigger-exploited | 2026-12-10 |
 | open | 06. Zone-Move | Face-down move with granted trigger/replacement StaticEffect, Animate RememberObjects, Play a copy of the noted card | 1 | w15-magar-facedown | 2026-12-10 |
+| open | DealDamage | DamageSource$ TriggeredSource, Remembered, Valid, Imprinted, ChosenCard, Spawner | ? | w15-damage-source | 2026-12-10 |
