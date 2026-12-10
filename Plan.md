@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- token-amount-counts: commander-cast and cast-from-graveyard counts; Strefan already supported by #680
 - zone-all-from-exile: ChangeZoneAll Origin Exile automated; 5h/wk ~15/82
 - pr-drainer: cockatrice-commander merged #753 (P0, added Still manual), #748, #750, #754, #755; skipped #672 (draft); webatrice 0 open PRs.
 - STORAGE-MANA: storage lands remove X counters for X mana
