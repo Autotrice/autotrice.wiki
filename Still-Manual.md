@@ -465,3 +465,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Turn history | counters put via prompt answers are credited to the permanent's controller; client increment-counter not recorded | ? | history-counts-2 | 2026-12-10 |
 | open | Pump | PumpZone Library/Stack/All and non-perpetual zone grants (flashback, suspend); UntilYourNextUpkeep; perpetual P/T off battlefield | ~60 | pump-duration | 2026-12-10 |
 | open | ChangeZone | DefinedPlayer$ Remembered/Player.IsRemembered/RememberedController/ChosenPlayer; Imprint or library remember on another player's pick | ~61 | changezone-definedplayer | 2026-12-10 |
+| open | Mana | web mana dialog has no X picker for storage lands (takes every counter); fixed-count SubCounter<1/CHARGE> mana costs | ~14 | storage-land-mana | 2026-12-10 |
