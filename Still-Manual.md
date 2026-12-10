@@ -428,3 +428,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Static grants | AddTrigger grants needing Paired/ChosenMode selectors, MaxSpeed, or unsupported trigger bodies | 104 | static-addtrigger-grant | 2026-12-09 |
 | open | ChangeZone | FaceDownSetType$, targeted/hand/exile face-down moves, Magar noted-name chain | 9 | cmd-magar-yarus-facedown | 2026-12-09 |
 | open | Continuous, Layers, Durations & Grants | DB$ Effect replacement-only links with unsupported replacement shapes; Effect with only Abilities$ (emblem abilities) | ~420 links | effectstatic-multi | 2026-12-09 |
+| open | Combat | static:combat: remembered/chosen player (RememberedPlayerCtrl, Target$ Player.IsRemembered, MustAttack$ ChosenPlayer/RememberedPlayer); needs effect_static to store players | ~30 | w15-static-combat | 2026-12-09 |
