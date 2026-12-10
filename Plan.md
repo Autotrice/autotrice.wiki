@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR Drainer (flash): commander merged #685,#684,#682,#683 (added Still manual on #682/#683) and fixed+merged #686 (boardFor sentinel exclusion + test); skipped draft #672; webatrice 0 PRs (HEAD_CI RED_TESTS).
 - w15-count-resolved-amount: ResolvedThisTurn + TriggerCount Amount
 - w15-playerspec-valid: GainControl ValidTgts player + Defined card; 8 faces
 - w15-static-combat: MustAttack player forms; small yield; 5h 0% wk 75%
