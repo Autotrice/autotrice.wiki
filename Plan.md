@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- drainer: merged 6 cockatrice-commander PRs (#710 P0 body-fixed + #707 #708 #709 #711 #712); skipped draft #672; webatrice 0 actionable
 - Effect Duration UntilHostLeavesPlayOrEOT; MayPlay grant stays manual
 - GainControlVariant CardOwner + attachments/phasing; ultimate already worked (#703)
 - P0 CI-fix 3 stale test expectations; 5h 0% wk 78%
