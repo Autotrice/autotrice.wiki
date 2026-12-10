@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR Drainer: cockatrice-commander HEAD_CI=RED_BUILD -> merged P0 #693 (added Still manual); skipped #672 (draft); webatrice 0 open PRs.
 - P0 ci-fix #693 (missing keyword_grant.h include, red since #687); 5h 8% wk 76% at launch
 - PR Drainer (flash): cockatrice-commander merged 6 (#687-#692; body-edited Still manual on #688/#689), skipped #672 (draft); webatrice 0 open PRs (HEAD RED_TESTS).
 - w15-defined-remembered #692 opened (Emergent Sequence overcounted: refuses at resolve)
