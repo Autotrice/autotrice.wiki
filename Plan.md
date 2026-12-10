@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- magar-cost-leaves: cost leaves honor exile replacement (5h ~0%, wk 80%)
 - PR Drainer: nothing actionable (cockatrice-commander: 0 actionable, 1 draft SKIP #672, HEAD_CI PENDING; webatrice: 0 open PRs, HEAD_CI RED_TESTS)
 - PR Drainer (flash): cockatrice-commander merged 4 (#731,#732,#734,#725), skipped 1 draft (#672); webatrice 0 actionable.
 - w18 Magar AddReplacementEffect: PR #734
