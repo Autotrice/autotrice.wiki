@@ -2,36 +2,34 @@
 
 Human-readable summary of card automation across `DanFLewis/cockatrice-commander`.
 
-> **Baseline note (`COV-REGEN11`, `f97208904` via PR #557 on 2026-12-08):** Updated from `COV-REGEN10` (`95d89260a`). Wave 9 R4–5 and Wave 10 lifted full automation by **`+1,164` faces (`60.2%` -> `63.5%`)**.
+> **Latest Baseline (`09f9de5fc`, 2026-12-09):** `23,517 / 35,471` faces fully automated (**`66.3%`**), `23,680` with anything automated (**`66.8%`**). Priority decks (`68` deduplicated: `17` submitted + `51` seed) hit **`49 / 60`** commanders full and **`78.1%`** weighted deck-slots full.
 
 ---
 
-## 1. Latest Full Baseline (`f97208904`)
+## 1. Latest Full Baseline (`09f9de5fc`)
 
 ### All Magic Cards (`34,482` cards / `35,471` faces)
 
-| Metric | Count | Share | Delta vs `95d89260a` |
+| Metric | Count | Share | Delta vs `f97208904` |
 |---|---:|---:|---:|
-| **Fully automated** | **22,529** | **63.5%** | **+1,164 (+3.3 pts)** |
-| **Partly automated** | **2,715** | **7.7%** | -255 (-0.7 pts) |
-| **Manual** | **10,227** | **28.8%** | -909 (-2.6 pts) |
-| **Anything automated** | **22,813** | **64.3%** | **+909 (+2.5 pts)** |
-| **Abilities supported** | 23,950 / 36,850 | 65.0% | +1,179 (+3.2 pts) |
-| **Spell abilities (`SP$`)** | 4,827 / 7,774 | 62.1% | +188 (+2.4 pts) |
+| **Fully automated** | **23,517** | **66.3%** | **+988 (+2.8 pts)** |
+| **Partly automated** | **2,594** | **7.3%** | -121 (-0.4 pts) |
+| **Manual** | **9,360** | **26.4%** | -867 (-2.4 pts) |
+| **Anything automated** | **23,680** | **66.8%** | **+867 (+2.5 pts)** |
+| **Abilities supported** | 24,972 / 36,850 | 67.8% | +1,022 (+2.8 pts) |
+| **Spell abilities (`SP$`)** | 5,025 / 7,774 | 64.6% | +198 (+2.5 pts) |
 | **Vanilla / no-ability faces** | 2,398 | 6.8% | — |
-| **Vetoed by static/replacement** | 2,457 | 6.9% | -190 |
+| **Vetoed by static/replacement** | 2,214 | 6.2% | -243 |
 
-### Priority Commander Decks (`54` decks: `3` submitted + `51` seed — [[deck-audit]])
+### Priority Commander Decks (`68` deduplicated decks: `17` submitted + `51` seed — `[[deck-audit]]`)
 
 | Metric | Count | Share |
 |---|---:|---:|
-| **Weighted deck-slots full** | **3,460 / 4,868** | **71.1%** |
-| **Weighted deck-slots partial** | 475 / 4,868 | 9.8% |
-| **Weighted deck-slots manual** | 933 / 4,868 | 19.2% |
-| **Unique non-basic cards full** | **1,452 / 2,428** | **59.8%** *(308 partial / 668 manual)* |
-
-### Silent Manual Gaps ([[Still-Manual]])
-- **~243 tracked rows** (**~4,956** estimated faces) where `forge_coverage_test` already counts the card as automated, but a secondary rule or edge case still requires playing by hand (e.g., Aura attachment before `#524`, Foretell/Madness exile cast triggers, secondary replacement hooks).
+| **Unique commanders full** | **49 / 60** | **81.7%** *(16 / 19 submitted; 11 remaining)* |
+| **Weighted deck-slots full** | **4,893 / 6,265** | **78.1%** |
+| **Weighted deck-slots partial** | 462 / 6,265 | 7.4% |
+| **Weighted deck-slots manual** | 910 / 6,265 | 14.5% |
+| **Unique non-basic cards full** | **1,933 / 2,839** | **68.1%** *(285 partial / 621 manual)* |
 
 ---
 
@@ -40,41 +38,36 @@ Human-readable summary of card automation across `DanFLewis/cockatrice-commander
 - **Full:** Every scripted rule on the card face is supported by `checkSupport`; the server automates the whole card.
 - **Partial:** Some abilities automate while others fall back to manual play (for example, the main spell automates while a flashback or static rider is still manual).
 - **Manual:** The card has scripted rules that are currently blocked; players resolve it by hand as in standard Cockatrice.
-- **Still-Manual:** A card marked Full/Partial in `forge_coverage_test` that still has an unimplemented secondary behavior logged in [[Still-Manual]].
+- **Still-Manual:** A card marked Full/Partial in `forge_coverage_test` that still has an unimplemented secondary behavior logged in `[[Still-Manual]]`.
 
 ---
 
-## 3. Major Progress Since `95d89260a` *(Awaiting `COV-REGEN11`)*
+## 3. Architectural Breakdown of Remaining Blockers (`09f9de5fc`)
 
-Over **35 server PRs (`#511`–`#544`)** plus Webatrice parity landed after the `95d89260a` baseline:
-- **Wave 9 Round 4–5 completions:** `VALID-TAIL` (`#512`), `TRIGGER-GATES-3` (`#513`), `CHARM-CHOICE-TAIL` (`#514`), `TOKEN-ATTACHED` (`#515`), `CHANGEZONE-V5` (`#516`), `GAINCONTROL-DURATION` (`#517`), `COMBAT-STATICS` (`#518`), `THIS-TURN-ENTERED` (`#519`), `TRIGGER-MODES-4` (`#520`), `EXPR-AMOUNTS-4` (`#521`), `CONT-GRANTS-4` (`#522`), `API-SMALL-3` (`#523`), `BRANCH-SUBABILITY` (`#527`), `REPLACE-MOVED-2` (`#528`), `TOKEN-TAIL` (`#530`), `CHANGEZONE-V6` (`#531`), `CONT-GRANTS-5` (`#533`), `TRIGGER-MODES-5` (`#534`), `API-SMALL-4` (`#536` Detain).
-- **Wave 10 shipped so far:**
-  - `W10-AURA-ATTACH` (`#524`) — attaches Aura spells on resolution (addressing the largest `Still-Manual` row, ~1,268 faces).
-  - `W10-COUPLED-PUMP-AND-SUPPORT` (`#525`) — `Support$ N` (+14 faces; `Pump.NumAtt`/`NumDef` queued).
-  - `W10-SELECTOR-BLOCKING-AND-AUDIT` (`#526`) — blocking facts + `ValidTgts$` audit accuracy (`76.7%` -> `97.1%`).
-  - `W10-STAPLES-MANA-AMOUNT` (`#529`) & `W10-MANA-PAYCOST-BUNDLE` (`#532`) — combo mana amounts, granted mana abilities in `PayCost`, Phyrexian/snow/twobrid shards, `Escape` exile picks.
-  - `W10-COPY-EXCEPTIONS` (`#538`) — Clone exceptions (`AddTypes`, `AddKeywords`, `SetPower`/`SetToughness`).
-  - `W10-SPELLCAST-EXILE-AND-GRAVE` (`#542`) — `SpellCast` triggers for exile/graveyard/library casts.
-  - `W10-CHANGEZONE-REANIMATE` 9a (`#543`) & `W10-GRAVEYARD-REDIRECT-MILL-COUNTER` (`#544`).
-  - **Webatrice:** Morph/Disguise + Suspend UI (`webatrice#242`) and mechanic badges/turn-queue UI (`webatrice#245`).
+Out of `11,954` blocked faces: **`828` (`6.9%`)** are strictly non-Commander/shelved formats (Alchemy `Perpetual`/`Conjure`/`Seek`, Planechase `ChaosEnsues`, Archenemy `SetInMotion`, Un-sets, Ante, `Bookkeeping`), leaving **`11,126` real Commander-eligible blocked faces**.
 
----
+**92.4% (`10,277 / 11,126`)** of real blocked faces touch **8 cross-cutting engine pillars**, and **73.5% (`8,176 / 11,126`)** flip completely to Full from those 8 pillars alone (only `273` sole faces / `2.5%` require distinct unimplemented `api:*` mechanics):
 
-## 4. Top Remaining Blocker Themes
+| Architectural Pillar | Real Faces Touched | Sole-Pillar Faces | Distinct Tags Collapsed | Primary Bottleneck |
+|---|---:|---:|---:|---|
+| **04. Subjects, Selectors & Targets** | 3,420 | 1,323 | 1,300 | `targets:none` (`ChangeZone` implicit `Self`), `valid:Player`, `targets:many`, `TgtZone$` |
+| **02. Context: Remembered / LKI / Triggered** | 2,051 | 513 | 661 | Cross-resolve `Server_Card` object memory (`replacement:remembered`, `trigger:remembered`, `Play.nothing-remembered`) |
+| **03. Continuous, Layers, Durations & Grants** | 2,024 | 656 | 255 | `static:count` (`EffectStatic` multi/repl), `Continuous` facet composition, `Pump.Duration` |
+| **07. Triggers, Replacements & Delayed** | 1,779 | 892 | 529 | `Phase.Phase`/`ValidPlayer`, `trigger:Always`, `replacement:Untap`, `prevent:ValidSource` |
+| **01. Condition & Activation Timing Gates** | 1,705 | 606 | 462 | Diagnostic masking (`ConditionCheckSVar`/`ConditionPresent`) + missing `ActivationPhases$`/`PlayerTurn$` |
+| **06. Zone-Move, Hidden Search & Play-Exile** | 1,620 | 480 | 265 | `ChangeZone.ChangeType`, `Hidden`, `GainControl`, `DefinedPlayer`, `Origin.Exile` |
+| **08. Costs, Mana, Flow & Other Statics** | 1,473 | 769 | 538 | `static:OptionalCost`, `static:combat`, `repeat:ChooseCard.Choices`, `param:SubAbility` |
+| **05. Expressions, Counts & Amounts** | 1,133 | 511 | 113 | Signed `+X`/`-X`, `TriggerCount$*`, `Count$ResolvedThisTurn`, `Count$RememberedNumber` |
+| **09. Distinct Unimplemented APIs & Mechanics** | 1,023 | **273** | 263 | Long tail (`ChooseSource`, `NameCard`, `ChooseNumber`, `Empower`, `Airbend`, etc.) |
 
-Grouped from `docs/forge-coverage.md` and [[deck-audit]] (after subtracting already-landed Wave 9/10 fixes):
-1. **Zone-move modifiers & hidden searches:** `ChangeZone.ChangeType` / `Hidden` / `OriginAlternative` / `WithCounters` / `RememberChanged` (*Finale of Devastation*, *Luminous Broodmoth*, *Barrowgoyf*, *Ghostway*).
-2. **Dynamic continuous effects & granted triggers:** `Continuous.AddTrigger` / `AddKeyword` / `EffectZone` / `Station` P/T (`#522`/`#533` covered part of this), `type:ChosenType` (*Roaming Throne*, *Metallic Mimic*).
-3. **Remembered-object & LKI chains:** `replacement:remembered`, `trigger:remembered`, `defined:Remembered`, `Play.ExiledWith` (*Mosswort Bridge* hideaway cycle), `CopyPermanent.TriggeredCardLKICopy` (*Miirym*, *Vaultborn Tyrant*).
-4. **Dynamic expressions & targets:** `targets:none`, `expr:DealDamage.NumDmg`, `expr:Token.TokenAmount`, `expr:Draw.NumCards`, `Pump.NumAtt`/`NumDef`.
-5. **Silent `Still-Manual` closures:** Keyword counters & `CounterCancel` SBA, ETB triggers/replacements on effect-driven zone changes, `CantChangeLife` (*Teferi's Protection*), Mill redirect undo.
+See `[[remaining-blockers-full]]` for the full pillar tables, cross-API parameter diagnostic audit, and rule list, and `[[wave15-plan]]` for the 15-slice roadmap addressing them.
 
 ---
 
-## 5. How to Regenerate Coverage
+## 4. How to Regenerate Coverage
 
 Run the zero-LLM script (do **not** spend Claude or Antigravity LLM tokens on coverage regens):
 ```bash
 bash C:/Users/Dan/projects/cockatrice-plans/regen-coverage.sh --open-pr
 ```
-This refreshes `seam-map.md`, builds and runs `forge_coverage_test` in the protected `cockatrice-cov-regen` worktree, updates `docs/forge-coverage.md`, and optionally opens a `COV-REGEN` PR.
+This refreshes `seam-map.md`, builds and runs `forge_coverage_test` in `cockatrice-cov-regen`, updates `docs/forge-coverage.md` and `coverage-blockers.md`, regenerates `remaining-blockers-full.md` via `gen-remaining-blockers.py`, and optionally opens a `COV-REGEN` PR.
