@@ -470,3 +470,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Counts | TriggerCount$DamageAmount on batched DamageDoneOnce triggers | 5 | token-amount-counts | 2026-12-10 |
 | open | Counts | OpponentsAttackedThisTurn/ThisCombat: turn history lacks defending players | 11 | token-amount-counts | 2026-12-10 |
 | open | Effect | Effect triggers still manual when they read the remembered set in their Execute chain, or via SpellCast/LandPlayed/Damage/Phase modes; replacement:remembered (Untap hold, die-exile redirect, enters-with-counters) needs effect_support.cpp and new durations | ~270 | effect-remembered | 2026-12-10 |
+| open | Continuous grants | AddTrigger statics gated on ChosenMode<X> (chosen mode not tracked), Condition$ MaxSpeed, PairedWith/Paired | ~40 | grant-addtrigger | 2026-12-10 |
