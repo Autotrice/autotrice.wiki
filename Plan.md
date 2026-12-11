@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- RemoveCounter CounterNum All/Any; CounterType Any Defined fix
 - AddSVar beside AddTrigger; blocked 124->113
 - effect-remembered: Effect triggers with IsRemembered ValidCard; replacement:remembered left
 - token-amount-counts: commander-cast and cast-from-graveyard counts; Strefan already supported by #680
