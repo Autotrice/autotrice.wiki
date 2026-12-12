@@ -214,7 +214,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | done #524 | Aura | Aura spells with only K:Enchant: resolve onto the battlefield unattached and are attached by hand (CantAttach does not run on resolve) | ~1268 | PR #459 | 2026-12-07 |
 | open | Combat | MustBlock ValidTgts$ with Creature.DefenderCtrl (e.g. Avalanche Tusker attack triggers) stays manual | ~3 | PR #479 | 2026-12-07 |
 | open | Triggers | DamageDoneOnce card-valued TriggeredTarget and ControlledBy Spawner>TriggeredTarget stay manual | ? | PR #498 | 2026-12-07 |
-| open | Triggers | TriggerCount$DamageAmount on DamageDoneOnce triggers (total batched damage is not recorded) | ~45 | PR #472 | 2026-12-07 |
+| done #790 | Triggers | TriggerCount$DamageAmount on DamageDoneOnce triggers (total batched damage is not recorded) | ~45 | PR #472 | 2026-12-07 |
 | open | Crew | Mode$ Crewed triggers ("whenever this crews a Vehicle") do not fire (only Taps fires) and unknown-power (*) creatures cannot crew | ~7 | PR #427 | 2026-12-07 |
 | open | SetPower | two SetPower/SetToughness statics setting the same side to different numbers make P/T uncertain/manual (no timestamp order) | ? | PR #450 | 2026-12-07 |
 | open | Replacement | Command-zone damage replacement lines, Hellbent/Chosen/Remembered conditions, and multi-token/ReplaceToken replacement lines (e.g. Academy Manufactor; single-token AddToken like Chatterfang done in #528) stay manual | ~37 | PR #405 | 2026-12-07 |
