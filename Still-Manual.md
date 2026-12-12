@@ -483,3 +483,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mana ability SubAbility | Riders still manual: Effect doesn't-untap (10 lands), mana batteries DB$ Mana Amount$ X, Magus Lucea Kane SpellAbilityCast/HasXManaCost copy, Solar Array, Chocobo Camp, Codie, Rainbow Vale, EndOfTurn, ImmediateTrigger | ~25 | mana-subability | 2026-12-12 |
 | open | ChangeZone | LibraryPosition N>=1 from graveyard (Bookwurm, Screaming Swarm) or Defined other than Self (God-Eternals, Shattered Ego) | ? | library-position-n | 2026-12-12 |
 | open | ChangeZone | Search prompt shows opponents the maximum when ChangeNum comes from Count$ValidLibrary; hide it | ? | valid-library-count | 2026-12-12 |
+| open | Activation | ActivationFirstCombat: a second combat is not told from the first at declare attackers or later, or when the first had no attackers | 33 | activation-once-boast-phases | 2026-12-12 |
