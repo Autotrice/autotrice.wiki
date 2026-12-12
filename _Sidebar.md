@@ -8,7 +8,10 @@
 - [[Plan]]
 - [[Agent-Rules]]
 - [[wave19-plan]]
-- [[wave15-plan]]
+- [[wave20-plan]]
+- [[wave21-plan]]
+- [[wave22-plan]]
+- [[wave23-plan]]
 - [[proto-numbers]]
 
 ### Data & Archives *(Agents: Do NOT Read Whole)*

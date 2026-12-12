@@ -3,7 +3,7 @@
 Lean live coordination sheet for `DanFLewis/cockatrice-commander` (`commander-rules`) and `DanFLewis/webatrice` (`main`).
 
 - **Start here:** [[Home]] · [[Coverage-Overview]] · [[Current-Priorities]] · [[Prioritization-Methodology]] · [[Agent-Rules]]
-- **Active wave & proto:** [[wave19-plan]] · [[proto-numbers]] · [[deck-audit]] · [[Still-Manual]]
+- **Active wave & proto:** [[wave19-plan]] · [[wave20-plan]] · [[wave21-plan]] · [[wave22-plan]] · [[wave23-plan]] · [[proto-numbers]] · [[deck-audit]] · [[Still-Manual]]
 
 ## Rules for everyone
 - All engineering, worktree, ownership, state-lifecycle, and token-budget rules live in **[[Agent-Rules]]**.
@@ -14,7 +14,7 @@ Lean live coordination sheet for `DanFLewis/cockatrice-commander` (`commander-ru
 - Do not maintain a manual PR/claims table here; protected worktrees (`pr-fix-1`, `pr-fix-2`, `pr-fix-web-1`, `cockatrice-cov-regen`) belong exclusively to the drainer/coverage scripts.
 
 ## Active Wave & Direction
-- **Current priorities & queue:** see **[[Current-Priorities]]** and **[[wave19-plan]]** (P0 CI green baselines $\rightarrow$ *Yuna* unblock + player bug fixes + Wave 19 pillar-first C++ slices $\rightarrow$ coverage/deck-audit regen $\rightarrow$ Webatrice parity).
+- **Current priorities & queue:** see **[[Current-Priorities]]** and **[[wave19-plan]]**–**[[wave23-plan]]** (P0 CI green baselines $\rightarrow$ Wave 19 remaining + player bug fixes $\rightarrow$ Collapsed-Seam Waves 20–23 runway to `80.9%` MTG / `91.7%` submitted / `65/65` commanders $\rightarrow$ coverage/deck-audit regen $\rightarrow$ Webatrice parity).
 - **Coverage & methodology:** see **[[Coverage-Overview]]** and **[[Prioritization-Methodology]]**.
 
 ## Decisions for you

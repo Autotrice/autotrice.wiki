@@ -2,7 +2,7 @@
 
 ## Start Here (Most Relevant)
 - **[[Coverage-Overview]]** — Human-readable automation breakdown across all 35,471 Magic faces, 73 priority Commander decks, and architectural pillar progress.
-- **[[Current-Priorities]]** — What we are building right now (P0 CI gates, Wave 19 queue, open PRs & player bug fixes, priority commanders, Webatrice parity).
+- **[[Current-Priorities]]** — What we are building right now (P0 CI gates, Wave 19 queue, Waves 20–23 runway, open PRs & player bug fixes, priority commanders, Webatrice parity).
 - **[[Prioritization-Methodology]]** — How next slices are ranked (`docs/forge-coverage.md` + `FORGE_COVERAGE_DUMP` co-occurrence bundles + `deck-audit.md` submitted-deck tie-breakers + `Still-Manual`).
 - **[[Agent-Rules]]** — Standing engineering, worktree, ownership, state-symmetry, and token-budget rules for all agents.
 - **[[Plan]]** — Lean live coordination sheet (`Claims`, `Decisions for you`, `Issues`, newest 25 `Log` entries).
@@ -17,13 +17,17 @@
 | [[Still-Manual]] | ~75 KB | Append-only silent-gap ledger. Never read whole — use `manual-gap.sh` or `grep` by area. |
 | `Plan-Log-Archive-*.md` (3 files) | ~190 KB total | Forensic log history (`2026-12-04` to `2026-12-07`). Do not load unless auditing past PR merges. |
 | [[Plan]] | `< 10 KB` | Live log/issues sheet — still prefer `bash C:/Users/Dan/projects/cockatrice-plans/plan.sh toc\|issues\|log\|claims`. |
-| Retired wave plans (`wave7-plan`..`wave15-plan`, `wave9-next-candidates*`, `plan-wave3..6`, `fable-*-2026-12-05`) | ~9–35 KB each | Superseded by [[Current-Priorities]] and [[wave19-plan]]; read only if explicitly cited. |
+| Retired wave plans (`wave7-plan`..`wave15-plan`, `wave9-next-candidates*`, `plan-wave3..6`, `fable-*-2026-12-05`) | ~9–35 KB each | Superseded by [[Current-Priorities]] and [[wave19-plan]]..[[wave23-plan]]; read only if explicitly cited. |
 | Code repo mega-files (`card_effects_test.cpp`, `server_card_effects.cpp`, `card_script_test.cpp`) | 132–316 KB | Never read whole or append to `card_effects_test.cpp` / `card_script_test.cpp`; use `seam-map.md` + line-range reads. |
 
 ---
 
 ## Active Operations & Reference
-- **[[wave19-plan]]** — Active 16-slice Wave 19 roadmap (`e3d0f6ee8` baseline: *Yuna* unblock -> `24/24` submitted, `#727`/`#743`/`#270`/`#660`/`#545` fixes, top pillars, Webatrice parity).
+- **[[wave19-plan]]** — Active Wave 19 roadmap (`4a120c029` baseline: *Magus Lucea Kane* unblock, `#727`/`#743`/`#270`/`#660`/`#545` fixes, top pillars, Webatrice parity; 1 done, 4 partial/in-flight, 11 unstarted).
+- **[[wave20-plan]]** — Wave 20 roadmap (`~71.3%` $\rightarrow$ **`74.5%` MTG**, **`85.6%`** sub, **`65/65` (100%) priority commanders**, `Prepared`, hidden selector & cross-API giants).
+- **[[wave21-plan]]** — Wave 21 roadmap (`~74.5%` $\rightarrow$ **`77.5%` MTG**, **`87.8%`** sub, generic `Continuous.AddAbility.*`/`AddKeyword`, `targets:none`, `ChangeZone` sweep, `Panharmonicon`).
+- **[[wave22-plan]]** — Wave 22 roadmap (`~77.5%` $\rightarrow$ **`79.8%` MTG**, **`90.0%`** sub, generic `ReplaceWith$` engine, *Mana Drain*/*Arcane Denial*, Imprint, *Sylvan Library*/*Miracle*, `Play`/`MayPlay`, Clones).
+- **[[wave23-plan]]** — Wave 23 roadmap (`~79.8%` $\rightarrow$ **`80.9%` MTG**, **`91.7%`** sub, *Takenuma*/*Crawlspace*/*Nykthos*/*The Ozolith* staples, `Still-Manual` Madness/Foretell closure, Webatrice UX parity).
 - **[[proto-numbers]]** — Reserved protobuf field/command/event numbers across parallel branches.
 - **[[deck-audit]]** — Priority Commander deck coverage audit (73 deduplicated decks: 22 submitted + 51 seed).
 - **[[Still-Manual]]** — Silent partial-automation gaps tracked via `manual-gap.sh`.

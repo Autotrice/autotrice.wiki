@@ -2,30 +2,41 @@
 
 Human-readable summary of card automation across `DanFLewis/cockatrice-commander`.
 
-> **Latest Baseline (`e3d0f6ee8`, 2026-12-11):** `24,412 / 35,471` faces fully automated (**`68.8%`**), `24,380` with anything automated (`68.7%`). Priority decks (`73` deduplicated: `22` submitted + `51` seed) hit **`59 / 65`** commanders full (**`90.8%`**, `23 / 24` submitted) and **`79.2%`** weighted deck-slots full.
+> **Latest Baseline (`4a120c029`, PR `#871`, 2026-12-11):** `24,645 / 35,471` faces fully automated (**`69.5%`**), `24,555` with anything automated (`69.2%`). Priority decks (`73` deduplicated: `22` submitted + `51` seed) hit **`60 / 65`** commanders full (**`92.3%`**, **`24 / 24` submitted FULL!**).
 
 ---
 
-## 1. Latest Full Baseline (`e3d0f6ee8`)
+## 1. Latest Full Baseline (`4a120c029`)
 
 ### All Magic Cards (`34,482` cards / `35,471` faces)
 
-| Metric | Count | Share | Delta vs `09f9de5fc` |
+| Metric | Count | Share | Delta vs `e3d0f6ee8` |
 |---|---:|---:|---:|
-| **Fully automated** | **24,412** | **68.8%** | **+895 (+2.5 pts)** |
-| **Partly automated** | **2,399** | **6.8%** | -195 (-0.5 pts) |
-| **Manual** | **8,660** | **24.4%** | -700 (-2.0 pts) |
-| **Anything automated** | **24,380** | **68.7%** | **+700 (+1.9 pts)** |
-| **Abilities supported** | 25,970 / 36,875 | 70.4% | +998 (+2.6 pts) |
-| **Spell abilities (`SP$`)** | 5,175 / 7,774 | 66.6% | +150 (+2.0 pts) |
+| **Fully automated** | **24,645** | **69.5%** | **+233 (+0.7 pts)** |
+| **Partly automated** | **2,341** | **6.6%** | -58 (-0.2 pts) |
+| **Manual** | **8,485** | **23.9%** | -175 (-0.5 pts) |
+| **Anything automated** | **24,555** | **69.2%** | **+175 (+0.5 pts)** |
+| **Abilities supported** | 26,198 / 36,875 | 71.0% | +228 (+0.6 pts) |
+| **Spell abilities (`SP$`)** | 5,218 / 7,774 | 67.1% | +43 (+0.5 pts) |
 | **Vanilla / no-ability faces** | 2,398 | 6.8% | — |
-| **Vetoed by static/replacement** | 2,110 | 5.9% | -104 |
+| **Vetoed by static/replacement** | 2,056 | 5.8% | -54 |
+
+### Multi-Wave Projected Trajectory (`4a120c029` $\rightarrow$ Wave 23, Collapsed-Seam Roadmap)
+
+| Wave | Plan | Slices | Projected Faces Full | Delta | Submitted / All-73 Decks | Real Blocked Left | Priority Milestone |
+|---|---|---:|---:|---:|---|---:|---|
+| **Baseline** | `#871` (`4a120c029`) | — | `24,645 / 35,471` (`69.5%`) | — | `82.2%` / `81.0%` | `9,992` | `60 / 65` commanders (`24 / 24` submitted full) |
+| **Wave 19 + In-Flight** | [[wave19-plan]] | 16 + 6 WT | `25,284` (`71.3%`) | `+639` | `83.2%` / `81.9%` | `9,333` | `#727`/`#743`/`#270`/`#660`/`#545`, *Magus Lucea Kane* (`61/65`), `ActivationLimit`/`AtEOT` |
+| **Wave 20** | [[wave20-plan]] | 16 | `26,426` (`74.5%`) | `+1,142` | `85.6%` / `84.2%` | `8,191` | **`65 / 65` (100%) commanders**, `Prepared` (`#638`/`#639`), hidden selector & cross-API giants |
+| **Wave 21** | [[wave21-plan]] | 16 | `27,482` (`77.5%`) | `+1,056` | `87.8%` / `86.1%` | `7,135` | Generic `Continuous.AddAbility`/`AddKeyword`, `targets:none`, `ChangeZone` sweep, `Panharmonicon` |
+| **Wave 22** | [[wave22-plan]] | 15 | `28,313` (`79.8%`) | `+831` | **`90.0%`** / `87.6%` | `6,304` | Generic `ReplaceWith$` engine (*Abundance*/*Chekov*), *Mana Drain*/*Sylvan Library*, Imprint, `Play`/Clones |
+| **Wave 23** | [[wave23-plan]] | 13 | **`28,696` (`80.9%`)** | `+383` | **`91.7%` / `89.4%`** | `5,921` | *Takenuma*/*Crawlspace*/*Nykthos*/*The Ozolith* staples, `Still-Manual` Madness/Foretell, Web UX |
 
 ### Priority Commander Decks (`73` deduplicated decks: `22` submitted + `51` seed — `[[deck-audit]]`)
 
 | Metric | Count | Share |
 |---|---:|---:|
-| **Unique commanders full** | **59 / 65** | **90.8%** *(23 / 24 submitted; 6 remaining)* |
+| **Unique commanders full** | **60 / 65** | **92.3%** *(24 / 24 submitted FULL; 5 seed remaining)* |
 | **Weighted deck-slots full** | **5,325 / 6,720** | **79.2%** |
 | **Weighted deck-slots partial** | 460 / 6,720 | 6.8% |
 | **Weighted deck-slots manual** | 935 / 6,720 | 13.9% |
@@ -60,7 +71,7 @@ Out of `11,059` blocked faces: **`834` (`7.5%`)** are strictly non-Commander/she
 | **05. Expressions, Counts & Amounts** | 759 | 344 | 184 | `expr:ChangeZone.ChangeNum` (`66`), `expr:Token.TokenAmount` (`53`), `DividedAsYouChoose` (`27`), `LibraryPosition` (`27`) |
 | **09. Distinct Unimplemented APIs & Mechanics** | 997 | **290** | 263 | Long tail (`ChooseSource` `64`, `NameCard` `53`, `Prepared` `39`, `ChooseNumber` `39`) |
 
-See `[[remaining-blockers-full]]` for the full pillar tables, cross-API parameter diagnostic audit, and rule list, `[[wave19-plan]]` for the active 16-slice roadmap addressing them, and `[[Current-Priorities]]` for live execution status.
+See `[[remaining-blockers-full]]` for the full pillar tables, cross-API parameter diagnostic audit, and rule list, `[[wave19-plan]]`..`[[wave23-plan]]` for the 5-wave roadmap addressing them, and `[[Current-Priorities]]` for live execution status.
 
 ---
 
