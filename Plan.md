@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR #805 RepeatEach Remembered$CardPower/CardToughness/CardManaCost (Sonnet 5.5)
 - PR Drainer (flash): webatrice 0 open; commander reviewed #797-#801 (edited #801 Still manual; #797/#798/#800/#801 already merged, #799 NEEDS_FIX/blocked, #792 blocked, #672 draft); #803 queued (<4 batch) - stopped early
 - PR #803 Dig WithMayLook$ True non-targeted self-exile (Sonnet 5.5)
 - PR #801 Effect OneOff SpellCast + RememberObjects TriggeredCard (Yuna, Sonnet 5.5, 36 reqs, ~$1.89)
