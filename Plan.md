@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- #930 mana-activationlimit: diff reviewed, worker tests pass on head 85d779a7f; also touches server_mana.h; awaiting merge word
 - #929 play-targeted-veto: reviewed, tests rerun on head 85fe95fc4 (4/6/114 pass); awaiting merge word
 - effect-handsize-static: #928 open, tested, awaiting merge
 - PR Drainer: 0 merged; cockatrice-commander HEAD_CI=RED_BUILD (P0_GATE=0, held #924, skipped #672); webatrice #328 already superseded on main (vendor/cockatrice at 916f8f0e8).
