@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w23-tap-explore tap anynumber/explore
 - w23-statics-cast reducecost inline
 - PR Drainer (Flash): merged cockatrice-commander #872,#888,#889,#890,#891 and webatrice #330; deferred webatrice #328 (superseded by #330); skipped draft #672.
 - PR #891 AB$ Mana SubAbility$ (Sonnet); Magus Lucea Kane still blocked on SpellAbilityCast/HasXManaCost copy trigger
