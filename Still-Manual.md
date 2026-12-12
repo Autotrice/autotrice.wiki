@@ -484,3 +484,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | LibraryPosition N>=1 from graveyard (Bookwurm, Screaming Swarm) or Defined other than Self (God-Eternals, Shattered Ego) | ? | library-position-n | 2026-12-12 |
 | open | ChangeZone | Search prompt shows opponents the maximum when ChangeNum comes from Count$ValidLibrary; hide it | ? | valid-library-count | 2026-12-12 |
 | open | Activation | ActivationFirstCombat: a second combat is not told from the first at declare attackers or later, or when the first had no attackers | 33 | activation-once-boast-phases | 2026-12-12 |
+| open | Copy | CopyPermanent of a targeted token (ValidTgts Permanent.token+YouCtrl): copyBlock always refuses; fixed-count forms are still marked supported | ~15 | copy-permanent-computed-count | 2026-12-12 |
