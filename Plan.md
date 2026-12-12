@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- W24 r2: MayPlay AltManaCost
 - W24 r12: multi-die RollDice
 - PR Drainer (flash): merged 0; blocked cockatrice-commander#915 (missing ManaBonusPickTest/batched amount/secondary cost fields vs PR body); deferred webatrice#328 (superseded by #329); skipped draft #672.
 - W24 row1 TapsForMana bonus color pick
