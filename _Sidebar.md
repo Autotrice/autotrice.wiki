@@ -12,6 +12,7 @@
 - [[wave21-plan]]
 - [[wave22-plan]]
 - [[wave23-plan]]
+- [[wave24-plan]]
 - [[proto-numbers]]
 
 ### Data & Archives *(Agents: Do NOT Read Whole)*

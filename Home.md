@@ -17,7 +17,7 @@
 | [[Still-Manual]] | ~75 KB | Append-only silent-gap ledger. Never read whole — use `manual-gap.sh` or `grep` by area. |
 | `Plan-Log-Archive-*.md` (3 files) | ~190 KB total | Forensic log history (`2026-12-04` to `2026-12-07`). Do not load unless auditing past PR merges. |
 | [[Plan]] | `< 10 KB` | Live log/issues sheet — still prefer `bash C:/Users/Dan/projects/cockatrice-plans/plan.sh toc\|issues\|log\|claims`. |
-| Retired wave plans (`wave7-plan`..`wave15-plan`, `wave9-next-candidates*`, `plan-wave3..6`, `fable-*-2026-12-05`) | ~9–35 KB each | Superseded by [[Current-Priorities]] and [[wave19-plan]]..[[wave23-plan]]; read only if explicitly cited. |
+| Retired wave plans (`wave7-plan`..`wave15-plan`, `wave9-next-candidates*`, `plan-wave3..6`, `fable-*-2026-12-05`) | ~9–35 KB each | Superseded by [[Current-Priorities]] and [[wave19-plan]]..[[wave24-plan]]; read only if explicitly cited. |
 | Code repo mega-files (`card_effects_test.cpp`, `server_card_effects.cpp`, `card_script_test.cpp`) | 132–316 KB | Never read whole or append to `card_effects_test.cpp` / `card_script_test.cpp`; use `seam-map.md` + line-range reads. |
 
 ---
@@ -28,6 +28,7 @@
 - **[[wave21-plan]]** — Wave 21 roadmap (`~74.5%` $\rightarrow$ **`77.5%` MTG**, **`87.8%`** sub, generic `Continuous.AddAbility.*`/`AddKeyword`, `targets:none`, `ChangeZone` sweep, `Panharmonicon`).
 - **[[wave22-plan]]** — Wave 22 roadmap (`~77.5%` $\rightarrow$ **`79.8%` MTG**, **`90.0%`** sub, generic `ReplaceWith$` engine, *Mana Drain*/*Arcane Denial*, Imprint, *Sylvan Library*/*Miracle*, `Play`/`MayPlay`, Clones).
 - **[[wave23-plan]]** — Wave 23 roadmap (`~79.8%` $\rightarrow$ **`80.9%` MTG**, **`91.7%`** sub, *Takenuma*/*Crawlspace*/*Nykthos*/*The Ozolith* staples, `Still-Manual` Madness/Foretell closure, Webatrice UX parity).
+- **[[wave24-plan]]** — Wave 24 **`Still-Manual` Burn-Down** (14 slices: `RestrictValid$` mana, `MayPlay` cost overrides, non-EOT pumps, Disguise Ward `{2}`, `GainControl` attached, Finality counters, *River's Rebuke*, Commander Ninjutsu, Suspend X, MustBlock, Phasing, reconnect sync).
 - **[[proto-numbers]]** — Reserved protobuf field/command/event numbers across parallel branches.
 - **[[deck-audit]]** — Priority Commander deck coverage audit (73 deduplicated decks: 22 submitted + 51 seed).
 - **[[Still-Manual]]** — Silent partial-automation gaps tracked via `manual-gap.sh`.

@@ -31,6 +31,7 @@ Human-readable summary of card automation across `DanFLewis/cockatrice-commander
 | **Wave 21** | [[wave21-plan]] | 16 | `27,482` (`77.5%`) | `+1,056` | `87.8%` / `86.1%` | `7,135` | Generic `Continuous.AddAbility`/`AddKeyword`, `targets:none`, `ChangeZone` sweep, `Panharmonicon` |
 | **Wave 22** | [[wave22-plan]] | 15 | `28,313` (`79.8%`) | `+831` | **`90.0%`** / `87.6%` | `6,304` | Generic `ReplaceWith$` engine (*Abundance*/*Chekov*), *Mana Drain*/*Sylvan Library*, Imprint, `Play`/Clones |
 | **Wave 23** | [[wave23-plan]] | 13 | **`28,696` (`80.9%`)** | `+383` | **`91.7%` / `89.4%`** | `5,921` | *Takenuma*/*Crawlspace*/*Nykthos*/*The Ozolith* staples, `Still-Manual` Madness/Foretell, Web UX |
+| **Wave 24** | [[wave24-plan]] | 14 | `~28,696` *(silent gaps)* | — | *(partial $\rightarrow$ full quality)* | — | `Still-Manual` burn-down: `RestrictValid$` mana, `MayPlay` costs, Disguise Ward, Finality, Ninjutsu, reconnect sync |
 
 ### Priority Commander Decks (`73` deduplicated decks: `22` submitted + `51` seed — `[[deck-audit]]`)
 
@@ -71,7 +72,7 @@ Out of `11,059` blocked faces: **`834` (`7.5%`)** are strictly non-Commander/she
 | **05. Expressions, Counts & Amounts** | 759 | 344 | 184 | `expr:ChangeZone.ChangeNum` (`66`), `expr:Token.TokenAmount` (`53`), `DividedAsYouChoose` (`27`), `LibraryPosition` (`27`) |
 | **09. Distinct Unimplemented APIs & Mechanics** | 997 | **290** | 263 | Long tail (`ChooseSource` `64`, `NameCard` `53`, `Prepared` `39`, `ChooseNumber` `39`) |
 
-See `[[remaining-blockers-full]]` for the full pillar tables, cross-API parameter diagnostic audit, and rule list, `[[wave19-plan]]`..`[[wave23-plan]]` for the 5-wave roadmap addressing them, and `[[Current-Priorities]]` for live execution status.
+See `[[remaining-blockers-full]]` for the full pillar tables, cross-API parameter diagnostic audit, and rule list, `[[wave19-plan]]`..`[[wave24-plan]]` for the 6-wave roadmap addressing them, and `[[Current-Priorities]]` for live execution status.
 
 ---
 
