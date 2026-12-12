@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR Drainer: merged cockatrice-commander#898 (#899 already merged); blocked #902 (missing server-level tests + Creature-only finality check); deferred webatrice#328 (superseded by #329); skipped draft #672.
 - w24-disguise-ward #903
 - w24-finality-etb #902
 - w24-zoneall-dig #901
