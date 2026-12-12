@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-12 PR-DRAINER (Claude): merged #959, #961; fixed none; blocked none
 - - 2026-12-12 PR-DRAINER (Claude): merged #952 #953 #954 #955 #956 #957 #958, web #332; fixed none; blocked none
 - Pump infect, wither, landwalk, toxic (#961)
 - CounterRemoved triggers (#959)
