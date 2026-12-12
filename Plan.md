@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR #812 fix dc2fa511f UntapAll + phasing + execute check (Sonnet 5.5)
 - PR #818 Mode$ UnspentMana static (Sonnet 5.5)
 - PR #817 CopyPermanent SetColor$ (Sonnet 5.5, 22 reqs, ~$0.59 actual)
 - PR #816 Dig Imprint$ True (Sonnet 5.5)
