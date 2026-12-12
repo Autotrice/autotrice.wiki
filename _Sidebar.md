@@ -7,6 +7,7 @@
 ### Active Operations
 - [[Plan]]
 - [[Agent-Rules]]
+- [[wave19-plan]]
 - [[wave15-plan]]
 - [[proto-numbers]]
 

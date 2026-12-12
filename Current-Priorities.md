@@ -2,8 +2,7 @@
 
 Live operational priorities across `DanFLewis/cockatrice-commander` (`commander-rules`) and `DanFLewis/webatrice` (`main`).
 
-> **Full Wiki Audit Baseline (`09f9de5fc`, 2026-12-09):** `23,517 / 35,471` faces full (**`66.3%`**), `11,126` real Commander-eligible blocked faces (`+ 828` shelved). Priority decks (`68` deduplicated): **`49 / 60`** commanders full, **`78.1%`** weighted deck-slots full.
-> **Snapshot Status (2026-12-10):** Intermediate local regen (`1aa48ea24`, 05:08 CST) reached **`23,880 / 35,471` (`67.3%` anything automated, `21,347` = `60.2%` all-automated abilities)**, and Waves 15–18 have since merged ~50 PRs through `#735` (fresh `regen-coverage.sh` + `deck_audit_driver` refresh due).
+> **Refreshed Baseline (`e3d0f6ee8`, 2026-12-11):** `24,412 / 35,471` faces full (**`68.8%`**), `25,970 / 36,875` abilities supported (**`70.4%`**), `10,225` real Commander-eligible blocked faces (`+ 834` shelved). Priority decks (`73` deduplicated): **`59 / 65`** commanders full (**`23 / 24`** submitted), **`79.2%`** weighted deck-slots full (`[[deck-audit]]`).
 
 ---
 
@@ -13,31 +12,34 @@ Live operational priorities across `DanFLewis/cockatrice-commander` (`commander-
 
 ---
 
-## P1 — Open PRs & Active Wave 15–18 Queue
-- **Open PRs (2026-12-10):**
-  - `#734` (`w18-magar-replacement`: `StaticEffect` grants exile-instead-of-leaving)
-  - `#725` (Initiative / Undercity venturing + `Dig WithCounters` — `#637` waits on this)
-  - `#672` (draft `valid-selector-monocolor` — leave alone; owns `valid_selector.cpp`)
-- **Recent Wave Progress (Waves 15–18):**
-  - **Wave 15 (`#673`–`#712`):** *Strefan* lost-life count, *Bumi* extra-combat delayed trigger, *Beamtown* delayed exile, *Aminatou* gain-control direction, blocker root-cause attribution, `EffectStatic` durations, `Phase` intervening-if & `ValidPlayer` gates, `Exploit`, `PersistentMana`, `ChangeZone` self/`DefinedPlayer`/face-down, `DamageSource$` forms.
-  - **Wave 16 (`#713`–`#717`):** Token-amount expressions, Magar `StaticEffect$` grants, combat-prevention-to-token (*Inkshield* shape), remembered-token sweeps/pump/attach, `RepeatEach ChooseEach` (*Tragic Arrogance*).
-  - **Wave 17 (`#723`–`#724`):** `RepeatEach StartingWith$` turn order, Magar animate-noted-card + copy cast.
-  - **Wave 18 & Feature Slices (`#718`, `#726`, `#731`–`#735`):** `KW-OVERLOAD` (`#718`, *Cyclonic Rift*), filter-land mana fix (`#731`), `ChangeType$ EACH` library search (`#732`), extra-phase step triggers (`#733`), Magar exile replacement (`#734`, open), prerelease pools & Swiss pairing (`#726`, `#735`).
-- **Immediate Next Queue (`orchestrator-state.md`):**
-  1. **Refresh coverage & `[[deck-audit]]`** (`regen-coverage.sh` + `deck_audit_driver` — *Strefan*, *Bumi*, *Beamtown*, and ~50 Wave 15–18 PRs merged since `09f9de5fc`).
-  2. **Wave 18 & PR follow-ups:** Magar return-to-hand cost leaves skipping `moveVerdict`/`ChangeZone` (`#734`), `EACH` search from non-library zones (`#732`), `#637` arrowless aura attach target-pick (after `#725` merges), `#692` *Emergent Sequence* overcount.
-  3. **Next pillar & commander slices:** *Ojer Axonil* (`ChangeZone TriggeredCard + Transformed`), `ChangeZone.WithCounters`, `Pump.Duration` & `PumpZone$`, remembered tokens read by `Effect`/`DelayedTrigger`/`PutCounterAll`, non-combat prevention-to-token (*Ria Ivor* form), history counts for `Phase CheckSVar`, *Intrepid Paleontologist*, *Yarus* (`TurnFaceUp`), `Continuous.AddTrigger`, `#720` Prerelease follow-ups.
-  4. **Parked / lower priority:** *Lorehold* miracle, *Yurlok* `ManaBurn`, *Mendicant* speed, *Magus Lucea Kane* delayed copy.
+## P1 — Open PRs, Commander Closure & Player Bug Fixes (`[[wave19-plan]]` Track 1)
+- **Open PRs (`cockatrice-commander`, 2026-12-11 21:50 CST):**
+  - `#832` (`Debuff: RemoveAllAbilities`), `#831` (`Continuous EffectZone$ Battlefield`), `#830` (`COV-REGEN` from `e3d0f6ee8`), `#829` (`Phase Revolt/Delirium`), `#828` (`DamageDone damage-to-counters`), `#827` (`Goad Duration$ Permanent`), `#826` (`PutCounter RememberCards/RememberPut`), `#815` (`PeekAndReveal`), `#792` (`Condition$ Blessing`), `#672` (draft `MonoColor`).
+- **In-flight branches (`orchestrator-state.md`):** `static-reducecost-amount-x`, `static-mayplay-expand`, `gaincontrol-durations`, `changezone-attached-to` (plus queued `continuous-goad-effectzone`, `static-assign-no-combat-damage`).
+- **Remaining 6 blocked commanders (`[[deck-audit]]` `## b.`):**
+  1. ***Yuna, Grand Summoner*** (sub, 1 blocker: `param:SubAbility` on `AB$ Mana`) $\rightarrow$ **`[[wave19-plan]]` Row 1** (*unblocks `24 / 24` submitted commanders + shared with *Magus Lucea Kane**).
+  2. *Lorehold, the Historian* (seed, 1: `zone:Continuous.AffectedZone.Hand`)
+  3. *Magus Lucea Kane* (seed, 1: `param:SubAbility`) $\rightarrow$ **Row 1 prereq**
+  4. *Yurlok of Scorch Thrash* (seed, 1: `static:ManaBurn`)
+  5. *Mendicant Core, Guidelight* (seed, 2: `Continuous.AddTrigger`, `Continuous.Condition`) $\rightarrow$ **Row 12**
+  6. *Yarus, Roar of the Old Gods* (seed, 4: `TurnFaceUp`, `ConditionDefined`, `faceDown`, `valid:Permanent`)
+- **Active Player Bugs pulled into `[[wave19-plan]]` Rows 2–4:**
+  - `commander#727` — *Watery Grave* / shockland `UnlessCost$ PayLife<2>` skipped on library fetch (`ChangeZone` from library) $\rightarrow$ **Row 2**.
+  - `commander#743` (*Grand Crescendo* `TokenAmount$ X` via `Count$xPaid`) & `webatrice#270` (*Pest Infestation* `Destroy TargetMax$ X`) $\rightarrow$ **Row 3**.
+  - `commander#660` (*Dowsing Dagger* `0/1` vs `0/2` token display mismatch) & `commander#545` (`Command_UndoResolve` enters `SpellCast` block) $\rightarrow$ **Row 4**.
 
 ---
 
-## P2 — Pillar Roadmap Reference (`[[wave15-plan]]`)
-- `[[wave15-plan]]` holds the 8-pillar roadmap guiding Waves 15–18 (`92.4%` of real blocked faces touch 8 cross-cutting engine pillars).
-- Prior wave plans (`[[wave10-plan]]`, `[[wave11-plan]]`, and earlier wave docs) are archived under `[[Home]]` for historical reference only.
+## P2 — Active Wave 19 Pillar-First Backlog (`[[wave19-plan]]`)
+- **Immediately disjoint slices (launchable now):**
+  - **Row 1 `W19-MANA-SUBABILITY-YUNA`:** `AB$ Mana | SubAbility$` (*Yuna* $\rightarrow$ `24/24` submitted, `31` sole faces).
+  - **Row 7 `W19-UNLESS-PAYER-PLAYER-AND-DEFINED-MANA`:** `unless:payer:Player` + `defined:Mana` (`32` combined sole faces).
+  - **Row 16 `W19-WEB-HAND-ACTIVATION-AND-FETCH-UX`:** Webatrice repo (`#278` *Gideon's Memorial* hand activation, `#635` fetchland duplicate popups, `#731` filter-land multi-color mana picker).
+- **Serialized Pillar Tracks (Rows 5–6, 8–15 in `[[wave19-plan]]`):** Activation middleware (`ActivationPhases$`/`PlayerTurn$`/`ActivationLimit`), `targets:many` + `Counter.TargetValidTargeting`, `SpellCast/AbilityCast.ValidSA` + `RolledDie`, `ChangeZone` `ChangeNum`/`LibraryPosition`/`WithCounters`/`Origin.Stack+Parent`, `PutCounter` LKI + `AtEOT`, `Continuous.AddTrigger+AddSVar`/`AddStaticAbility`/`RemoveLandTypes`, `NameCard` + `valid:You`/`wasCast`.
 
 ---
 
-## P3 — Webatrice Parity & Open Issues
-- **Web mana picker:** Currently applies one color to all mana, blocking filter lands (`#731` follow-up for mixed `{U}{B}` choices).
-- Keep `vendor/cockatrice` submodule bumps synced after `.proto` changes merge on `commander-rules`.
-- Triage and drain open `webatrice` PRs & player-submitted issues/gaps via `pr-triage-lite` and `triage-submissions.sh`.
+## P3 — Webatrice Parity & Separate Epics
+- **Wave 19 Track 5 (`Row 16`):** `webatrice#278` (`ActivationZone$ Hand`), `commander#635` (fetchland popups), filter-land mixed mana picker (`Still-Manual` L460 / `#731`); keep `webatrice#260` (play from revealed library top) queued behind server `ValidZone$ Library` / `MayLookAt`.
+- **Separate Epics (tracked outside rules waves):** Auth enforcement (`commander#771`–`#779` + `webatrice#316`/`#318`/`#320`), Proxy art uploads (`webatrice#277`), Live Status Dashboard (`commander#556`), `Prepared` (`commander#638`/`#639`).
+- Keep `vendor/cockatrice` submodule bumps synced after `.proto` changes merge on `commander-rules`, and drain PRs via `pr-triage-lite`.
