@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR #811 DigUntil ValidTgts/Shuffle (Sonnet 5.5, 28 reqs, ~$1.09)
 - PR #810 CantBeCast Phases/OnlySorcerySpeed (Sonnet 5.5, 17 reqs, ~$0.53)
 - PR #809 mana SubCounter<N/TYPE> (Sonnet 5.5)
 - PR #799 fix b5805f350 qualifier dot (Sonnet 5.5, 14 reqs, ~$0.19)
