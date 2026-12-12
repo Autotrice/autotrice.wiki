@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR #788 DB$ Discard Defined$ Targeted/TargetedPlayer/TargetedOrController
 - PR #787 PowerUp$ True once-per-stay + ETB mana cost reduction
 - PR #785 Continuous Condition/CheckSVar/IsPresent on CDA P/T statics
 - PR #784 ChangeZone WithCounters on TriggeredCard/Transformed (Broodmoth, Kastral, Ojer Axonil)
