@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w22-mayplay-toplib MayPlay Permanent valid
 - PR Drainer (flash): merged cockatrice-commander #848 (44b56ff0d), #870 (0bfe7ffd4); deferred webatrice #328 (superseded by #329); skipped cockatrice-commander #672 (draft). HEAD_CI: commander=RED_TESTS, webatrice=GREEN.
 - PR Drainer: merged 11 cockatrice-commander (#828,#837,#835,#836,#844,#838,#843,#826,#846,#847,#830); #845 merged externally while fixing in pr-fix-1; skipped #792 (blocked), #672 (draft), webatrice#328 (superseded by #329)
 - fix-728 gap-log live flush + SIGTERM: PR #848
