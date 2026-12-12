@@ -473,3 +473,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Continuous grants | AddTrigger statics gated on ChosenMode<X> (chosen mode not tracked), Condition$ MaxSpeed, PairedWith/Paired | ~40 | grant-addtrigger | 2026-12-10 |
 | open | Counters | RemoveCounter RememberRemoved/RememberAmount, ReplaceCount amounts, Choices$ forms | ? | removecounter-amount | 2026-12-10 |
 | open | Triggers | Mode$ Always with LifeTotal$/LifeAmount$, ResolvingCheck$, or TriggerZones$ other than Battlefield | ? | state-trigger-always | 2026-12-10 |
+| open | Combat | CantAttack CheckSVar$ gates needing a PlayerCountPropertyYou$ history SVar (e.g. Bloodcrazed Goblin's DamageToOppsThisTurn) stay manual until count_expr.cpp (claimed by batched-damage-opponents-attacked) adds that read | ~2 | static-cantattack-combat | 2026-12-11 |
