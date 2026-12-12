@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- fix-728 gap-log live flush + SIGTERM: PR #848
 - PR #847 immediate-trigger-remember (Sonnet 5.5)
 - PR #838 fix d84a2caf7 (Sonnet 5.5)
 - PR #826 fix (Sonnet 5.5)
