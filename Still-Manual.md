@@ -467,7 +467,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | ChangeZone | DefinedPlayer$ Remembered/Player.IsRemembered/RememberedController/ChosenPlayer; Imprint or library remember on another player's pick | ~61 | changezone-definedplayer | 2026-12-10 |
 | open | Mana | web mana dialog has no X picker for storage lands (takes every counter); fixed-count SubCounter<1/CHARGE> mana costs | ~14 | storage-land-mana | 2026-12-10 |
 | open | ChangeZoneAll | exile origin: face-down exiled cards; ExiledWithSource when the source also exiles via Dig/cost; IsImprinted/IsTriggerRemembered/ChosenCard; undo drops exile counters | ? | zone-all-from-exile | 2026-12-10 |
-| open | Counts | TriggerCount$DamageAmount on batched DamageDoneOnce triggers | 5 | token-amount-counts | 2026-12-10 |
+| done #790 | Counts | TriggerCount$DamageAmount on batched DamageDoneOnce triggers | 5 | token-amount-counts | 2026-12-10 |
 | open | Counts | OpponentsAttackedThisTurn/ThisCombat: turn history lacks defending players | 11 | token-amount-counts | 2026-12-10 |
 | open | Effect | Effect triggers still manual when they read the remembered set in their Execute chain, or via SpellCast/LandPlayed/Damage/Phase modes; replacement:remembered (Untap hold, die-exile redirect, enters-with-counters) needs effect_support.cpp and new durations | ~270 | effect-remembered | 2026-12-10 |
 | open | Continuous grants | AddTrigger statics gated on ChosenMode<X> (chosen mode not tracked), Condition$ MaxSpeed, PairedWith/Paired | ~40 | grant-addtrigger | 2026-12-10 |
