@@ -481,3 +481,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Replacements | an enter-tapped question (pay life / reveal) that times out or is superseded by another resolve leaves the permanent untapped | ~30 | fix-727-shockland-fetch | 2026-12-12 |
 | open | Combat | CantBlockBy: CheckSVar MostProminentCreatureType/HighestValid/CommittedCrime, NoAbilities, ValidDefender rad, cmcEven | ~7 | static-cantblockby | 2026-12-12 |
 | open | Mana ability SubAbility | Riders still manual: Effect doesn't-untap (10 lands), mana batteries DB$ Mana Amount$ X, Magus Lucea Kane SpellAbilityCast/HasXManaCost copy, Solar Array, Chocobo Camp, Codie, Rainbow Vale, EndOfTurn, ImmediateTrigger | ~25 | mana-subability | 2026-12-12 |
+| open | ChangeZone | LibraryPosition N>=1 from graveyard (Bookwurm, Screaming Swarm) or Defined other than Self (God-Eternals, Shattered Ego) | ? | library-position-n | 2026-12-12 |
