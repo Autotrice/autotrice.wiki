@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Computed DividedAsYouChoose totals (#966)
 - Computed amounts for Amass/Surveil/Manifest/Incubate (#965); next: computed 0 should do nothing (Amass 0 still makes an Army)
 - Declined trigger offers keep the turn's use (Valiant, ActivationLimit) (#964); follow-up: stale comments, prompt-decline test
 - Library counts refused where the board never lists the library; fixes two base tests (#963)
