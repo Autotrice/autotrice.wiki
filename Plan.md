@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR #821 fix 2a097e427 activationHasFlash affectsCaster (Sonnet 5.5)
 - PR Drainer: 0 merged; commander-rules HEAD_CI=PENDING (last RED_TESTS) 6 open (#813,#815,#816,#820,#821 claimed in flight, #792 BLOCKED, #672 draft); webatrice HEAD_CI=GREEN #328 DEFERRED (superseded by #329).
 - PR #820 fix offBattlefield + !ExiledWithSource + undo restore (Sonnet 5.5)
 - PR #816 fix Dig Imprint SP$ refusal + TABLE + skipUnmoved (Sonnet 5.5)
