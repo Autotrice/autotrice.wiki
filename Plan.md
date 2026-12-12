@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Pump infect, wither, landwalk, toxic (#961)
 - CounterRemoved triggers (#959)
 - Boast, GameActivationLimit, ActivationPhases (#958)
 - Cast-from-exile, not-cast-from-hand, hasXCost selector props (#957)
