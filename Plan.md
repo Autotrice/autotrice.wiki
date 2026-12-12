@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Cast-from-exile, not-cast-from-hand, hasXCost selector props (#957)
 - Animate Defined ParentTarget (#956)
 - f3-goad-static PR #955 open; claim released (5h 66% / wk 19%)
 - f4-restricted-read PR #952 open; claim released (5h 66% / wk 19%)
