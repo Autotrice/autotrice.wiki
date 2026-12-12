@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- f4-restricted-read PR #952 open; claim released (5h 66% / wk 19%)
 - Attacking returns from graveyard (#954)
 - - 2026-12-12 PR-DRAINER (Claude): fixed and merged #950 (library counts no longer shown to opponents in prompts)
 - replacement_order_test link fix (CI); PR 951
