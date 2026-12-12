@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR #791 MoveCounter two-target form (Resourceful Defense)
 - PR #790 DamageDoneOnce DamageAmount + OpponentsAttackedThisCombat
 - PR #789 CantAttack Target$ Player.attackedBySourceThisTurn (Bloodthirster, Port Razer)
 - PR Drainer: #785 fixed PtStaticsTest (2d9591c3d) and squash-merged; #783/#784 and webatrice#324 already merged before merge step; #672 draft skipped.
