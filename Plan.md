@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR #845 mana-defined-player (Sonnet 5.5)
 - PR #828 fix 94e0db02d (Sonnet 5.5)
 - PR #846 changezoneall-defined (Sonnet 5.5)
 - PR #844 count-expr-validexile-math (Sonnet 5.5)
