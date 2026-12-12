@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Animate Colors ChosenColor; no stored colour skips the whole Animate
 - - 2026-12-12 PR-DRAINER (Claude): merged #963 #964 #965 #966 #962; fixed none; blocked none
 - Computed DividedAsYouChoose totals (#966)
 - Computed amounts for Amass/Surveil/Manifest/Incubate (#965); next: computed 0 should do nothing (Amass 0 still makes an Army)
