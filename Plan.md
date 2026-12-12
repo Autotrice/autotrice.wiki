@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- #933 tap-power-value: worker tests pass on head c0a540ad5; awaiting merge word
 - #931 valiant: diff reviewed, worker tests pass on head cc10371dd; awaiting merge word
 - #930 mana-activationlimit: diff reviewed, worker tests pass on head 85d779a7f; also touches server_mana.h; awaiting merge word
 - #929 play-targeted-veto: reviewed, tests rerun on head 85fe95fc4 (4/6/114 pass); awaiting merge word
