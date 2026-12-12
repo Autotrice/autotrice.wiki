@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR #795 Animate Triggers$ grants:Triggers.leaves (Malakir Rebirth, Fake Your Own Death)
 - PR #794 ChangeZone Mandatory$ on targeted ChangeZone
 - PR #793 PlayerCountPropertyYou$DamageToOppsThisTurn (Bloodcrazed Goblin)
 - PR #792 Condition$ Blessing (10+ permanents)
