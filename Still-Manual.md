@@ -482,3 +482,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Combat | CantBlockBy: CheckSVar MostProminentCreatureType/HighestValid/CommittedCrime, NoAbilities, ValidDefender rad, cmcEven | ~7 | static-cantblockby | 2026-12-12 |
 | open | Mana ability SubAbility | Riders still manual: Effect doesn't-untap (10 lands), mana batteries DB$ Mana Amount$ X, Magus Lucea Kane SpellAbilityCast/HasXManaCost copy, Solar Array, Chocobo Camp, Codie, Rainbow Vale, EndOfTurn, ImmediateTrigger | ~25 | mana-subability | 2026-12-12 |
 | open | ChangeZone | LibraryPosition N>=1 from graveyard (Bookwurm, Screaming Swarm) or Defined other than Self (God-Eternals, Shattered Ego) | ? | library-position-n | 2026-12-12 |
+| open | ChangeZone | Search prompt shows opponents the maximum when ChangeNum comes from Count$ValidLibrary; hide it | ? | valid-library-count | 2026-12-12 |
