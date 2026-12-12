@@ -478,3 +478,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Statics | Continuous AffectedZone$ Graveyard AddKeyword (Flashback/Unearth/Escape/Retrace/Scavenge/Embalm): granted keywords need face-less AltCastSpec in server_mana/server_card_effects + graveyard keyword evaluation | ~25 | static-continuous-graveyard | 2026-12-11 |
 | open | Counters | PutCounter Defined$ TriggeredSourceLKICopy with RememberCards$/IsPresent$/ConditionDefined$ on the source, and non-DamageDone triggers | ~3 | putcounter-source-ateot | 2026-12-12 |
 | open | Delayed effects | AtEOT$ on Animate/ChangeZone/CopyPermanent/Token leftovers (needs animate_spec + zone handlers, held by #872) | ~16 | putcounter-source-ateot | 2026-12-12 |
+| open | Replacements | an enter-tapped question (pay life / reveal) that times out or is superseded by another resolve leaves the permanent untapped | ~30 | fix-727-shockland-fetch | 2026-12-12 |
