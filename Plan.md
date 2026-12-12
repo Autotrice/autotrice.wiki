@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR #785 Continuous Condition/CheckSVar/IsPresent on CDA P/T statics
 - PR #784 ChangeZone WithCounters on TriggeredCard/Transformed (Broodmoth, Kastral, Ojer Axonil)
 - PR #783 replacement:remembered (RememberedEntersWithCounters + GraveyardRedirect)
 - P0 CI-fix: PR #781 parseTally before CountExpr in cost_modifier.cpp
