@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR #799 Mode$ CounterPlayerAddedAll (Sonnet 5.5, 27 reqs, ~$0.84)
 - PR #798 CopyPermanent Defined$ Remembered (Sonnet 5.5, 22 reqs, ~$0.84)
 - Drained #793, #794, #795, #796; deferred #791, #792
 - PR #797 ChangeZoneAll ValidTgts$ Player Origin$ Battlefield (Rivers Rebuke)
