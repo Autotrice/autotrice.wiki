@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- test-only: copy_count_test expectation updated after #1001
 - IsMonstrous and AttachedTo <card type> selectors
 - recruit: draw, discard, Human Soldier token on a nonland discard
 - - 2026-12-12 PR-DRAINER (Claude): merged #999, #1001; fixed none; blocked none
