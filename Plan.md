@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-13 PR-DRAINER (Claude): merged #1055; fixed none; blocked none. Follow-up (already in base before #1055, read from code, no test): grantedKeywordsOf second pass returns without deferring a grant it can't decide, so a withoutX grant can still answer Yes when that grant might add X
 - - 2026-12-13 PR-DRAINER (Claude): merged #1052, #1053; fixed none; blocked none
 - - 2026-12-13 PR-DRAINER (Claude): merged #1051
 - - 2026-12-13 PR-DRAINER (Claude): merged #1046, #1049, #1050; fixed none; blocked none new (#1047 still blocked, head unchanged)
