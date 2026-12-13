@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- DigUntil GainControl True: found card enters under the caster; Jhoira, Smeagol, Telemin Performance, Atla Palani, Dreamshaper Shaman supported. Follow-up: zone_handler.cpp ~460 and zone_all_handler.cpp:212 move as the owner, so enters triggers are probably skipped when the caster takes the card
 - IsMonstrous and AttachedTo <card type>; Crown of the Ages, Kitsune Mystic supported; Aura Graft now refused
 - - 2026-12-12 PR-DRAINER (Claude): merged #1014, #1013, #1004; fixed none; blocked none
 - Defined TriggeredBlocker for Destroy, Pump and PutCounter; Sylvan Basilisk, Dwindle, No Quarter, Quagmire Lamprey supported; Battle Cry and Gift of the Woods manual
