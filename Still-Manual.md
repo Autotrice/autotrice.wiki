@@ -488,3 +488,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Scry | Optional$ Scry with Defined$ Opponent/Player: the resolver asks the caster, not each player (Eager Construct, Myr Custodian run this way; Kaya, Intangible Slayer stays manual) | 3 | look-defaults-dig-multiple | 2026-12-12 |
 | open | Turn structure | SkipPhase with Defined$ TriggeredTarget (Blinding Angel, "that player skips their next combat phase"): needs a scope-aware line in script_support.cpp checkAbilityLink | ? | skip-phase | 2026-12-12 |
 | open | Turn structure | SkipPhase \| Step$ Untap (Brine Elemental, Shisato) and Phase$ Main (Fatespinner) | ? | skip-phase | 2026-12-12 |
+| open | Turn structure | SkipPhase: clients show no pending phase skip, and a manual jump past draw or combat does not use one up | ? | skip-phase | 2026-12-12 |
