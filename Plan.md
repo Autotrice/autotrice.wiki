@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- RemoveCounter UpTo: zero to N counters, fixed N, one permanent; computed N, several targets and RememberRemoved stay manual
 - - 2026-12-12 PR-DRAINER (Claude): merged #1005, #1006; fixed none; blocked none (#1004 left with its slice: AttachNonSpellTest.SupportCheck)
 - released by 22:05 run, PR open; 5h 71% wk 32%
 - released by 22:05 run, PR open; 5h 71% wk 32%
