@@ -46,6 +46,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 
 ## Log
 - released by 22:05 run, PR open; 5h 71% wk 32%
+- released by 22:05 run, PR open; 5h 71% wk 32%
 - test-only: copy_count_test expectation updated after #1001
 - IsMonstrous and AttachedTo <card type> selectors
 - recruit: draw, discard, Human Soldier token on a nonland discard
