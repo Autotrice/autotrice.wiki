@@ -493,3 +493,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Damage | CantPreventDamage on the spell itself (ValidSource$ Spell.Self, CheckSVar), on remembered creatures (Affected$ IsRemembered), and an Effect in a Charm mode, trigger or ability whose card also deals damage | 5 | cant-prevent-damage | 2026-12-12 |
 | open | Damage | Damage that can't be prevented against a permanent whose line prevents damage and puts counters or makes tokens: the damage is sent by hand | ? | cant-prevent-damage | 2026-12-12 |
 | open | Damage | NoPrevention$ True on DealDamage is accepted but not applied: shields and prevent lines still reduce that damage | 13 | cant-prevent-damage | 2026-12-12 |
+| open | Damage | Fight and each-creature damage still refuse when the victim has a prevention shield, even if the damage can't be prevented | ? | cant-prevent-damage | 2026-12-12 |
