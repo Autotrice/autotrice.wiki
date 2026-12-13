@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-13 PR-DRAINER (Claude): merged #1034, #1035; fixed none; blocked none
 - - 2026-12-13 PR-DRAINER (Claude): merged commander #1033, webatrice #341; fixed none; blocked none
 - - 2026-12-13 PR-DRAINER (Claude): merged #1018 #1030 #1029 #1031 #1032; fixed none; blocked none
 - - 2026-12-13 PR-DRAINER (Claude): merged #1025 #1026 #1027 #1028; fixed none; blocked none (#1018 skipped: GapGuardTest failure still open, branch checked out by its slice)
