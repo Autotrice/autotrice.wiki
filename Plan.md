@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- RepeatEach per-player counts for LoseLife/DealDamage; Sacrifice.Amount stays refused
 - triggered player forms on Poison/RevealHand/Reveal/SkipPhase; diff reviewed, tests pass
 - mana abilities that tap another permanent (tapXType<1>); diff reviewed, tests pass
 - choose any number of colours / random colour for Animate; diff reviewed, tests pass
