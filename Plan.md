@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Mana Defined TriggeredPlayer; Blinkmoth Urn and Belbe amounts not tested on the server
 - computed NumCopies on CopyPermanent; follow-up: fixed-count targeted-token copies are marked supported but the handler refuses them
 - records the one blocker on AttackerBlockedByCreature offers; parts b and c consume it
 - OppNonTriggeredTarget: each other opponent on damage triggers; no end-to-end DamageAll trigger test
