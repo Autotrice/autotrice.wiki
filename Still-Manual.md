@@ -499,3 +499,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Copy | CopyPermanent RememberTokens$ with a later link reading the tokens (needs token-group registration for handler steps in server_card_effects.cpp) | ~18 | copy-remember-readers | 2026-12-13 |
 | open | Copy | Clone Duration$ (needs the shared duration record in effect_duration.h) | 65 | clone-duration | 2026-12-13 |
 | open | Statics | Protection with trailing exception, cardColors/NotedType/Player protection, Landwalk ChosenType/YourBasic, Ward:X/Sac, Afterlife/Annihilator/Flanking grants | ? | grant-param-keywords-rest | 2026-12-13 |
+| open | ChangeZone | computed LibraryPosition X; Stack+Defined Parent to Hand/Library; random library pick (see note-w19-9-measured.md) | ~4+36+16 | changezone-computed | 2026-12-13 |
