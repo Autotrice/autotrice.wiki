@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- Defined TriggeredBlocker for Destroy, Pump and PutCounter; Sylvan Basilisk, Dwindle, No Quarter, Quagmire Lamprey supported; Battle Cry and Gift of the Woods manual
 - Protection Gains Choice: colorless and card-type choices; 6 sample cards supported
 - Optional scry/surveil for other players is manual again (the caster was asked for everyone): Eager Construct, Myr Custodian, Model of Unity
 - CantPreventDamage static (permanent and Effect forms): 16 cards fully supported; NoPrevention on DealDamage still unread
