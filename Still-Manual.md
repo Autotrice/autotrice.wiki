@@ -486,3 +486,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Activation | ActivationFirstCombat: a second combat is not told from the first at declare attackers or later, or when the first had no attackers | 33 | activation-once-boast-phases | 2026-12-12 |
 | open | Copy | CopyPermanent of a targeted token (ValidTgts Permanent.token+YouCtrl): copyBlock always refuses; fixed-count forms are still marked supported | ~15 | copy-permanent-computed-count | 2026-12-12 |
 | open | Scry | Optional$ Scry with Defined$ Opponent/Player: the resolver asks the caster, not each player (Eager Construct, Myr Custodian run this way; Kaya, Intangible Slayer stays manual) | 3 | look-defaults-dig-multiple | 2026-12-12 |
+| open | Turn structure | SkipPhase with Defined$ TriggeredTarget (Blinding Angel, "that player skips their next combat phase"): needs a scope-aware line in script_support.cpp checkAbilityLink | ? | skip-phase | 2026-12-12 |
