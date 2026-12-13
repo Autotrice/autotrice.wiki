@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-13 PR-DRAINER (Claude): merged #1024; fixed none; blocked none (#1018 skipped: open hold on GapGuardTest, branch still checked out by its slice)
 - - 2026-12-13 PR-DRAINER (Claude): merged #1021 #1022 #1023; skipped #1018 (GapGuardTest fails on the new RESOLVE_REFUSED notice; branch still checked out by its slice)
 - ChangeZone ForgetOtherTargets read beside RememberTargets, same drop as ForgetOtherRemembered
 - SetState TurnFaceDown automated for the source or a target, undo without turned-up triggers; copies, tokens, multi-faced cards refused. Still manual: Cyber Conversion, Illithid Harvester, Weaver of Lies, Ixidron, Mondassian Colony Ship. Untested: foil resend on undo, attachments/damage staying
