@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- AddPhase ConditionPhases comma list; plain Main and ranges stay manual
 - Tap/Goad TargetsWithDefinedController for TriggeredDefendingPlayer and TriggeredTarget; face delta not measured
 - ThisDefinedAndTgts Self on targeted ChangeZone; Slimefoot TargetMin 0 stays manual; engine-wide gap: an ability source that left and returned is treated as the same object (CR 400.7), also in defined_resolver Self
 - Mana Defined TriggeredPlayer; Blinkmoth Urn and Belbe amounts not tested on the server
