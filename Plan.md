@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-12 PR-DRAINER (Claude): merged #978 #979 #980 #981 #982 #983; fixed none; blocked none
 - scry default 1. DigMultiple not done: needs server_card_effects.cpp yes/no exemption for DigMultiple (as Dig) and changesLibraryTop in minigame_expand.h:93; waits f2-damage-order
 - skip-phase: draw step and combat. Follow-up: Defined TriggeredTarget (Blinding Angel) needs checkAbilityLink in script_support.cpp to accept it when triggerScope.hasTriggeredTarget, plus a combat-damage test; wiki Still-Manual lines 134 and 393 partly stale
 - PreventDamage computed Amount fixed at resolve; target-read counts manual; Alabaster Potion targeted Charm mode untested
