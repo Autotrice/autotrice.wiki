@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- play permissions until your next end step; diff reviewed, tests pass
 - Defined TriggeredBlockerController via resolvePlayers. Next: triggered-blocker-cards (S8c); reflexive form needs playersOf to copy blockerController
 - ExchangeLife for you + target and two targets; ExchangeLifeVariant, RememberOwnLoss, RememberDifference stay manual
 - ConditionDefined Sacrificed for activated abilities. Unknown: whether the six sample scripts' selectors (Human, Thrull, Saproling, Outlaw) are supported; spells wait on server_mana
