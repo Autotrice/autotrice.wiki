@@ -496,3 +496,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Damage | Fight and each-creature damage still refuse when the victim has a prevention shield, even if the damage can't be prevented | ? | cant-prevent-damage | 2026-12-12 |
 | open | Unless costs | PayEnergy, tapXType and Reveal unless costs; AddCounter on another permanent | ? | 1041 | 2026-12-13 |
 | open | Copy | Clone GainThisAbility$ (copy also has the ability that made it; needs faceOf in server_rules_support.cpp) | 24 | clone-gain-ability | 2026-12-13 |
+| open | Copy | CopyPermanent RememberTokens$ with a later link reading the tokens (needs token-group registration for handler steps in server_card_effects.cpp) | ~18 | copy-remember-readers | 2026-12-13 |
