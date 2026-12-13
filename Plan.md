@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-13 PR-DRAINER (Claude): merged none; fixed none; blocked #1079 (lore/read-ahead Saga offers counterable as triggers), #1080 (standalone deck_audit_driver binary lost in grouping)
 - - 2026-12-13 PR-DRAINER (Claude): merged #1076
 - - 2026-12-13 PR-DRAINER (Claude): merged #1075; fixed none; blocked none new
 - - 2026-12-13 PR-DRAINER (Claude): merged none; fixed none; blocked #1078 (cast limit can count the spell being paid for; last() on empty history)
