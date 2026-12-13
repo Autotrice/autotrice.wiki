@@ -490,3 +490,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Turn structure | SkipPhase \| Step$ Untap (Brine Elemental, Shisato) and Phase$ Main (Fatespinner) | ? | skip-phase | 2026-12-12 |
 | open | Turn structure | SkipPhase: clients show no pending phase skip, and a manual jump past draw or combat does not use one up | ? | skip-phase | 2026-12-12 |
 | open | Mana abilities | mana abilities whose cost taps two or more other permanents (tapXType<N/..> with N>1 or X) are paid by hand; N=1 is automated by #995 | 7 | #995 | 2026-12-12 |
+| open | Damage | CantPreventDamage on the spell itself (ValidSource$ Spell.Self, CheckSVar), on remembered creatures (Affected$ IsRemembered), and an Effect in a Charm mode, trigger or ability whose card also deals damage | 5 | cant-prevent-damage | 2026-12-12 |
