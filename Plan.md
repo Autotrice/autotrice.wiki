@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-12 PR-DRAINER (Claude): merged #999, #1001; fixed none; blocked none
 - copy a targeted token (script token or token copy) like populate
 - ConditionCheckSVar on nine registered families (support check); counts an earlier link may change stay refused
 - - 2026-12-12 PR-DRAINER (Claude): merged #989 #990 #991 #993 #994 #995, web #336; fixed none; blocked none (#996 skipped: conflicts with #994 in tests/rules/CMakeLists.txt, branch still checked out in cockatrice-w13-reveal-peek)
