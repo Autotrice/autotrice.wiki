@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR Drainer (flash): cockatrice-commander merged #1119 (f1-7-pause-multi, added Still manual); webatrice 0 open PRs.
 - - 2026-12-14 PR-DRAINER (Claude): merged #1115; fixed none; blocked #1116 (untargeted Dig prompts the library owner instead of the caster; gate/handler mismatch; empty-player refusal)
 - w23-3 mana Amount Count$Devotion.Chosen (#1115)
 - - 2026-12-14 PR-DRAINER (Claude): merged #1112 (CHOOSE-TYPE-SPELLS); fixed none; blocked none
