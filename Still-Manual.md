@@ -506,3 +506,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mana | ManaConvert/MayPlayIgnoreColor are not read when paying UnlessCost or ward (server_card_effects.cpp) | ? | mana-any-color | 2026-12-13 |
 | open | Mana | ManaConvert hosted by an Effect or in the Command zone (False Dawn, North Star, Abstruse Appropriation, Emissary's Ploy, Unexpected Potential), and ManaConversion on Play effects / GainsAbilities statics | ? | mana-any-color | 2026-12-13 |
 | open | Mana | ManaConvert lines that restrict (Celestial Dawn's <-) still stop automated mana taps and auto-pay; YouDontOwn lines (Nathan Drake) are unread | ? | mana-any-color | 2026-12-13 |
+| open | Triggers | AbilityCast: TriggeredActivator / TriggeredCardController in the effect (needs the AbilityActivated scope in script_support.cpp) | 7 | trigger-conditions-2 | 2026-12-13 |
