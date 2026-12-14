@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-13 PR-DRAINER (Claude): merged #1084, #1085; fixed none; blocked none new (#1080 unchanged)
 - empower-jace: api:Empower (#1084)
 - - 2026-12-13 PR-DRAINER (Claude): merged #1083
 - - 2026-12-13 PR-DRAINER (Claude): merged #1082
