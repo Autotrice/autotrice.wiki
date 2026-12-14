@@ -518,3 +518,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Replacements | Fight and EachDamage into a creature that loses +1/+1 counters instead of taking damage (Phantom creatures, Oathsworn Knight) are refused | 13 | f2-7 | 2026-12-13 |
 | open | Replacements | Damage to counter removal with more parts or another shape: Bloatfly Swarm, Magma Pummeler, Sekki, Rock Hydra, Underdark Beholder | 5 | f2-7 | 2026-12-13 |
 | open | Combat | While a damage choice is open cmdDealCombatDamage answers COMBAT_REFUSED (waits for X's choice) instead of RespOk; needs server_player.cpp | ? | f2-7 | 2026-12-13 |
+| open | Continuous static grants | Declaring attackers and blockers reads printed types (typesOf in server_combat.cpp), so a permanent whose Creature type a static removed or added is judged wrongly | ? | w21-2-remove-types | 2026-12-13 |
