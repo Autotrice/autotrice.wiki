@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w23-8 StoreSVar Number/CountSVar
 - ci-fix gaprecorder include
 - PR Drainer: no-op (cockatrice-commander HEAD_CI=PENDING last=RED_BUILD, #1138 claimed by prfix-1138-1627 & [no-pr-ci]; webatrice HEAD_CI=GREEN 0 open PRs)
 - w23-2 Attacked$ Battle
