@@ -508,3 +508,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Mana | ManaConvert lines that restrict (Celestial Dawn's <-) still stop automated mana taps and auto-pay; YouDontOwn lines (Nathan Drake) are unread | ? | mana-any-color | 2026-12-13 |
 | open | Triggers | AbilityCast: TriggeredActivator / TriggeredCardController in the effect (needs the AbilityActivated scope in script_support.cpp) | 7 | trigger-conditions-2 | 2026-12-13 |
 | open | Triggers | AbilityCast: ValidSA left out, or any non-mana ability without inZoneBattlefield (mana, cycling and unearth activations are not noted) | 9 | trigger-conditions-2 | 2026-12-13 |
+| open | Triggers | AbilityCast: Outlast, Embalm, Eternalize, !hasTapCost, SacrificedToPay, CountersRemovedToPay, TargetsValid | 9 | trigger-conditions-2 | 2026-12-13 |
