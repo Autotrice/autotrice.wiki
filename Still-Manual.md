@@ -503,3 +503,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Casting | An opponent's card cast under a MayPlay permission can't be moved to the caster's own stack by Command_MoveCard (Server_AbstractPlayer::moveCard refuses cross-owner moves), so MayPlayIgnoreColor/Type can't be reached for it (Hostage Taker, Stolen Strategy) | ? | mana-any-color | 2026-12-13 |
 | open | Casting | moveCard registers a cross-player card on the stack under its old id, then renumbers it: stackOrder keeps a phantom entry and sorcery-speed payment is refused (server_abstract_player.cpp insertCard before setId) | ? | mana-any-color | 2026-12-13 |
 | open | Casting | MayPlay permissions skip face-down exiled cards (Gonti, Lord of Luxury: ExileFaceDown) | ? | mana-any-color | 2026-12-13 |
+| open | Mana | ManaConvert/MayPlayIgnoreColor are not read when paying UnlessCost or ward (server_card_effects.cpp) | ? | mana-any-color | 2026-12-13 |
