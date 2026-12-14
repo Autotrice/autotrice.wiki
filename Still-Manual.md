@@ -514,3 +514,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Combat | Continuous AddHiddenKeyword (must be blocked, can't block) mixed with P/T, keywords or Goad in one static (Indrik Umbra, Gnarled Scarhide, Predatory Impetus); needs continuous.cpp | ? | #1097 | 2026-12-13 |
 | open | Combat | CantBlockUnless/CantAttackUnless with an announced X inside an Effect (War Cadence, Whipgrass Entangler); needs effect_static.cpp | ? | #1097 | 2026-12-13 |
 | open | Combat | Gated AttackRestrict and BlockRestrict inside an Effect (Mirri); RememberingAttacker$ combat costs (Nils) | ? | #1097 | 2026-12-13 |
+| open | Replacements | Phytohydra / Lichenthrope counters-instead lines beyond what DAMAGE-COUNTERS reads, and prevent-all-but-N / half damage lines | ? | f2-7 | 2026-12-13 |
