@@ -8,7 +8,7 @@ Live operational priorities across `DanFLewis/cockatrice-commander` (`commander-
 
 ## P0 — Keep Baselines Green & Fresh
 - **`Server Tests` (`commander-rules`) and `Web Tests` (`webatrice/main`)** always take precedence over feature slices.
-- Merge open `COV-REGEN` PR **`#1187`** once CI is green; keep `deck-audit.md`, `remaining-blockers-full.md`, and `Still-Manual.md` refreshed at wave boundaries via zero-LLM `regen-coverage.sh` + `deck_audit_driver`.
+- `COV-REGEN` PR **`#1187`** merged (`0dd8a7ebe`); keep `deck-audit.md`, `remaining-blockers-full.md`, and `Still-Manual.md` refreshed at wave boundaries via zero-LLM `regen-coverage.sh` + `deck_audit_driver`.
 
 ---
 
