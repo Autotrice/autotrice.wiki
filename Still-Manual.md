@@ -510,3 +510,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Triggers | AbilityCast: ValidSA left out, or any non-mana ability without inZoneBattlefield (mana, cycling and unearth activations are not noted) | 9 | trigger-conditions-2 | 2026-12-13 |
 | open | Triggers | AbilityCast: Outlast, Embalm, Eternalize, !hasTapCost, SacrificedToPay, CountersRemovedToPay, TargetsValid | 9 | trigger-conditions-2 | 2026-12-13 |
 | open | Casting | Casting another player's card raises no whenever-you-cast trigger, storm count, cast-restriction notice or cast-mode choice (server_player.cpp runs them only for the card's owner) | ? | cast-others-cards | 2026-12-13 |
+| open | Casting | Taking back a cast of another player's card: a land play, a cast from an earlier turn, a payment without mana that is not the latest, and a permanent static's MayPlayLimit$ (stays spent this turn) | ? | cast-others-cards | 2026-12-13 |
