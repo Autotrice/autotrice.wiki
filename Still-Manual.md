@@ -323,7 +323,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | done #533 dup L341/L345 | Animate | Animate Abilities$/staticAbilities$/Replacements$ grants (Banishing Knack, Dragonrage, ...): no timed per-object grant of activated abilities | ~28 | CONT-GRANTS-4 | 2026-12-07 |
 | open | Continuous | Static AddTrigger/AddStaticAbility/AddType and RemoveLandTypes/AddAllCreatureTypes on statics (Aether Syphon, Alpine Moon, ...): not started | ~80 | CONT-GRANTS-4 | 2026-12-07 |
 | open | Replacements | Untap lines with CheckSVar/attackedLastTurn conditions (Goblin Rock Sled, Tsabo's Web) | ~10 | REPLACE-MOVED-2 | 2026-12-07 |
-| open | Replacements | DamageDone prevent-then-remove-counter / counters-instead lines (Phantom creatures, Phytohydra, Lichenthrope) and prevent-all-but-N / half | ~30 | REPLACE-MOVED-2 | 2026-12-07 |
+| done f2-7 | Replacements | DamageDone prevent-then-remove-counter / counters-instead lines (Phantom creatures, Phytohydra, Lichenthrope) and prevent-all-but-N / half | ~30 | REPLACE-MOVED-2 | 2026-12-07 |
 | open | Replacements | Enters-tapped lines with ValidCause/Origin (Fetching Garden, Uphill Battle), EnchantedPlayerCtrl (Radiant Restraints) and enters-tapped-with-stun-counters (Baloth Prime, Sleep-Cursed Faerie) | ~5 | REPLACE-MOVED-2 | 2026-12-07 |
 | open | Pump amounts | Pump NumAtt/NumDef counted from a count term (blockingTriggeredAttacker, Bargained, IfCastInOwnMainPhase, etc.): needs count_expr.cpp terms | ~37 exact-2 | W10-COUPLED-PUMP-AND-SUPPORT | 2026-12-07 |
 | open | PutCounter Support | Support$ X (non-numeric count: Blitzball Stadium, The Crowd Goes Wild) needs a variable TargetMax | 2 | W10-COUPLED-PUMP-AND-SUPPORT | 2026-12-07 |
