@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- w28 repeat TokenOwner
 - w28 ChangeZone TargetsForEachPlayer
 - - 2026-12-14 PR-DRAINER (Claude): merged #1173, #1174, #1176, webatrice#350; fixed #1174 (test-list conflict, PR body); blocked none. Still open from W24-2 (plan row 2): non-mana MayPlay alternate costs, not covered by #1173.
 - w27-movecounter-targets: Forgotten Ancient MoveCounter
