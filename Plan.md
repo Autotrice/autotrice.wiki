@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- - 2026-12-13 PR-DRAINER (Claude): merged #1098, #1099; fixed none; blocked none
 - - 2026-12-13 PR-DRAINER (Claude): merged #1097; fixed #1097 (CMakeLists conflict); blocked none
 - - 2026-12-13 PR-DRAINER (Claude): merged #1096, #1094; fixed #1094 (CMake conflict; spell-only ManaConvert lines no longer flag ability payments); blocked none
 - - 2026-12-13 PR-DRAINER (Claude): merged #1095, #1093; fixed #1093 (test-list conflict); blocked none; skipped #1094 (conflict in tests/rules/CMakeLists.txt, branch owned by slice worktree)
