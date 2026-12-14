@@ -504,3 +504,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Casting | moveCard registers a cross-player card on the stack under its old id, then renumbers it: stackOrder keeps a phantom entry and sorcery-speed payment is refused (server_abstract_player.cpp insertCard before setId) | ? | mana-any-color | 2026-12-13 |
 | open | Casting | MayPlay permissions skip face-down exiled cards (Gonti, Lord of Luxury: ExileFaceDown) | ? | mana-any-color | 2026-12-13 |
 | open | Mana | ManaConvert/MayPlayIgnoreColor are not read when paying UnlessCost or ward (server_card_effects.cpp) | ? | mana-any-color | 2026-12-13 |
+| open | Mana | ManaConvert hosted by an Effect or in the Command zone (False Dawn, North Star, Abstruse Appropriation, Emissary's Ploy, Unexpected Potential), and ManaConversion on Play effects / GainsAbilities statics | ? | mana-any-color | 2026-12-13 |
