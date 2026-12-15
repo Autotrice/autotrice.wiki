@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- PR Drainer (flash): merged 25 cockatrice-commander PRs (#1269,#1274-#1281,#1283,#1287-#1289,#1291-#1297,#1299,#1301,#1302,#1308,#1310) + 1 webatrice PR (#369); 12 cockatrice-commander PRs remain (#1306 deferred on active claim; #1284 needs test fix; rest conflict/unreviewed).
 - - 2026-12-15 PR-DRAINER (Claude): merged #1263 #1264 #1270 #1271 #1273 #1272 #1268; fixed #1268 #1272 (cmake test-list conflicts after sibling merges); not merged #1269 (suspend X=0 not rejected, needs check)
 - PR Drainer (flash): merged 8 PRs on cockatrice-commander (P0 #1255 after conflict/body fix; #1256 body fix; #1258, #1261, #1262, #1265; #1259, #1266 after CMake conflict fix); remaining NEEDS_LOCAL conflicts (#1260, #1263, #1264, #1267); webatrice 0 actionable.
 - PR Drainer: merged all 17 cockatrice-commander PRs (#1231,#1233,#1235-#1247,#1253,#1254); fixed #1253 body, #1235 card name, #1254 ValidCard==Card.Self, and merged base conflicts cleanly; webatrice=0 open; 0 blocked.
