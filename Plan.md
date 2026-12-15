@@ -45,6 +45,7 @@ Change only the tag as it moves: `[open]` -> `[claimed: <who>, <branch>]` -> `[p
 - [fixed] I-009 server: TgtZone$ Stack targets moved off the stack with no resolve + undo (merged https://github.com/DanFLewis/cockatrice-commander/pull/299). Still manual: `Play.TgtZone`, `Clone.TgtZone`, `Effect.TgtZone`. Reported by tgtzone slice 2026-12-05.
 
 ## Log
+- B1 ChangeZone untargeted Hidden exile pick (#1348)
 - C Penance ChooseSource prevention spec parse (#1347)
 - E1 ControlledBy Targeted aliases (#1346)
 - PR Drainer (flash): merged #1338, #1339, #1340 (cockatrice-commander); #1340 Still manual body fixed via gh pr edit; webatrice 0 open PRs (HEAD_CI RED_TESTS).
