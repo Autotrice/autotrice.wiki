@@ -33,7 +33,8 @@ Auditing all `11,126` real Commander-eligible blocked faces at `09f9de5fc` shows
   - Universal activation timing middleware (`PlayerTurn$` + `ActivationPhases$`).
   - Composable `statics/continuous.cpp` layer facets + `EffectStatic` hosting (`static:count`).
   - One Principle-3-compliant `Server_Card` persistent object-memory store (`Remembered` / `ExiledWith` / `Imprint` / `ChosenCard`).
-  - Opportunistic extraction of hot inline `Step::*` arms (`Draw`, `Mill`, `Life`, `Token`, `Counter`) out of `server_card_effects.cpp` to unblock parallel lanes.
+  - **1-Human Test (`EffectHandler` convergence):** Migrate self-contained v1 leaf effects (`Token`, `Counter`, `Destroy`, `Draw`/`Mill`/`Life`, `PutCounter`) out of `server_card_effects.cpp` all the way to `EffectHandler` (`Step::Handler` + private `PlannedEffect`), shrinking `resolvearms::Step` and `PlanArmContext` toward zero. Do **not** add new `*_arm.cpp` files hanging off `PlanArmContext`, and do **not** artificially split cohesive files (`zone_handler.cpp`, `valid_selector.cpp`, `replacement_spec.cpp`) just for parallel lanes.
+  - **`#1340` Large-board perf & cache safety:** Any new multi-permanent scan or generic `ReplaceWith$` hook must scope with `serverrules::BoardEvalScope`, pre-filter via `printedFaceOf()` / `BoardEvalCache` indexes (`cardsWithReplacements`, `replacementEventsMask`), use `rules::cached*` parsers, invalidate/reset cache before mutations, and add cached-vs-uncached parity (`setEvalCacheEnabledForTest(true/false)`) + large-board latency tests in `tests/movecard_tests/rules_recompute_perf_test.cpp`.
 - **Do NOT rewrite (trap refactors):**
   - **Keep Plan-Then-Execute:** Only `347` faces (`3.1%`) hit `*:after-*` (`condition:after-*` 191, `prompt:after-*` 129, `branch:after-*` 36). Plan-then-execute guarantees atomic undo and zero-mutation refusals.
   - **Keep `EffectRegistry`:** `52 / 60` parser specs already use `checkLinkParams()`; migrate the 8 outliers instead of building a monolithic DSL.
@@ -68,3 +69,12 @@ Size every slice to fit comfortably in **20–30 Sonnet requests** (hard stop sc
 2. **Regenerate baselines with zero LLM tokens** (`regen-coverage.sh` + `gen-remaining-blockers.py` + `deck_audit_driver`).
 3. **Rank the next wave** from `docs/forge-coverage.md`, `[[remaining-blockers-full]]` `## 2` (Architectural Pillars), `[[deck-audit]]`, and open `[[Still-Manual]]` rows.
 4. **Trim `Plan.md`** by archiving older `## Log` entries into dated `Plan-Log-Archive-*.md` pages.
+
+---
+
+## 7. 6-Train Parallel Execution & No-Fallback Policy
+
+1. **6 Disjoint Pillar Trains (1 active worker per train):** Run at most **6** parallel engine slices across the 6 disjoint file lanes in `pillar-trains-plan.md` (**A:** Targets/`EffectHandler`, **B:** `ChangeZone`, **C:** Generic `ReplaceWith$`, **D:** Continuous & Grants, **E:** `ValidSelector`, **F:** Object Memory & Trigger Gates). Work inside each train runs serially.
+2. **No Fallback to Tail / Keywords / Pins:** If a train's lane is busy (`BLOCKED_OWNERSHIP`), queue behind it or leave the slot idle rather than filling slots with unlisted `K:` keywords, P4–P5 tail slices, or already-supported pin PRs.
+3. **Anti-Pin & Invariant-Test Gates:** `worker-rules.md` Step 0 + `pre-pr.sh --allow-test-only` reject 0-prod-change PRs unless explicitly flagged for CI fixes. Negative refusal tests assert genuine invariants only (malformed syntax, unknown tokens, safety/hidden-info guards) — never `*StaysManual` assertions for real unimplemented MTG features.
+4. **25-PR Regen & Test-Grouping Cadence:** Run zero-LLM `regen-coverage.sh` + `deck_audit_driver` every ~25–30 merged PRs so workers never pick already-shipped seams, and periodically sweep standalone tests into `grouped-tests.cmake` (`rules_suite` / `movecard_suite`) to keep CI link time fast.
