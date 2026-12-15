@@ -526,3 +526,4 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | MayPlay statics | MayPlay non-mana alternate costs (discard/sacrifice alt costs; free-cast, plain-mana alt, and any-color landed in #908/#917/#1173) | ? | W24-2 leftover | 2026-12-14 |
 | open | Pump | UntilHostLeavesPlayOrEOT on spell-sourced pumps and Double off the battlefield (permanent pumps + PumpAll Double landed in #899) | ? | W24-3 leftover | 2026-12-14 |
 | open | Combat | combat damage from a commander with Infect stays manual (Toxic automated in #1295) | ? | PR #45 leftover | 2026-12-15 |
+| open | Replacements | ChooseSource picker + next-damage Effect prevention (server handler, source-keyed once-shield) | ~66 | penance-choosesource-prevention | 2026-12-15 |
