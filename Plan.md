@@ -1,9 +1,9 @@
 # Cockatrice rules: shared plan (started 2026-12-04)
 
-Lean live coordination sheet for `DanFLewis/cockatrice-commander` (`commander-rules`) and `DanFLewis/webatrice` (`main`).
+Lean live coordination sheet for `DanFLewis/autotrice` (`commander-rules`) and `DanFLewis/webatrice` (`main`).
 
-- **Start here:** [[Home]] · [[Coverage-Overview]] · [[Current-Priorities]] · [[Prioritization-Methodology]] · [[Agent-Rules]]
-- **Active wave & proto:** [[wave19-plan]] · [[wave20-plan]] · [[wave21-plan]] · [[wave22-plan]] · [[wave23-plan]] · [[wave24-plan]] · [[proto-numbers]] · [[deck-audit]] · [[Still-Manual]]
+- **Start here:** [[Home]] · [[Roadmap]] · [[Remaining-Slices]] · [[Coverage-Overview]] · [[Current-Priorities]] · [[Prioritization-Methodology]] · [[Agent-Rules]]
+- **Reference & archives:** [[coverage-blockers]] · [[proto-numbers]] · [[deck-audit]] · [[Still-Manual]] · [[Archive]]
 
 ## Rules for everyone
 - All engineering, worktree, ownership, state-lifecycle, and token-budget rules live in **[[Agent-Rules]]**.
@@ -14,7 +14,7 @@ Lean live coordination sheet for `DanFLewis/cockatrice-commander` (`commander-ru
 - Do not maintain a manual PR/claims table here; protected worktrees (`pr-fix-1`, `pr-fix-2`, `pr-fix-web-1`, `cockatrice-cov-regen`) belong exclusively to the drainer/coverage scripts.
 
 ## Active Wave & Direction
-- **Current priorities & queue:** see **[[Current-Priorities]]** and **[[wave19-plan]]**–**[[wave24-plan]]** (P0 CI green baselines $\rightarrow$ Wave 19 remaining + player bug fixes $\rightarrow$ Collapsed-Seam Waves 20–23 runway to `80.9%` MTG / `91.7%` submitted / `65/65` commanders $\rightarrow$ Wave 24 `Still-Manual` burn-down $\rightarrow$ coverage/deck-audit regen $\rightarrow$ Webatrice parity).
+- **Current roadmap & collaborator slices:** see **[[Roadmap]]**, **[[Remaining-Slices]]**, and **[[Current-Priorities]]** (`80.8%` MTG / `88.9%` weighted 73-deck / `65/65` commanders at `95cb3d6bb`; remaining unqueued C++ slices `Q1b-rest`, `Q2a–d`, `R3b2-rest`, `R4a-rest`, `S2a1–c`, `S4c1`, `E1-rest2`, `Train T`, and Webatrice `Train U`; old waves archived in [[Archive]]).
 - **Coverage & methodology:** see **[[Coverage-Overview]]** and **[[Prioritization-Methodology]]**.
 
 ## Decisions for you

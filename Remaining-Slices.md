@@ -110,6 +110,17 @@ The automated `overnight-queue.json` pending backlog has been dequeued so human 
   2. `ExileOnMoved$ Stack` and `ExileOnMoved` where the `Effect` remembered nothing itself (`25` cards: *Boreal Outrider*, *Dire Fleet Daredevil*, *Communal Brewing*): end the `Effect` when the remembered spell/card leaves the tracked zone, restoring cleanly on undo.
 - **Verification:** focused spec + movecard Boon/ExileOnMoved/undo tests + `gap_guard_test`.
 
+#### `P2b-rest` (`train-p2b-expr-token-and-memory-counts-rest`)
+- **Dependencies:** none (`PR #1666` merged at `d0daa8b14`, partial: only `TriggerCount$Result` and `TriggerCount$ScryNum` landed; merged by hand after the reviewer returned an empty REQUEST_CHANGES).
+- **Expected files:** `R/count_expr.{h,cpp}`, `R/script_support.h`, board-view fill sites for resolve, cost-payment path for exile-from-graveyard.
+- **Exact scope (leftover from `PR #1666`):**
+  1. `Count$Imprinted` (`3` cards: *Grizzled Huntmaster*, *Oblivious Bookworm*, *Unexpected Conversion*): add a `BoardView` imprinted-cards field filled at every resolve board-build site (`Server_Card::getImprintedCards` exists), plus `Imprinted$CardManaCost`-style facts.
+  2. `Exiled$Card*` (`11` cards: *Corpse Explosion*, *Dread Defiler*, *Effluence Devourer*): `paidExiled` cost memory beside `paidSacrificed`/`paidDiscarded` for exile-from-graveyard costs on abilities and spells.
+  3. `ExcessSVar` on DealDamage (`24` cards; overlaps `S4c1` excess damage, coordinate with it).
+  4. `TriggerObjectsAttackers$Valid <filter>` (`2` cards): the attack offer must carry the attackers, not just a count.
+  5. `Count$Emerged` (`1` card: *Adipose Offspring*) and the remaining `Token.TokenAmount` heads; `TriggerCount$Result` on `RolledDieOnce`.
+- **Verification:** focused count_expr spec + movecard resolve/undo tests + `gap_guard_test`.
+
 ---
 
 ### Train S — Replacements & Damage/Fight

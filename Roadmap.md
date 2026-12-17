@@ -26,6 +26,7 @@ See **[[Remaining-Slices]]** for detailed scope, card examples, expected files, 
 - **`Q1b-rest` *(independent)*:** `TriggeredCard` / `TriggeredAttacker` / `TriggeredNewCard` / `TriggeredTarget` as `ValidSelector` properties inside offered-trigger resolution (`12` cards; `effect_support.*` is now free).
 - **`R3b2-rest` *(independent continuation of `#1674`)*:** remaining `Play` `Controller$` pool/copy/targeted casts (`15` cards) and general `Valid$` zone-pool forms (`23` cards).
 - **`R4a-rest` *(independent continuation of `#1675`)*:** `Effect` `Boon$ True` one-shot delayed triggers (`21` cards) and `ExileOnMoved$ Stack` / nothing-remembered Effect endings (`25` cards).
+- **`P2b-rest` *(independent continuation of `#1666`, which landed only `TriggerCount$Result`/`ScryNum`)*:** `Count$Imprinted` (`3` cards), `Exiled$Card*` cost memory (`11`), `ExcessSVar` on DealDamage (`24`, overlaps `S4c1`), `TriggerObjectsAttackers$Valid` (`2`), `Count$Emerged` (`1`), remaining `Token.TokenAmount` heads, and `TriggerCount$Result` on `RolledDieOnce`.
 - **`S2a–c` & `S4c1` *(`P2b` `#1666` merged — ready now, sequential)*:**
   - `S2a1`: `Moved` replacements with named exile/shuffle bodies (`51` cards).
   - `S2a2` *(after `S2a1`)*: structural `Moved` bodies on entering (`53` cards).
@@ -66,7 +67,7 @@ See **[[Remaining-Slices]]** for detailed scope, card examples, expected files, 
 
 | Train | What Remains |
 |---|---|
-| **P** | `P3b` / `H4b` / `F3-8` / `DR2j-rest` (re-scope; `P2b` merged in `#1666`) |
+| **P** | `P2b-rest` / `P3b` / `H4b` / `F3-8` / `DR2j-rest` (re-scope; `P2b` partially merged in `#1666`) |
 | **Q** | `Q2a`–`Q2d`, `Q1b-rest`, `E1-rest2` + re-scoped `N2-rest` / `E6-rest` |
 | **R** | `R3b2-rest`, `R4a-rest` + re-check `J2b` |
 | **S** | `S2a1`, `S2a2`, `S2b`, `S2c`, `S4c1` (unblocked now that `#1666` merged) + re-check `I2-rest` |

@@ -1,11 +1,11 @@
 # Agent Rules & Engineering Guardrails
 
-Standing rules for all agents and sessions working on `DanFLewis/cockatrice-commander` (server) and `DanFLewis/webatrice` (client). Extracted from [[Plan]] and updated for Pipeline v2.
+Standing rules for all agents and sessions working on `DanFLewis/autotrice` (server) and `DanFLewis/webatrice` (client). Extracted from [[Plan]] and updated for Pipeline v2.
 
 ---
 
 ## 1. Repositories & Source of Truth
-- **Server:** `DanFLewis/cockatrice-commander` (PRs target `commander-rules`; main clone `C:\Users\Dan\projects\cockatrice`, never edit main directly).
+- **Server:** `DanFLewis/autotrice` (PRs target `commander-rules`; main clone `C:\Users\Dan\projects\cockatrice`, never edit main directly).
 - **Client:** `DanFLewis/webatrice` (PRs target `main`; main clone `C:\Users\Dan\projects\webatrice`).
 - **PRs & Issues:** GitHub PRs and Issues are the single source of truth — do not manually mirror PR status tables in [[Plan]].
 
