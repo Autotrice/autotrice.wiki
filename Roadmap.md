@@ -1,35 +1,41 @@
 # Commander Rules Automation Roadmap
 
-> Updated 2026-12-17 (`commander-rules` `efe9e2279`, PR `#1673`; last coverage regen at `53a5eb8c8`, PR `#1573`). See `cockatrice-plans/pillar-trains-plan-3.md` for file-disjoint train ownership, `[[Still-Manual]]` for silent gameplay gaps, `[[remaining-blockers-full]]` for the full tag breakdown, and `[[deck-audit]]` for priority deck coverage.
+> Updated 2026-12-17 (`commander-rules` `625fa57b3`, PR `#1675`; last coverage regen at `53a5eb8c8`, PR `#1573`). See **[[Remaining-Slices]]** for full collaborator slice specs, file lanes, and dependencies, `[[Still-Manual]]` for silent gameplay gaps, `[[remaining-blockers-full]]` for the full tag breakdown, and `[[deck-audit]]` for priority deck coverage.
 
 ## Where We Are Today
 - **Last measured coverage baseline (`53a5eb8c8`, PR `#1573`):** **`79.1%`** (`28,068 / 35,471` faces full), **`65 / 65` (`100%`)** priority commanders full, `6,598` real Commander-eligible blocked faces + `805` shelved.
-- **102 PRs (`#1574`–`#1673`) merged since that regen** — completing all of Phase 0 (`37` C++ + `3` Webatrice slices), nearly all of Phase 1 (`R1`, `P1a–c`, `P2a`, `Q1a–c`, `S1a–b`), `Continuous` statics (`R2a–c`), triggers (`P3a/c/d`), choices & NameCard (`Q3a–c` + webatrice `U2` `#385`), costs/`UnlessCost` (`S3a–b`), `Repeat`/`RepeatEach` (`Q4`), Copy/Clone (`Q5a–b`), Pump/Tokens/Draw (`S4a`, `S4b1–2`, `S4c2`), residual `Defined$` & grants (`P4a–b`, `R4b`), Battles (`T1b`), and Megamorph/Morph (`T6`).
-- **Housekeeping due:** run `regen-coverage.sh` + prune `[[Still-Manual]]` once the `11` remaining queued C++ slices drain.
+- **104 PRs (`#1574`–`#1675`) merged since that regen** — completing all of Phase 0 (`37` C++ + `3` Webatrice slices), nearly all of Phase 1 (`R1`, `P1a–c`, `P2a`, `Q1a–c`, `S1a–b`), `Continuous` statics (`R2a–c`), triggers (`P3a/c/d`), `MayPlay`/`Play` & `Effect` partial forms (`R3a1`, `R3b1–2` `#1674`, `R4a` `#1675`, `R4b`), choices & NameCard (`Q3a–c` + webatrice `U2` `#385`), costs/`UnlessCost` (`S3a–b`), `Repeat`/`RepeatEach` (`Q4`), Copy/Clone (`Q5a–b`), Pump/Tokens/Draw (`S4a`, `S4b1–2`, `S4c2`), residual `Defined$` (`P4a–b`), Battles (`T1b`), and Megamorph/Morph (`T6`).
+- **Housekeeping due:** the automated `overnight-queue.json` pending backlog has been dequeued for manual/collaborator pickup; run `regen-coverage.sh` + prune `[[Still-Manual]]` to refresh post-wave coverage numbers.
 
 ---
 
 ## Remaining Engine Work (Outside the Long Tail)
 
-### In Flight / Queued (`11` C++ slices in `overnight-queue.json`)
-- **`P2b` *(PR `#1666` open)*:** computed token amounts and memory counts (`62` cards).
-- **`R3b2` *(running)*:** `Play` effect remembered, `Valid`, `source`, and `Controller` forms (`64` cards).
-- **`R4a` *(running)*:** `Effect` `SetChosenNumber`, `Boon`, and `ExileOnMoved` (`67` cards).
-- **`Q2b–d` *(pending — `ChangeZone` sweep)*:**
-  - `Q2b`: `Defined` moves out of the library and two-zone hidden picks (`59` cards).
-  - `Q2c`: `Effect` self-exile from the command zone and `ExileFaceDown` moves (`67` cards).
-  - `Q2d`: `ChangeZone` `AttachedTo`, `GainControl` from hidden zones, counters on exiled cards (`71` cards + silent decayed/exalted keyword counters).
-- **`S2a–c` *(pending — Replacements sweep)*:**
-  - `S2a1`: `Moved` replacements with named exile/shuffle bodies (`51` cards).
-  - `S2a2`: structural `Moved` bodies on entering (`53` cards).
-  - `S2b`: `DamageDone` redirect-to-self and doubling bodies (`41` cards).
-  - `S2c`: conditional can't-be-countered, `NoPrevention$ True`, and enter-tapped timeout default (`17` cards + silent).
-- **`S4c1` *(pending)*:** `DealDamage` excess damage, printed damage keywords (`Lifelink`/`Infect`/`Wither`/`Deathtouch`) in Fight/DealDamage, phantom counter-removal (`28` cards + silent).
+See **[[Remaining-Slices]]** for detailed scope, card examples, expected files, dependencies, and test plans for every item below.
 
-### Quarantined — Recheck After Regen (`3` Plan-3 items)
-- **`Q2a`:** `ChangeZone` other players' picks (`DefinedPlayer`/`Chooser`) and `ChangeZoneAll` player `Defined` (`45` cards — infra failure, retry).
-- **`Q1b-rest`:** remaining negated & `shares<Attr>` selector forms (blocked on shared `effect_support.cpp` claim).
-- **`P3b`:** `Static$ True` triggers on other events (premise mismatch — re-scope after fresh regen).
+### Open PRs Ready to Review / Finish
+- **`P2b` *(`autotrice#1666`, open, `MERGEABLE`)*:** computed token amounts and memory counts (`62` cards). Quarantined in automation only on a `"placeholder"` review summary; reviewing and merging unblocks all of Train `S` below.
+- **`fix-base-red-rest-20261217` *(`autotrice#1650`, draft, `CONFLICTING`)*:** remaining stale tests from `#1641` (batches 1–2) — needs rebase and test run.
+
+### Ready for Collaborators (Dequeued C++ Slices — see [[Remaining-Slices]])
+- **`Q2a–d` *(`ChangeZone` sweep — sequential)*:**
+  - `Q2a`: `ChangeZone` other players' picks (`DefinedPlayer`/`Chooser`) and `ChangeZoneAll` player `Defined` (`45` cards — stopped only by a transient Windows CMake/Ninja generate error).
+  - `Q2b` *(after `Q2a`)*: `Defined` moves out of the library and caster two-zone hidden picks (`59` cards).
+  - `Q2c` *(after `Q2b`)*: `Effect` self-exile from the command zone and `ExileFaceDown` moves (`67` cards).
+  - `Q2d` *(after `Q2c`)*: `ChangeZone` `AttachedTo`, `GainControl` from hidden zones, counters on exiled cards (`71` cards).
+- **`Q1b-rest` *(independent)*:** `TriggeredCard` / `TriggeredAttacker` / `TriggeredNewCard` / `TriggeredTarget` as `ValidSelector` properties inside offered-trigger resolution (`12` cards; `effect_support.*` is now free).
+- **`R3b2-rest` *(independent continuation of `#1674`)*:** remaining `Play` `Controller$` pool/copy/targeted casts (`15` cards) and general `Valid$` zone-pool forms (`23` cards).
+- **`R4a-rest` *(independent continuation of `#1675`)*:** `Effect` `Boon$ True` one-shot delayed triggers (`21` cards) and `ExileOnMoved$ Stack` / nothing-remembered Effect endings (`25` cards).
+- **`S2a–c` & `S4c1` *(after `autotrice#1666` `P2b` — sequential)*:**
+  - `S2a1`: `Moved` replacements with named exile/shuffle bodies (`51` cards).
+  - `S2a2` *(after `S2a1`)*: structural `Moved` bodies on entering (`53` cards).
+  - `S2b` *(after `S2a2`)*: `DamageDone` redirect-to-self and doubling bodies (`41` cards).
+  - `S2c` *(after `S2b`)*: conditional can't-be-countered, `NoPrevention$ True`, and enter-tapped timeout default (`17` cards + silent).
+  - `S4c1` *(after `S2c`)*: `DealDamage` excess damage, printed damage keywords (`Lifelink`/`Infect`/`Wither`/`Deathtouch`) in Fight/DealDamage, phantom counter-removal (`28` cards + silent).
+- **`E1-rest2` *(cleanup/verification)*:** check what remains of `valid:Player` handlers, `ControlledBy Spawner>...`, `valid:You`, and server resolve tests after `#1398`.
+
+### Needs Re-Scope, Coverage Probe, or Prerequisite First (see [[Remaining-Slices]])
+- **`N2-rest`** (`NameCard` hidden picks/multi-origin — pick up after `Q2c`), **`H4b`** (re-check 7 `alt-cost-paid`/mana-source `Branch` cards after `CS3` `#1579`), **`J2b`** (re-check command-zone `Continuous` statics after `#1651`/`#1658`/`#1663`), **`E6-rest`** (server+proto `PICK_TEXT` for `NameCard`; Webatrice `U2` `#385` already merged), **`I2-rest`** (1 card — *Lumbering Megasloth* player-counter count in `count_expr.*`), **`F3-8`** (re-scope to 5 `Phase`-mode `DelayedTrigger` cards after checking `#1657`/`#1662`), **`DR2j-rest`** (0 sole blockers, unbuilt prerequisites), and **`P3b`** (`Static$ True` triggers — re-probe sole blockers after coverage regen).
 
 ---
 
@@ -43,7 +49,7 @@
 ---
 
 ## Remaining Webatrice Client (`Train U`, `webatrice` repo)
-- **Open PRs:** `#387` (emblems & lasting effects in turn bar, `cockatrice-commander#1225`), `#388` (sort hand by type without imported card DB, `cockatrice-commander#1227`).
+- **Open PRs:** `#387` (emblems & lasting effects in turn bar, `cockatrice-commander#1225`), `#388` (sort hand by type without imported card DB, `cockatrice-commander#1227`), `#389` (get the Web Tests baseline green).
 - **`U1`:** storage-land X picker in the Web mana dialog (`~14`) + restricted-mana pool tooltips.
 - **Webatrice consolidation and reach (`U3–U9`, `plan-webatrice-ux-polish.md` §6):** the client has several overlapping surfaces for the same job, and some server features have no way in from webatrice. The slices, in order:
   - `U3` one cost panel, so each ability has a single "Activate" entry instead of two.
@@ -56,16 +62,16 @@
 
 ---
 
-## Remaining Train Map (`pillar-trains-plan-3.md`, Zero File Overlaps)
+## Remaining Train Map (Zero File Overlaps — details in [[Remaining-Slices]])
 
 | Train | What Remains |
 |---|---|
-| **P** | `P2b` (PR `#1666` open) + `P3b` (recheck after regen) |
-| **Q** | `Q2b–d` (pending) + `Q2a` / `Q1b-rest` (recheck after regen) |
-| **R** | `R3b2` & `R4a` (running) |
-| **S** | `S2a1`, `S2a2`, `S2b`, `S2c`, `S4c1` (pending) |
+| **P** | `P2b` (`autotrice#1666` open) + `P3b` / `H4b` / `F3-8` / `DR2j-rest` (re-scope after regen) |
+| **Q** | `Q2a`–`Q2d`, `Q1b-rest`, `E1-rest2` + re-scoped `N2-rest` / `E6-rest` |
+| **R** | `R3b2-rest`, `R4a-rest` + re-check `J2b` |
+| **S** | `S2a1`, `S2a2`, `S2b`, `S2c`, `S4c1` (all wait on `#1666` `P2b`) + re-check `I2-rest` |
 | **T** | Silent runtime & standalone mechanics (`T1a`, `T2`, `T3–T5`, unqueued) |
-| **U** | Webatrice client (`#387`–`#388` open, `U1`, `U3–U9`) |
+| **U** | Webatrice client (`#387`–`#389` open, `U1`, `U3–U9`) |
 
 ---
 

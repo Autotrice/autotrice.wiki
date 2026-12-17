@@ -1,6 +1,8 @@
 # cockatrice-commander Wiki
 
 ## Start Here (Most Relevant)
+- **[[Roadmap]]** — Current post-wave engine & client roadmap (`commander-rules`, `Train P–U`), open PRs, and long-tail cutoff.
+- **[[Remaining-Slices]]** — Self-contained collaborator pickup guide with exact scopes, card examples, expected files, dependencies, and tests for every unqueued slice.
 - **[[Coverage-Overview]]** — Human-readable automation breakdown across all 35,471 Magic faces, 73 priority Commander decks, and architectural pillar progress.
 - **[[Current-Priorities]]** — What we are building right now (P0 CI gates, Wave 19 queue, Waves 20–23 runway, open PRs & player bug fixes, priority commanders, Webatrice parity).
 - **[[Prioritization-Methodology]]** — How next slices are ranked (`docs/forge-coverage.md` + `FORGE_COVERAGE_DUMP` co-occurrence bundles + `deck-audit.md` submitted-deck tie-breakers + `Still-Manual`).
