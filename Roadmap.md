@@ -1,11 +1,11 @@
 # Commander Rules Automation Roadmap
 
-> Updated 2026-12-17 (`commander-rules` `625fa57b3`, PR `#1675`; last coverage regen at `53a5eb8c8`, PR `#1573`). See **[[Remaining-Slices]]** for full collaborator slice specs, file lanes, and dependencies, `[[Still-Manual]]` for silent gameplay gaps, `[[remaining-blockers-full]]` for the full tag breakdown, and `[[deck-audit]]` for priority deck coverage.
+> Updated 2026-12-17 (`commander-rules` `95cb3d6bb`, PR `#1677`). See **[[Coverage-Overview]]** for full metrics, **[[Remaining-Slices]]** for collaborator slice specs, file lanes, and dependencies, `[[Still-Manual]]` for silent gameplay gaps, `[[remaining-blockers-full]]` for the full tag breakdown, and `[[deck-audit]]` for priority deck coverage.
 
 ## Where We Are Today
-- **Last measured coverage baseline (`53a5eb8c8`, PR `#1573`):** **`79.1%`** (`28,068 / 35,471` faces full), **`65 / 65` (`100%`)** priority commanders full, `6,598` real Commander-eligible blocked faces + `805` shelved.
-- **104 PRs (`#1574`–`#1675`) merged since that regen** — completing all of Phase 0 (`37` C++ + `3` Webatrice slices), nearly all of Phase 1 (`R1`, `P1a–c`, `P2a`, `Q1a–c`, `S1a–b`), `Continuous` statics (`R2a–c`), triggers (`P3a/c/d`), `MayPlay`/`Play` & `Effect` partial forms (`R3a1`, `R3b1–2` `#1674`, `R4a` `#1675`, `R4b`), choices & NameCard (`Q3a–c` + webatrice `U2` `#385`), costs/`UnlessCost` (`S3a–b`), `Repeat`/`RepeatEach` (`Q4`), Copy/Clone (`Q5a–b`), Pump/Tokens/Draw (`S4a`, `S4b1–2`, `S4c2`), residual `Defined$` (`P4a–b`), Battles (`T1b`), and Megamorph/Morph (`T6`).
-- **Housekeeping due:** the automated `overnight-queue.json` pending backlog has been dequeued for manual/collaborator pickup; run `regen-coverage.sh` + prune `[[Still-Manual]]` to refresh post-wave coverage numbers.
+- **Latest measured coverage (`95cb3d6bb`, PR `#1677`):** **`80.8%`** (`28,667 / 35,471` faces full, `+599` / `+1.7 pts` vs `53a5eb8c8`), **`65 / 65` (`100%`)** priority commanders full (`5,972 / 6,720` weighted deck-slots full / `88.9%`), **`6,013`** real Commander-eligible blocked faces + **`791`** shelved.
+- **What just landed (`#1574`–`#1677`):** Phase 0 (`37` C++ + `3` Webatrice slices), nearly all of Phase 1 (`R1`, `P1a–c`, `P2a–b` `#1666`, `Q1a–c`, `S1a–b`), `Continuous` statics (`R2a–c`), triggers (`P3a/c/d`), `MayPlay`/`Play` & `Effect` partial forms (`R3a1`, `R3b1–2` `#1674`, `R4a` `#1675`, `R4b`), choices & NameCard (`Q3a–c` + webatrice `U2` `#385`), costs/`UnlessCost` (`S3a–b`), `Repeat`/`RepeatEach` (`Q4`), Copy/Clone (`Q5a–b`), Pump/Tokens/Draw (`S4a`, `S4b1–2`, `S4c2`), residual `Defined$` (`P4a–b`), Battles (`T1b`), and Megamorph/Morph (`T6`).
+- **Housekeeping due:** the automated `overnight-queue.json` pending backlog has been dequeued for manual/collaborator pickup; open a `COV-REGEN` PR (`regen-coverage.sh --open-pr`) to check `docs/forge-coverage.md` into `commander-rules` and prune `[[Still-Manual]]`.
 
 ---
 
@@ -14,8 +14,8 @@
 See **[[Remaining-Slices]]** for detailed scope, card examples, expected files, dependencies, and test plans for every item below.
 
 ### Open PRs Ready to Review / Finish
-- **`P2b` *(`autotrice#1666`, open, `MERGEABLE`)*:** computed token amounts and memory counts (`62` cards). Quarantined in automation only on a `"placeholder"` review summary; reviewing and merging unblocks all of Train `S` below.
 - **`fix-base-red-rest-20261217` *(`autotrice#1650`, draft, `CONFLICTING`)*:** remaining stale tests from `#1641` (batches 1–2) — needs rebase and test run.
+- **`smtp-registration-email` *(`autotrice#1678`, open)*:** Registration e-mail: Autotrice wording and Google Workspace setup (`#771`).
 
 ### Ready for Collaborators (Dequeued C++ Slices — see [[Remaining-Slices]])
 - **`Q2a–d` *(`ChangeZone` sweep — sequential)*:**
@@ -26,7 +26,7 @@ See **[[Remaining-Slices]]** for detailed scope, card examples, expected files, 
 - **`Q1b-rest` *(independent)*:** `TriggeredCard` / `TriggeredAttacker` / `TriggeredNewCard` / `TriggeredTarget` as `ValidSelector` properties inside offered-trigger resolution (`12` cards; `effect_support.*` is now free).
 - **`R3b2-rest` *(independent continuation of `#1674`)*:** remaining `Play` `Controller$` pool/copy/targeted casts (`15` cards) and general `Valid$` zone-pool forms (`23` cards).
 - **`R4a-rest` *(independent continuation of `#1675`)*:** `Effect` `Boon$ True` one-shot delayed triggers (`21` cards) and `ExileOnMoved$ Stack` / nothing-remembered Effect endings (`25` cards).
-- **`S2a–c` & `S4c1` *(after `autotrice#1666` `P2b` — sequential)*:**
+- **`S2a–c` & `S4c1` *(`P2b` `#1666` merged — ready now, sequential)*:**
   - `S2a1`: `Moved` replacements with named exile/shuffle bodies (`51` cards).
   - `S2a2` *(after `S2a1`)*: structural `Moved` bodies on entering (`53` cards).
   - `S2b` *(after `S2a2`)*: `DamageDone` redirect-to-self and doubling bodies (`41` cards).
@@ -66,10 +66,10 @@ See **[[Remaining-Slices]]** for detailed scope, card examples, expected files, 
 
 | Train | What Remains |
 |---|---|
-| **P** | `P2b` (`autotrice#1666` open) + `P3b` / `H4b` / `F3-8` / `DR2j-rest` (re-scope after regen) |
+| **P** | `P3b` / `H4b` / `F3-8` / `DR2j-rest` (re-scope; `P2b` merged in `#1666`) |
 | **Q** | `Q2a`–`Q2d`, `Q1b-rest`, `E1-rest2` + re-scoped `N2-rest` / `E6-rest` |
 | **R** | `R3b2-rest`, `R4a-rest` + re-check `J2b` |
-| **S** | `S2a1`, `S2a2`, `S2b`, `S2c`, `S4c1` (all wait on `#1666` `P2b`) + re-check `I2-rest` |
+| **S** | `S2a1`, `S2a2`, `S2b`, `S2c`, `S4c1` (unblocked now that `#1666` merged) + re-check `I2-rest` |
 | **T** | Silent runtime & standalone mechanics (`T1a`, `T2`, `T3–T5`, unqueued) |
 | **U** | Webatrice client (`#387`–`#389` open, `U1`, `U3–U9`) |
 

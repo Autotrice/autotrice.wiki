@@ -1,6 +1,6 @@
 # Remaining Slices & Collaborator Pickup Guide
 
-> **Updated:** 2026-12-17 against `DanFLewis/autotrice` (`commander-rules` `625fa57b3`, PR `#1675`; last coverage regen at `53a5eb8c8`, PR `#1573`, **`79.1%`** full) and `webatrice` (`main`). See [[Roadmap]] for the high-level status, [[Still-Manual]] for silent gameplay gaps, [[remaining-blockers-full]] for the raw blocker-tag breakdown, and [[deck-audit]] for priority Commander decks.
+> **Updated:** 2026-12-17 against `DanFLewis/autotrice` (`commander-rules` `95cb3d6bb`, PR `#1677`, **`80.8%`** full / `28,667 / 35,471` faces) and `webatrice` (`main`). See [[Coverage-Overview]] and [[Roadmap]] for high-level stats, [[Still-Manual]] for silent gameplay gaps, [[remaining-blockers-full]] for the raw blocker-tag breakdown, and [[deck-audit]] for priority Commander decks.
 
 The automated `overnight-queue.json` pending backlog has been dequeued so human collaborators can pick up remaining slices directly via normal feature-branch PRs.
 
@@ -18,7 +18,7 @@ The automated `overnight-queue.json` pending backlog has been dequeued so human 
 - **Rules engineering invariants:**
   1. **Generic Forge rules only:** never branch on a card name; keep unsupported forms refused with `gaplog::recordGap` and a clear human-readable reason.
   2. **End-to-end slices:** finish each supported form across parser (`R/`), server resolve (`G/`), and symmetric undo (`undoResolve` / `Command_UndoResolve`) rather than shipping a parser-only stub.
-  3. **Check current `commander-rules` first:** `104` PRs (`#1574`–`#1675`) merged after the `#1573` baseline — inspect the live code before writing and skip any form that already works.
+  3. **Check current `commander-rules` first:** verify the live code before writing and skip any form that already works (`autotrice#1666` `P2b`, `#1674` `R3b2`, and `#1675` `R4a` are all merged on `commander-rules`).
   4. **Test placement:** put new tests in focused `tests/rules/*_spec_test.cpp` and `tests/movecard_tests/*_test.cpp` files. Never append to frozen `card_effects_test.cpp` or `card_script_test.cpp`.
   5. **Generated/forbidden files:** never hand-edit or commit `docs/forge-coverage.md` (`regen-coverage.sh` regenerates it in dedicated docs PRs).
   6. **Commit discipline:** never include `Co-Authored-By` or `Generated with` trailers; keep edits scoped to your slice's files.
@@ -32,8 +32,8 @@ The automated `overnight-queue.json` pending backlog has been dequeued so human 
 
 | Repo & PR | Slice / Title | State | What Is Needed |
 |---|---|---|---|
-| `autotrice#1666` | `P2b` (`train-p2b-expr-token-and-memory-counts`) — computed token amounts & memory counts (`TriggerCount$Result`, `TriggerCount$ScryNum`) | Open, `MERGEABLE` | Quarantined in automation only because a reviewer returned a literal `"placeholder"` summary (zero review comments, no CI failures). Review the diff cleanly and merge; **unblocks all 5 Train S slices (`S2a1`–`S2c`, `S4c1`)**. |
 | `autotrice#1650` | `fix-base-red-rest-20261217` — Fix remaining stale tests from `#1641` (batches 1–2) | Draft, `CONFLICTING` | Rebase onto `commander-rules`, verify the affected test targets pass, and mark ready for review. |
+| `autotrice#1678` | `smtp-registration-email` — Registration e-mail: Autotrice wording and Google Workspace setup (`#771`) | Open, `MERGEABLE` | Review email template / config changes and merge. |
 | `webatrice#389` | `fix(game): get the Web Tests baseline green` | Open, `MERGEABLE` | Review and merge to keep `main` Web Tests green. |
 | `webatrice#388` | `Sort hand by type without an imported card database` (`#1227`) | Open, `MERGEABLE` | Review, run Vitest/`typecheck`/`lint`, and merge. |
 | `webatrice#387` | `Show emblems and lasting effects in the turn bar` (`#1225`) | Open, `MERGEABLE` | Review, run Vitest/`typecheck`/`lint`, and merge. |
@@ -115,7 +115,7 @@ The automated `overnight-queue.json` pending backlog has been dequeued so human 
 ### Train S — Replacements & Damage/Fight
 
 #### `S2a1` (`train-s2a1-replacement-moved`)
-- **Dependencies:** `autotrice#1666` (`P2b`).
+- **Dependencies:** none (`autotrice#1666` `P2b` merged into `commander-rules` at `d0daa8b14`).
 - **Expected files:** `R/replacement_spec.{h,cpp}`, `G/effect_support.{h,cpp}`, `G/effects/replacement_body.{h,cpp}`, `G/server_player.cpp`.
 - **Exact scope (in order):** `Event$ Moved` lines whose `ReplaceWith$` body redirects the move elsewhere:
   1. `Moved.Exile` (`21` cards: *Abandoned Sarcophagus*, *Containment Priest*, *Cosmic Intervention*, *Darigaaz Reincarnated*).
@@ -232,15 +232,15 @@ After merging/resolving `#387`–`#389` (`U2` already merged as `webatrice#385`)
 
 ### Parallel Lanes (Minimal Merge Friction)
 ```text
-Lane 1 (Train S):  Review/merge autotrice#1666 ─▶ S2a1 ─▶ S2a2 ─▶ S2b ─▶ S2c ─▶ S4c1
-Lane 2 (Train Q):  Q2a ─▶ Q2b ─▶ Q2c ─▶ Q2d        (also independent: Q1b-rest, E1-rest2)
+Lane 1 (Train S):  S2a1 ─▶ S2a2 ─▶ S2b ─▶ S2c ─▶ S4c1    (#1666 P2b merged)
+Lane 2 (Train Q):  Q2a ─▶ Q2b ─▶ Q2c ─▶ Q2d              (also independent: Q1b-rest, E1-rest2)
 Lane 3 (Train R):  R3b2-rest  ||  R4a-rest
 Lane 4 (Train T):  T1a  ─▶  T2  ||  T3  ||  T4  ||  T5
 Lane 5 (Train U):  webatrice#387–389  ||  U1  ||  U9  ||  U3 ─▶ U5 ─▶ U8 / U6 ─▶ U7
                                                        └─ U4 ┘
-Housekeeping:      rebase/merge #1650; run regen-coverage.sh + prune Still-Manual.md
+Housekeeping:      rebase/merge #1650; open COV-REGEN PR for docs/forge-coverage.md + prune Still-Manual.md
 ```
 
 ### Left Out by Design (Long Tail & Shelved)
 - **Long tail (`~1,536` real faces across `896` low-count tags at `53a5eb8c8`):** niche/single-set mechanics (`Mutates` `32`, `attribute:Solved` `15`, `TwoPiles` `13`, `Airbend` `12`, `VillainousChoice` `12`, `Cloak` `10`, `ControlPlayer` `8`) and `< 10–20` card parameter leftovers.
-- **Shelved non-Commander (`805` faces):** Alchemy (`Perpetual`/`Conjure`/`Seek`/`Specialize`), Planechase, Archenemy, Un-sets (`Stickers`/`Attractions`/`Contraptions`), Ante, `Subgame`, `Draft`, `Bookkeeping`/`StoreSVar`.
+- **Shelved non-Commander (`791` faces at `95cb3d6bb`):** Alchemy (`Perpetual`/`Conjure`/`Seek`/`Specialize`), Planechase, Archenemy, Un-sets (`Stickers`/`Attractions`/`Contraptions`), Ante, `Subgame`, `Draft`, `Bookkeeping`/`StoreSVar`.
