@@ -1,75 +1,71 @@
 # Commander Rules Automation Roadmap
 
-> Updated 2026-12-15 (`commander-rules` `591dc8919`, PR `#1342`). See `[[Current-Priorities]]` and `[[Prioritization-Methodology]]` for technical tracking.
+> Updated 2026-12-17 (`commander-rules` `53a5eb8c8`, PR `#1573`). See `cockatrice-plans/pillar-trains-plan-3.md` for file-disjoint train ownership, `[[Still-Manual]]` for silent gameplay gaps, `[[remaining-blockers-full]]` for the full tag breakdown, and `[[deck-audit]]` for priority deck coverage.
 
-## Where We Are Today
-- **76.5%** of all Magic card faces ever printed are fully automated (`27,119 / 35,471`).
-- **86.1%** of card slots across our 73 priority Commander decks are fully automated.
-- **62 of 65** priority commanders are fully automated (**24 of 24** player-submitted commanders are at 100%).
-
----
-
-## Wrapping Up Right Now (In Flight)
-Before starting the next big push, we are finishing four pieces already underway:
-- **Faster CI & cleaner tests:** Grouping hundreds of standalone test binaries to slash build times and pruning redundant/brittle tests.
-- **Two more priority commanders (`62` -> `64 / 65`):**
-  - *Yarus, Roar of the Old Gods* (returning and flipping face-down creatures).
-  - *Magus Lucea Kane* (mana abilities that attach "copy / add counters to the next X spell" riders).
-- **Damage-source prevention (*Penance* / *Circle of Despair* style):** Choosing a source of damage and consuming a one-shot prevention shield.
+## Where We Are Today (`53a5eb8c8`)
+- **79.1%** of all Magic card faces ever printed are fully automated (**`28,068 / 35,471`**, up from `76.5%` / `27,119` on 2026-12-15).
+- **65 of 65 (100%)** priority commanders are fully automated (including *Yarus*, *Magus Lucea Kane*, and *Mendicant Core* — all landed).
+- **6,598 real Commander-eligible faces** remain blocked (`3,705` sole-blocker + `2,893` multi-blocker across `4,350` tags), plus **805 shelved** non-Commander faces (Alchemy, Planechase, Archenemy, Un-sets, Ante).
 
 ---
 
-## The 6 Big Areas We Are Building Next
+## Master Phased Roadmap (Everything Outside the Long Tail)
 
-### 1. The Last Priority Commander & Cards That Grant Abilities to Other Cards
-- **Speed / *Start your engines!* & *Mendicant Core, Guidelight*:** Adding player Speed tracking (`0` to `4` / Max Speed) and conditional granted triggers — bringing priority commanders to **65 / 65 (100%)**.
-- **Granting triggers, activated abilities, and keywords:** Cards that give other permanents triggered abilities, mana/damage/draw abilities, or keywords (*Windcrag Siege*, *Frostcliff Siege*, *Druid Class*, *Monk Class*, *Barbara Wright*, *Eldrazi Conscription*).
-- **Effects that apply off the battlefield:** Static abilities affecting spells on the stack or cards in graveyards (*Hunting Velociraptor*, *Inspiring Statuary*, *Rain of Riches*).
+Completing **Phases 0–4** touches **`5,788 / 6,598` (`87.7%`)** of remaining real blocked faces and clears **`5,062` (`76.7%`)**, taking full automation from **`79.1%` → `~93.4%` (`33,130 / 35,471`)**. **Phase 5** runs in parallel on Trains `T` and `U` to close the largest silent gameplay gaps in `[[Still-Manual]]`.
 
-### 2. Searches, Tutors & Complex Zone Moves
-- **Filtered & hidden searches:** Tutors and library/graveyard searches with card filters or unrevealed picks (*Sylvan Library*, *Final Parting*, *Lim-Dûl's Vault*, *Town Greeter*, *Eivor*).
-- **Non-controller searches:** Effects where an opponent or chosen player searches or picks cards (*Scheming Symmetry*, *Nicol Bolas, Dragon-God*).
-- **Entering with extras & unusual origins:** Returning cards with counters or attached to something (*Kastral*, *Nine-Lives Familiar*), and moving cards from the stack, exile, or command zone (*Beacon of Tomorrows*, *Command Beacon*, *Bronzebeak Foragers*).
+### Phase 0 — Drain the Active Queue & Re-Baseline *(In Flight)*
+- **37 active C++ slices** already queued (`DR2a–j` object/trigger/player references & `ImmediateTrigger`, `CS3–10` cast-paid/origin/mana-provenance/`AbilityCast` facts, `CE5–7` `Effect` imprint/end/owner, `M1–3` `valid:Player`/`MayPlaySource`/dice-coins, `RX1–3` once-only `Effect` prevention/redirect, `AG2–3` granted statics, `CY2–3` Monarch/Connive replaced draws, `ZO1`, `RP1`, `C1-5`, `F3-2`, `SL1` single-command repeat).
+- **3 active Webatrice slices** (`web-granted-cycling`, `web-prepared-ui`, `web-fetchland-dedup`).
+- **Housekeeping on completion:** prune completed rows from `[[Still-Manual]]` and run `regen-coverage.sh` for clean Phase 1 numbers.
 
-### 3. A General "Instead" (Replacement Effect) Engine
-Instead of hand-coding replacement effects one card at a time, we are designing one general system that lets the server substitute normal game effects whenever a replacement applies — while staying fast on huge 800-permanent boards and preserving single-click Undo:
-- **Draw replacements:** *"If you would draw a card, do X instead"* (*Abundance*, *Sages of the Anima*, *Tomorrow*, *Jace, Wielder of Mysteries*).
-- **Zone-move & global ETB replacements:** Exiling or shuffling cards instead of normal zone moves (*Containment Priest*, *Hallowed Moonlight*, *Abandoned Sarcophagus*) and global "other permanents enter tapped/untapped" effects (*Archelos, Lagoon Mystic*).
-- **Damage replacements & redirection:** Turning damage into mill, counters, or life gain, or redirecting damage to another player/creature (*The Mindskinner*, *Bloatfly Swarm*, *Aegis of Honor*).
-- **Untap replacements:** Effects that stop specific permanents from untapping on a player's untap step.
+### Phase 1 — Shared Core Primitives *(Unblocks Phases 2–4)*
+*Built first so downstream pillars share one clean mechanism instead of per-API workarounds.*
+1. **Shared Long Durations (`Train R` — `R1`):** Extend `effect_duration.h` for `UntilTheEndOfYourNextTurn`, `UntilYourNextUpkeep`, `UntilTheEndOfYourNextUntap`, `UntilHostLeavesPlay`, and `ChangeZone`/`Clone`/`Pump` durations.
+2. **Apply-Time Step Conditions & Post-Step Prompts (`Train P` — `P1a–c`, `~238` faces):** Evaluate `condition:after-*` (`93`), `prompt:after-*` (`59`), `branch:after-*` (`30`), and remaining `BranchConditionSVar` (`32`) *after* an earlier board-mutating step; fixes blind Connive draw-then-discard (`~34` silent).
+3. **`ValidSelector` & `Count$` Core Expansion (`Train Q` `Q1a–c` `~655` net + `Train P` `P2a–b` `~480` net):**
+   - `valid:<stat><cmp><val>` (`cmcEQX`/`cmcLEX`/`cmcLEY` `71`), `valid:!<negated>` (`39`), `valid:(not)shares<Attr>` (`29`), source-relative combat/zone/choice qualifiers (`blockingSource`, `nonChosenCard`, `DrawnThisTurn`).
+   - `expr:ChangeZone.ChangeNum` (`34`), `expr:Token.TokenAmount` (`31`), `expr:Dig.DigNum` (`10`), and memory `count:*` (`Imprinted`, `AffectedX`, `TriggerCount`, `Exiled`).
+4. **Universal Targeting & Zone-Target Routing (`Train S` — `S1a–b`, `~150` `targets:*` + `70` `ValidTgts` + `44` `TgtZone`):** Clear `targets:none` (`52`), `targets:many` (`27`), cross-API `ValidTgts` (`70`), `TgtZone` (`44`), and `TargetingPlayer` (`24`).
 
-### 4. Untargeted Spells, Conditional Counterspells & Staple Effect Gaps
-- **Untargeted / "choose without targeting" effects:** Spells and abilities that affect cards without using targeting arrows (*Aminatou's Augury*, *Jin-Gitaxias, Progress Tyrant*, *Command Beacon*).
-- **Non-standard counterspells:** Countering spells defined by a trigger or condition rather than a simple target (*Jin-Gitaxias*, *Boromir*, *Stubborn Denial*).
-- **Dynamic amounts & weighted modal spells:** Variable token counts, *Mana Drain*'s delayed colorless mana, multi-target effects, and Pawprint-style budget modal spells (*Season of the Burrow*).
+### Phase 2 — The Four Big Engine Pillars *(Biggest Raw Card Jumps; Parallel Trains)*
+1. **`ChangeZone` & `ChangeZoneAll` Sweep (`Train Q` — `Q2a–d`, `~658` faces + `~94` silent):** `DefinedPlayer` (`56`), `ChangeType` (`51`), `Origin.Library`/`Command`/`Hand`/`Exile`, `Hidden` (`39`), `GainControl` (`30`), `WithCounters` (`28` + silent decayed/exalted keyword counters `~94`), `AttachedTo` (`26`), `Chooser` (`24`), `ChangeZoneAll.Defined` (`26`).
+2. **`Continuous` Statics & Layer Grants (`Train R` — `R2a–c`, `~528` faces):** `static:mode.Continuous` (`88`), `AddAbility.<API>` (`63`), `AddKeyword` (`45`), `AddTrigger` (`45`), `EffectZone` (`40`), `IsPresent` (`39`), `CheckSVar`/`SVarCompare` (`69`), `AffectedZone.Stack` (`28`), `SetPower`/`SetToughness` (`25`), `RemoveAllAbilities` (`20`).
+3. **Replacements — `Moved`, `DamageDone` & `Remembered` (`Train S` — `S2a–c`, `~455` net faces):** `replacement:Moved.<SVar>` (`161`, `101` sole), remaining `replacement:DamageDone.<SVar>` (`~95` net after `RX1–3`), `replacement:remembered` (`88`), `replacement:Draw.<SVar>` (`32`), `replacement:Counter` (`16`), plus silent `NoPrevention$ True` (`13`) and shockland enter-tapped timeout default (`~30`).
+4. **Triggers & Trigger-Gates Sweep (`Train P` — `P3a–d`, `~850` net faces excl. `Mutates`):** `Phase.IsPresent`/`CheckSVar`/`ValidPlayer`, cross-event `*.Static` (`83`), remaining `trigger:remembered` (`69`), `delayed:*` (`52`), `trigger-cost:*` (`96`), plus silent `ActivationFirstCombat` (`33`).
 
-### 5. Smarter Card & Player Matching
-Teaching the rules engine to understand the remaining common ways Magic describes *which* cards or players an effect applies to:
-- Player filters and dynamic controller checks (*"controlled by the targeted player"*).
-- Dynamic stat comparisons (*"mana value equal to X"*, *"power less than or equal to..."*) and negated filters (*"not..."*).
-- Shared-attribute checks (*"shares a name / card type with..."*), Siege chosen modes (*Frostcliff Siege*), and Soulbond pairing (*Tandem Lookout*).
+### Phase 3 — Permissions, Choices, Costs & Loops *(Next High-Yield Tier)*
+1. **Non-Continuous Statics & `Play` / `MayPlay` Links (`Train R` — `R3a–b`, `~555` statics + `~109` `Play`):** `CantBeCast` (`30`), `static:remembered` (`23`), `static:combat` (`22`), `ReduceCost` relative/X, `MayPlay` hand/command/`MayPlayLimit > 1`, `ExileFaceDown` `MayPlay` (*Gonti*), and `Play` links (`nothing-remembered`, `Valid`, `source`, `Controller`).
+2. **Choices & NameCard (`Train Q` — `Q3a–c`, `~200` faces + `~47` silent):** `choose:spell-reader` (`39`), silent `SP$ ChooseType`/`ChooseColor` on spells (`~47`), `ChooseCard` (`no-choices`/`defined`/`Library`/`Graveyard`), `ChooseNumber` bounds (`16`), plus optional free-text NameCard (`Q3c`) if `PICK_TEXT` lands in Webatrice (`U2`).
+3. **Costs, `UnlessCost`, Mana Costs & `ManaConvert` (`Train S` — `S3a–b`, `~155` faces + silent edges):** `unless:*` (`117`, `91` sole — per-counter & non-caster payers), `UnlessResolveSubs` (`26`), `mana-cost:*` (`37`), `ManaConvert` during `UnlessCost`/ward/Command/Effect, and Snow/Phyrexian `PayCost` (`~20`).
+4. **Non-Flat `Repeat` & `RepeatEach` Loops (`Train Q` — `Q4`, `~220` net faces):** Board re-measuring `Repeat` (`MaxRepeat:missing` `35`, `RepeatCheckSVar` `24`), `RepeatEach.RepeatPlayers` (`28`), `UseImprinted` (`22`), and `repeat:*.Defined`/expr.
 
-### 6. Remembering Cards Across Effects & Smarter Triggers
-- **Unified card memory:** Designing one clean way for cards to remember what they exiled, imprinted, targeted, or copied across turns, triggers, and zone changes — unlocking cards like *Saw in Half*, *Victimize*, *Cartographer's Hawk*, *Kambal*, and imprint artifacts/enchantments.
-- **Smarter trigger filters:** Properly filtering triggers based on *how* a spell was cast, static trigger conditions, and board-presence checks (*Thundermane Dragon*, *Serra Paragon*, *Intrepid Paleontologist*).
+### Phase 4 — Medium Cross-Cutting Cleanup *(High Conversion After Phases 1–3)*
+1. **Copy & Clone Sweep (`Train Q` — `Q5`, `~192` + `~117` silent):** `source:Clone` (`26`), `CopySpellAbility` (`18`), `CopyPermanent` (`9`), plus silent `Clone Duration$` (`65`), `Clone GainThisAbility$` (`24`), `CopyPermanent RememberTokens$` (`~18`), and graveyard/`ChoiceZone` clones (`~10`).
+2. **Pump Off-Battlefield, `PumpKeywords`, Tokens & Damage/Draw (`Train S` — `S4a–c`):** `PumpZone` (`25`), `pump-param:KW.*` (`100`), `token-param:RememberTokens`/`ValidTgts`/`token-owner:*` (`132`), `DealDamage.ExcessSVar` (`22`), `Draw.RememberDrawn` (`21`), `OptionalDecider` (`15`), plus silent Fight/DealDamage printed Lifelink/Infect/Wither/Deathtouch (`~25+`) & phantom counter-removal (`13`).
+3. **Residual `Effect`, Grants & `Defined$` (`Train R` `R4` + `Train P` `P4`):** `Effect.SetChosenNumber` (`22`), `Effect.Boon` (`20`), `Effect.ExileOnMoved.Stack` (`18`), residual `grants:*`/`keyword:Enchant`/`zone-keyword:*`, and remaining `Defined$` cross-API glue.
 
----
-
-## Alongside the Rules Engine (UI & Polish)
-- **Webatrice UI parity:** Interactive dialogs and badges for damage division, number picking, moving counters between permanents, Pawprint modal costs, restricted-mana pool tooltips, reconnect Fog/Goad badges, and anonymous Disguise Ward `{2}`.
-- **Remaining silent gameplay edge cases (after the core pillars):** Madness when discarded as a cost/cycling, cast-from-exile triggers (Cascade/Discover/Adventure/Madness), non-mana *"unless you pay"* costs, and remaining Foretell shapes.
-
----
-
-## Target Outcome
-Once this cycle lands:
-- **65 / 65 (100%)** of priority commanders automated
-- **~92–94%** of cards in real Commander decks automated
-- **~83–85%** of all Magic cards automated (`~29,500–30,000` faces)
+### Phase 5 — Silent Runtime Quality & Standalone Mechanics *(Parallel Quality Lane Throughout Phases 1–4)*
+*Runs continuously on **Train T** (server) and **Train U** (Webatrice) alongside Phases 1–4 so gameplay correctness keeps pace with coverage:*
+- **Combat correctness (`T1a–b`):** layer-computed effective types in `server_combat.cpp` instead of printed types, commander combat **Infect**, `cmdDealCombatDamage` during open damage choices, and combat damage to **Battles** (`~37`).
+- **Cross-player casting, theft & undo (`T2`):** stolen-card cast triggers/storm/restrictions/undo, object-ID control-change undo, and Madness/exile cast triggers.
+- **Standalone silent mechanics (`T3–T6`):** `Partner with` ETB tutor (`~52`), targeted Venture / Undercity dungeon rooms (`~45`), double-faced Saga final-chapter transform (`~42`), and Megamorph / non-mana Morph turn-up costs (`~35`).
+- **Webatrice client (`U0–U2`):** queued Cycling/Prepared/fetchland slices, storage-land X picker in the Web mana dialog (`~14`) + restricted-mana pool tooltips, and optional `PICK_TEXT` prompt UI.
 
 ---
 
-## How We Are Keeping Quality High
-- **No messy code-splitting for agent convenience:** Core C++ files stay intact and cohesive, with at most one focused worker per area so nothing collides.
-- **Design first on the two tricky pieces:** Only the generic replacement engine and unified object memory get upfront architecture docs before implementation.
-- **No wasted overhead:** Automated guards block zero-code "pin" PRs and brittle "stays manual" tests, and every replacement/board-scan change gets large-board performance and cache-parity tests.
+## Train Map (`pillar-trains-plan-3.md`, Zero File Overlaps)
+
+| Train | Lane Focus | Phases |
+|---|---|---|
+| **P** | Conditions, Triggers, `Defined$` & `Count$` | 1, 2, 4 |
+| **Q** | `ValidSelector`, `ChangeZone`, Choices, `Repeat`/`RepeatEach` & Copy/Clone | 1, 2, 3, 4 |
+| **R** | Shared Durations, `Continuous` Statics, Non-Continuous Statics, `Effect` & `Play` | 1, 2, 3, 4 |
+| **S** | Targeting, Replacements, Costs/`Unless`/`ManaConvert`, Pump, Tokens & Damage/Draw | 1, 2, 3, 4 |
+| **T** | Silent Runtime Quality & Standalone Mechanics (Combat, Theft, Partner with, Venture, Sagas, Morph) | 5 *(parallel)* |
+| **U** | Webatrice Client (`webatrice` repo) | 5 *(parallel)* |
+
+---
+
+## Explicit Cutoff — Left in the Long Tail & Shelved
+- **Long tail (`~1,536` real faces across `896` tags):** single-set / niche mechanics (`Mutates` `32` — skipped; `attribute:Solved` `15`; `TwoPiles` `13`; `Airbend` `12`; `VillainousChoice` `12`; `Cloak` `10`; `ControlPlayer` `8`) and 1–20 card per-API parameter leftovers.
+- **Shelved non-Commander (`805` faces):** Alchemy (`Perpetual`/`Conjure`/`Seek`/`Specialize`), Planechase, Archenemy, Un-sets (`Stickers`/`Attractions`/`Contraptions`), Ante.
