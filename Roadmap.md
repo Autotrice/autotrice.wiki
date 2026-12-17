@@ -50,12 +50,14 @@ Completing **Phases 0–4** touches **`5,788 / 6,598` (`87.7%`)** of remaining r
 - **Cross-player casting, theft & undo (`T2`):** stolen-card cast triggers/storm/restrictions/undo, object-ID control-change undo, and Madness/exile cast triggers.
 - **Standalone silent mechanics (`T3–T6`):** `Partner with` ETB tutor (`~52`), targeted Venture / Undercity dungeon rooms (`~45`), double-faced Saga final-chapter transform (`~42`), and Megamorph / non-mana Morph turn-up costs (`~35`).
 - **Webatrice client (`U0–U2`):** queued Cycling/Prepared/fetchland slices, storage-land X picker in the Web mana dialog (`~14`) + restricted-mana pool tooltips, and optional `PICK_TEXT` prompt UI (done, webatrice `#385`).
-- **Webatrice consolidation and reach (`U3–U7`, `plan-webatrice-ux-polish.md` §6):** the client has several overlapping surfaces for the same job, and some server features have no way in from webatrice. The slices, in order:
+- **Webatrice consolidation and reach (`U3–U9`, `plan-webatrice-ux-polish.md` §6):** the client has several overlapping surfaces for the same job, and some server features have no way in from webatrice. The slices, in order:
   - `U3` one cost panel, so each ability has a single "Activate" entry instead of two.
   - `U4` one docked place for every question the game asks.
   - `U5` one ability list per card in every zone. It covers hand, graveyard, exile and command-zone activation, granted abilities (`ability_key`), `player_id`, `x` and `unearth`; the client never sends these today.
   - `U6` a targeting mode driven by the server, with minimum and maximum targets, dividing, and targets chosen before casting.
   - `U7` the drag gesture split by meaning when automation is on.
+  - `U8` a quick-action bar on your selected permanent, built on the `U5` ability list.
+  - `U9` replay tests that seek back and forth across stack, combat, damage, active-face and counter-type events (none exist today).
 
 ---
 
