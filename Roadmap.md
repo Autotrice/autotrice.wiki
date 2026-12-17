@@ -49,7 +49,13 @@ Completing **Phases 0–4** touches **`5,788 / 6,598` (`87.7%`)** of remaining r
 - **Combat correctness (`T1a–b`):** layer-computed effective types in `server_combat.cpp` instead of printed types, commander combat **Infect**, `cmdDealCombatDamage` during open damage choices, and combat damage to **Battles** (`~37`).
 - **Cross-player casting, theft & undo (`T2`):** stolen-card cast triggers/storm/restrictions/undo, object-ID control-change undo, and Madness/exile cast triggers.
 - **Standalone silent mechanics (`T3–T6`):** `Partner with` ETB tutor (`~52`), targeted Venture / Undercity dungeon rooms (`~45`), double-faced Saga final-chapter transform (`~42`), and Megamorph / non-mana Morph turn-up costs (`~35`).
-- **Webatrice client (`U0–U2`):** queued Cycling/Prepared/fetchland slices, storage-land X picker in the Web mana dialog (`~14`) + restricted-mana pool tooltips, and optional `PICK_TEXT` prompt UI.
+- **Webatrice client (`U0–U2`):** queued Cycling/Prepared/fetchland slices, storage-land X picker in the Web mana dialog (`~14`) + restricted-mana pool tooltips, and optional `PICK_TEXT` prompt UI (done, webatrice `#385`).
+- **Webatrice consolidation and reach (`U3–U7`, `plan-webatrice-ux-polish.md` §6):** the client has several overlapping surfaces for the same job, and some server features have no way in from webatrice. The slices, in order:
+  - `U3` one cost panel, so each ability has a single "Activate" entry instead of two.
+  - `U4` one docked place for every question the game asks.
+  - `U5` one ability list per card in every zone. It covers hand, graveyard, exile and command-zone activation, granted abilities (`ability_key`), `player_id`, `x` and `unearth`; the client never sends these today.
+  - `U6` a targeting mode driven by the server, with minimum and maximum targets, dividing, and targets chosen before casting.
+  - `U7` the drag gesture split by meaning when automation is on.
 
 ---
 
@@ -62,7 +68,7 @@ Completing **Phases 0–4** touches **`5,788 / 6,598` (`87.7%`)** of remaining r
 | **R** | Shared Durations, `Continuous` Statics, Non-Continuous Statics, `Effect` & `Play` | 1, 2, 3, 4 |
 | **S** | Targeting, Replacements, Costs/`Unless`/`ManaConvert`, Pump, Tokens & Damage/Draw | 1, 2, 3, 4 |
 | **T** | Silent Runtime Quality & Standalone Mechanics (Combat, Theft, Partner with, Venture, Sagas, Morph) | 5 *(parallel)* |
-| **U** | Webatrice Client (`webatrice` repo) | 5 *(parallel)* |
+| **U** | Webatrice Client (`webatrice` repo): rules UI, plus consolidating the UI and reaching server features (`U3–U7`) | 5 *(parallel)* |
 
 ---
 
