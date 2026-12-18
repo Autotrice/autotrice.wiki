@@ -2,7 +2,7 @@
 
 Live operational priorities across `DanFLewis/autotrice` (`commander-rules`) and `DanFLewis/webatrice` / `tasogare-digitalily/webatrice` (`main`), ranked per [[Prioritization-Methodology]].
 
-> **Latest Baseline (`95cb3d6bb`, PR `#1677`, 2026-12-17):** **`28,667 / 35,471`** faces full (**`80.8%`**, `+599` faces / `+1.7 pts` vs `53a5eb8c8`), `1,684` partly automated (`4.7%`), `5,120` manual (`14.4%`), `30,470 / 37,214` abilities supported (**`81.9%`**), `6,196 / 7,774` `SP$` spells (**`79.7%`**). Blocked faces: **`6,804`** total = **`6,013` real Commander-eligible** (`3,513` sole + `2,500` multi across `4,145` distinct rules) + **`791` shelved**. Priority decks (`73` deduplicated: `22` submitted + `51` seed — [[deck-audit]]): **`65 / 65` commanders full (`100%`, `24 / 24` submitted FULL)**, **`5,972 / 6,720` weighted deck-slots full (`88.9%`)**, **`2,497 / 3,018` unique non-basics full (`82.7%`)**. Open [[Still-Manual]] rows: **`402`** across **`188`** areas.
+> **Latest Baseline (`95cb3d6bb`, PR `#1677`, 2026-12-17):** **`28,667 / 35,471`** faces full (**`80.8%`**, `+599` faces / `+1.7 pts` vs `53a5eb8c8`), `1,684` partly automated (`4.7%`), `5,120` manual (`14.4%`), `30,470 / 37,214` abilities supported (**`81.9%`**), `6,196 / 7,774` `SP$` spells (**`79.7%`**). Blocked faces: **`6,804`** total = **`6,013` real Commander-eligible** (`3,513` sole + `2,500` multi across `4,145` distinct rules) + **`791` shelved**. Priority decks (`73` deduplicated: `22` submitted + `51` seed — [[deck-audit]]): **`65 / 65` commanders full (`100%`, `24 / 24` submitted FULL)**, **`5,972 / 6,720` weighted deck-slots full (`88.9%`)**, **`2,497 / 3,018` unique non-basics full (`82.7%`)**. Open [[Still-Manual]] rows: **`372`** across **`183`** areas.
 
 ---
 
