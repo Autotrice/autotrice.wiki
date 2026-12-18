@@ -1,6 +1,6 @@
 # Prioritization Methodology
 
-How we decide what work comes next so every PR maximizes real-game Commander coverage cleanly and safely across `DanFLewis/autotrice` (`commander-rules`) and `DanFLewis/webatrice` / `tasogare-digitalily/webatrice` (`main`).
+How we decide what work comes next so every PR maximizes real-game Commander coverage cleanly and safely across `Autotrice/autotrice` (`commander-rules`) and `Autotrice/autotrice-web` (`main`).
 
 ---
 

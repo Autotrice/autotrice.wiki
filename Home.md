@@ -1,6 +1,6 @@
 # Autotrice Wiki
 
-*(Formerly `cockatrice-commander` Wiki — `DanFLewis/autotrice` server + `DanFLewis/webatrice` / `tasogare-digitalily/webatrice` client.)*
+*(Formerly `cockatrice-commander` Wiki — `Autotrice/autotrice` server + `Autotrice/autotrice-web` client.)*
 
 ## Start Here (Most Relevant)
 - **[[Roadmap]]** — Current post-wave engine & client roadmap (`commander-rules`, `Train P–U`), open PRs, and long-tail cutoff.

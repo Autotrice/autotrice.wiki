@@ -45,7 +45,7 @@ Store accepted priority decks as plain-text files under `docs/priority-decks/<sl
 - *(Nice-to-have)* Show a client-side quick preview if available: *"Ready to submit (99 cards) — helps rank missing rules automation."*
 
 ### Path B — GitHub Issue Form (`PRIORITY-DECKS-S1`)
-- Add `.github/ISSUE_TEMPLATE/priority-deck.yml` on `DanFLewis/cockatrice-commander` with structured fields:
+- Add `.github/ISSUE_TEMPLATE/priority-deck.yml` on `Autotrice/autotrice` with structured fields:
   - **Deck Name** (input)
   - **Commander(s)** (input)
   - **Deck URL (optional)** (input — Archidekt / Moxfield / etc.)

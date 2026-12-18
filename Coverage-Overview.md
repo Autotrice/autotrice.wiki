@@ -1,6 +1,6 @@
 # Coverage Overview
 
-Human-readable summary of card automation across `DanFLewis/autotrice` (`commander-rules`).
+Human-readable summary of card automation across `Autotrice/autotrice` (`commander-rules`).
 
 > **Latest Baseline (`95cb3d6bb`, PR `#1677`, 2026-12-17):** **`28,667 / 35,471`** faces fully automated (**`80.8%`**), `27,961` with anything automated (`78.8%`). Priority decks (`73` deduplicated: `22` submitted + `51` seed) hit **`65 / 65` commanders full (`100%`)**, with **`5,972 / 6,720` weighted deck-slots full (`88.9%`)**.
 

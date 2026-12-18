@@ -1,6 +1,6 @@
 # Remaining Slices & Collaborator Pickup Guide
 
-> **Updated:** 2026-12-17 against `DanFLewis/autotrice` (`commander-rules` `95cb3d6bb`, PR `#1677`, **`80.8%`** full / `28,667 / 35,471` faces) and `webatrice` (`main`). See [[Coverage-Overview]] and [[Roadmap]] for high-level stats, [[Still-Manual]] for silent gameplay gaps, [[remaining-blockers-full]] for the raw blocker-tag breakdown, and [[deck-audit]] for priority Commander decks.
+> **Updated:** 2026-12-17 against `Autotrice/autotrice` (`commander-rules` `95cb3d6bb`, PR `#1677`, **`80.8%`** full / `28,667 / 35,471` faces) and `Autotrice/autotrice-web` (`main`). See [[Coverage-Overview]] and [[Roadmap]] for high-level stats, [[Still-Manual]] for silent gameplay gaps, [[remaining-blockers-full]] for the raw blocker-tag breakdown, and [[deck-audit]] for priority Commander decks.
 
 The automated `overnight-queue.json` pending backlog has been dequeued so human collaborators can pick up remaining slices directly via normal feature-branch PRs.
 
@@ -9,8 +9,8 @@ The automated `overnight-queue.json` pending backlog has been dequeued so human 
 ## Collaborator Quick-Start & Guardrails
 
 - **Repositories & base branches:**
-  - **C++ rules/server:** `DanFLewis/autotrice` — target base **`commander-rules`**
-  - **Web client:** `DanFLewis/webatrice` / `tasogare-digitalily/webatrice` — target base **`main`**
+  - **C++ rules/server:** `Autotrice/autotrice` — target base **`commander-rules`**
+  - **Web client:** `Autotrice/autotrice-web` — target base **`main`**
 - **Path shorthands:**
   - `R/` = `libcockatrice_rules/libcockatrice/rules/`
   - `G/` = `libcockatrice_network/libcockatrice/network/server/remote/game/`

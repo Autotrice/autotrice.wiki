@@ -1,6 +1,6 @@
 # Cockatrice rules: shared plan (started 2026-12-04)
 
-Lean live coordination sheet for `DanFLewis/autotrice` (`commander-rules`) and `DanFLewis/webatrice` (`main`).
+Lean live coordination sheet for `Autotrice/autotrice` (`commander-rules`) and `Autotrice/autotrice-web` (`main`).
 
 - **Start here:** [[Home]] · [[Roadmap]] · [[Remaining-Slices]] · [[Coverage-Overview]] · [[Current-Priorities]] · [[Prioritization-Methodology]] · [[Agent-Rules]]
 - **Reference & archives:** [[coverage-blockers]] · [[proto-numbers]] · [[deck-audit]] · [[Still-Manual]] · [[Archive]]
