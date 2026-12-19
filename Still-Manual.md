@@ -9,13 +9,13 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | done #458 | Foretell | the {2} foretell payment is not charged (pay by hand) | ~55 | KW-FORETELL | 2026-12-07 |
 | done #542 | Foretell | SpellCast triggers do not fire for casts from exile | ? | KW-FORETELL | 2026-12-07 |
 | open | Foretell | Foretold/ForetellAnyTurn/Mode$ Foretell trigger and MayPlay Foretold shapes | ~10 | KW-FORETELL | 2026-12-07 |
-| open | Madness | discard as a cost or by cycling is not exiled for madness | ? | KW-MADNESS | 2026-12-07 |
+| done #1039/#1430 | Madness | discard as a cost or by cycling is exiled for madness | ? | KW-MADNESS | 2026-12-18 |
 | open | Madness | dragging a card to the graveyard by hand is not exiled for madness | ? | KW-MADNESS | 2026-12-07 |
 | done 1039 | Madness | a second madness card in one discard goes to the graveyard (one question at a time) | ? | KW-MADNESS | 2026-12-07 |
-| open | Madness | madness cast from exile does not fire whenever-you-cast triggers | ? | KW-MADNESS | 2026-12-07 |
+| done #1696 | Madness | madness cast from exile fires whenever-you-cast triggers | ? | KW-MADNESS | 2026-12-18 |
 | open | Cumulative upkeep | non-mana upkeep costs (PayLife, Discard) are paid by hand | ? | PR #422 | 2026-12-07 |
 | open | Cumulative upkeep | upkeep costs with variables or other payers are paid by hand | ? | PR #422 | 2026-12-07 |
-| open | SpellCast triggers | a spell cast from exile (cascade, discover, or Adventure exile) does not offer its own cast trigger | ? | PR #209, #319, #421 | 2026-12-07 |
+| open | SpellCast triggers | a spell cast from Adventure exile does not offer its own cast trigger (Cascade & Discover landed in #1699) | ? | PR #209, #319, #421, #1699 | 2026-12-18 |
 | done #450 | Station | Station N threshold abilities (becomes a creature, set P/T) are applied by hand | ? | KW-STATION | 2026-12-07 |
 | open | Enters as a copy | ChoiceZone and graveyard copies are chosen and applied by hand | ~10 | PR #416 | 2026-12-07 |
 | open | Enters as a copy | copy exceptions AddTriggers/AddAbilities/AddSVars/NewName/NonLegendary by hand | ? | PR #416 | 2026-12-07 |
@@ -113,7 +113,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Attach | CantAttach statics whose selector answers Unknown (type tests while a type-changing static is out) leave the attach to the player | ? | CANTATTACH | 2026-12-07 |
 | open | Foretell | {2} foretell payment when the pool can pay it more than one way (pay by hand; advisory notice) | ? | #458 | 2026-12-07 |
 | open | Foretell | {2} foretell payment while a foretelling cost changer is out (Ranar, Cosmos Charger, Niko Defies Destiny; pay by hand) | ~3 | #458 | 2026-12-07 |
-| open | Partner with | Partner with ETB tutor (target player may search for the named partner) is not automated and coverage gives no blocker for it: Pir, Imaginative Rascal and other Partner-with pairs | ~52 | REPLACE-QW-2 | 2026-12-07 |
+| done #1500 | Partner with | Partner with ETB tutor (target player may search for the named partner) automated in #1500 | ~52 | REPLACE-QW-2 | 2026-12-18 |
 | open | Counter replacements | One-more/double counter lines are not applied to proliferate, -1/-1 and poison counters from infect/wither damage, PW loyalty-cost (+N) counters, or Saga lore counters (only PutCounter, ETB counters, starting PW loyalty, devour, explore, multiply) | ? | PR #237, REPLACE-QW-2 | 2026-12-07 |
 | done #915 | Mana | TapsForMana reflected bonus when the tap produced 2+ kinds of mana (player picks) | ? | MANA-QW | 2026-12-07 |
 | done #905 | Triggers | Werewolf last-turn spell count ignores spells cast from graveyard/exile | ? | TRIGGER-GATES-2 | 2026-12-07 |
@@ -206,7 +206,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Scry | ScryNum from a trigger/target-dependent or unsupported Count expression | ? | DESTROY-REMEMBER | 2026-12-07 |
 | done #567 | Continuous | Continuous.CanBlockAmount (can block an additional N creatures) stays manual; server_combat_restrictions.cpp held by #490 | ~20 | CONT-GRANTS-3 | 2026-12-07 |
 | open | Damage | Defined$ Targeted on Draw, Discard, Sacrifice, Mill (the same earlier-target form, not read there); LoseLife/DealDamage Targeted that names a card for a life effect, ParentTarget, TargetedOwner/TargetedPlayer forms | ~70 | LOSELIFE-TARGETED | 2026-12-07 |
-| open | Venture | 704.5t dungeon completion SBA and "completed a dungeon" conditions (DungeonCompleted) stay manual | ~17 | PR #484 | 2026-12-07 |
+| done #736 | Venture | 704.5t dungeon completion SBA and "completed a dungeon" conditions (DungeonCompleted) automated (`#736`, `#1238`) | ~17 | PR #484 | 2026-12-18 |
 | open | Venture | targeted dungeon rooms (Mad Mage, Phandelver, Undercity target lists) and Undercity/Initiative-only dungeons are resolved/entered by hand | ~45 | PR #484 | 2026-12-07 |
 | open | Venture | CantVenture and Venture for other players (Defined$ other than You) stay manual | ~1 | PR #484 | 2026-12-07 |
 | done n/a (0 scripts) | Counters | WithCounters decayed/exalted keyword counters on graveyard returns are refused (other keyword counters grant keywords and work on graveyard returns since #546) | ~94 | PR #455 | 2026-12-07 |
@@ -237,7 +237,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | done #900 | GainControl | GainControl refuses stealing an attached permanent (e.g. an attached Equipment or Aura) | ~73 | PR #102 | 2026-12-07 |
 | done #526 | ValidSelector | .blocking in ValidTgts$/ValidCards$ evaluates to Unknown outside combat-trigger events and refuses at resolve | ~185 | PR #37 | 2026-12-07 |
 | open | SBA | Legend rule, unattached Auras, and finished Sagas emit advisory notices only (never auto-moved) | ? | PR #58, #83, #103, #198 | 2026-12-07 |
-| open | Saga DFC | double-faced Saga final-chapter exile-and-return transformed stays manual on Saga triggers, and effect Transformed$ True refuses stolen Sagas (owner != caster), copies/face-down cards, or back faces needing counters/hosts | ~42 | PR #117, #140 | 2026-12-07 |
+| done #1695 | Saga DFC | double-faced Saga final-chapter exile-and-return transformed automated in `#1695`; stolen/copy/face-down or counters/host edge cases stay tracked in Q6b | ~42 | PR #117, #140, #1695 | 2026-12-18 |
 | done #952,#981,#1003,#1013,#1023 | Mana abilities | AB$ Mana abilities with RestrictValid$ (mana.restricted) add unrestricted pool mana with an advisory flag only | ~177 | PR #39, #141, #152 | 2026-12-07 |
 | open | Mana | TapForMana refuses whenever a Blood Moon-style land-type-overwriting or ManaConvert static is on the battlefield (tap lands by hand) | ? | PR #39 | 2026-12-07 |
 | done 532 | PayCost | Command_PayCost returns Unsupported for Phyrexian, snow, and twobrid mana shards (and ReduceCost leaves non-generic/colored shards unchanged) | ~60 | PR #36, #61, #79 | 2026-12-07 |
@@ -301,10 +301,10 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Valid selectors | Card.ThisTurnEnteredYourHand (entered the zone this turn, in its owner's hand) trigger-valid form stays manual | 1 | THIS-TURN-ENTERED | 2026-12-07 |
 | done #567 | Combat | Continuous.CanBlockAmount (block an additional creature) not enforced | ~20 | COMBAT-STATICS | 2026-12-07 |
 | done #612 | Combat | CombatDamageToughness (assign damage by toughness) not applied in damage plan | ~16 | COMBAT-STATICS | 2026-12-07 |
-| open | Combat | AssignCombatDamageAsUnblocked optional choice in damage step | ~13 | COMBAT-STATICS | 2026-12-07 |
+| done #1501 | Combat | AssignCombatDamageAsUnblocked optional choice in damage step automated | ~13 | COMBAT-STATICS | 2026-12-18 |
 | open | Combat | IgnoreLandWalk, CantAttack/CantBlockBy residual shapes, CantAttack+CantBlock residual | ~45 | COMBAT-STATICS | 2026-12-07 |
 | open | Combat | HIDDEN must-be-blocked / all creatures able to block lure keywords from Pump | ~21 | COMBAT-STATICS | 2026-12-07 |
-| open | Combat | Fear/Intimidate/Skulk/Shadow/Horsemanship blocks are only flagged, not checked | ? | COMBAT-STATICS | 2026-12-07 |
+| done #1230 | Combat | Fear/Intimidate/Skulk/Shadow/Horsemanship block enforcement automated (`#1230`) | ? | COMBAT-STATICS | 2026-12-18 |
 | done #562 | Earthbend | animate land + counters + return-tapped delayed trigger (api:Earthbend) | 24 | API-SMALL-3 | 2026-12-07 |
 | done #669 | AddPhase | extra combat/main phases (api:AddPhase) need turn-structure hooks | 13 | API-SMALL-3 | 2026-12-07 |
 | done dup L134 | SkipPhase | skip a step or phase (api:SkipPhase) needs turn-structure hooks | 11 | API-SMALL-3 | 2026-12-07 |
@@ -439,7 +439,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | done #870/#872/#1349/#1359 | Continuous statics | Condition$ MaxSpeed/Blessing/EnduringStory: server tracks no speed, city's blessing or enduring story | ~53 | w15-continuous-condition | 2026-12-10 |
 | open | Zone moves | GainControl$ ChosenPlayer/remembered players, GainControl on Exile/Library picks and targets; non-GainControl 'from a graveyard' picks only search your own | ? | w15-changezone-definedplayer | 2026-12-10 |
 | open | Pump | Duration Perpetual/UntilYourNextUpkeep; PumpZone off the battlefield | ~100 | w15-pump-duration-zone | 2026-12-10 |
-| open | Mana | Unspent mana (persistent included) is never emptied by the server; players empty pools by hand, also at end of turn | ? | w15-persistent-mana | 2026-12-10 |
+| done #1131 | Mana | `emptyManaPools` empties unspent mana at step/phase transitions (`#1131`) | ? | w15-persistent-mana | 2026-12-18 |
 | done dup L453 | Phase gates | this-turn trackers: counters added, discards, tokens created, life lost last turn | ~15 | w15-phase-checksvar | 2026-12-10 |
 | open | Triggers | Exploit: granted Exploit (AddKeyword/Henry Wu), TriggeredExploited$ amounts, Card.exploited | ? | w15-trigger-exploited | 2026-12-10 |
 | done #714/#724 dup L459 | 06. Zone-Move | Face-down move with granted trigger/replacement StaticEffect, Animate RememberObjects, Play a copy of the noted card | 1 | w15-magar-facedown | 2026-12-10 |
@@ -506,7 +506,7 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | done #1611 | Triggers | AbilityCast: TriggeredActivator / TriggeredCardController in the effect (needs the AbilityActivated scope in script_support.cpp) | 7 | trigger-conditions-2 | 2026-12-13 |
 | open | Triggers | AbilityCast: ValidSA left out, or any non-mana ability without inZoneBattlefield (mana, cycling and unearth activations are not noted) | 9 | trigger-conditions-2 | 2026-12-13 |
 | open | Triggers | AbilityCast: Outlast, Embalm, Eternalize, !hasTapCost, SacrificedToPay, CountersRemovedToPay, TargetsValid | 9 | trigger-conditions-2 | 2026-12-13 |
-| open | Casting | Casting another player's card raises no whenever-you-cast trigger, storm count, cast-restriction notice or cast-mode choice (server_player.cpp runs them only for the card's owner) | ? | cast-others-cards | 2026-12-13 |
+| done #1494 | Casting | Casting another player's card raises triggers, storm count, cast-restriction notice and cast-mode choice (`#1494`) | ? | cast-others-cards | 2026-12-18 |
 | open | Casting | Taking back a cast of another player's card: a land play, a cast from an earlier turn, a payment without mana that is not the latest, and a permanent static's MayPlayLimit$ (stays spent this turn) | ? | cast-others-cards | 2026-12-13 |
 | done #1329 | Combat | Continuous AddHiddenKeyword (must be blocked, can't block) mixed with P/T, keywords or Goad in one static (Indrik Umbra, Gnarled Scarhide, Predatory Impetus); needs continuous.cpp | ? | #1097 | 2026-12-13 |
 | open | Combat | CantBlockUnless/CantAttackUnless with an announced X inside an Effect (War Cadence, Whipgrass Entangler); needs effect_static.cpp | ? | #1097 | 2026-12-13 |
@@ -514,13 +514,13 @@ Add a row with `bash C:/Users/Dan/projects/cockatrice-plans/manual-gap.sh "<Area
 | open | Replacements | Phytohydra / Lichenthrope counters-instead lines beyond what DAMAGE-COUNTERS reads, and prevent-all-but-N / half damage lines | ? | f2-7 | 2026-12-13 |
 | open | Replacements | Fight and EachDamage into a creature that loses +1/+1 counters instead of taking damage (Phantom creatures, Oathsworn Knight) are refused | 13 | f2-7 | 2026-12-13 |
 | open | Replacements | Damage to counter removal with more parts or another shape: Bloatfly Swarm, Magma Pummeler, Sekki, Rock Hydra, Underdark Beholder | 5 | f2-7 | 2026-12-13 |
-| open | Combat | While a damage choice is open cmdDealCombatDamage answers COMBAT_REFUSED (waits for X's choice) instead of RespOk; needs server_player.cpp | ? | f2-7 | 2026-12-13 |
-| open | Continuous static grants | Declaring attackers and blockers reads printed types (typesOf in server_combat.cpp), so a permanent whose Creature type a static removed or added is judged wrongly | ? | w21-2-remove-types | 2026-12-13 |
+| done #1505 | Combat | `cmdDealCombatDamage` answers `COMBAT_REFUSED` cleanly while damage choice open (`#1505`) | ? | f2-7 | 2026-12-18 |
+| done #1521 | Continuous static grants | `server_combat.cpp` `typesOf` reads layer-computed effective types (`#1521`) | ? | w21-2-remove-types | 2026-12-18 |
 | open | Continuous static grants | Type-removing statics: creature counts and type selectors answer unknown while one is out (anyTypeChangingStatic); lines that also set P/T or grant keywords to a type-tested set (Nim Deathmantle), SetColor, SetName, RemoveAllAbilities, RemoveSubTypes beside a removal | ? | w21-2-remove-types | 2026-12-13 |
-| open | Control changes | Undo of a control change finds its card by table position, not by object, so it refuses after the card changed hands again | ? | object-identity-rest | 2026-12-13 |
+| done #1505 | Control changes | Undo of a control change tracks card by object identity (`#1505`) | ? | object-identity-rest | 2026-12-18 |
 | open | Damage | DamageAll, DealDamage and Fight amounts that read a card an earlier part put onto the battlefield miss the counters it entered with (Too Greedily, Too Deep; Aspiring Champion; Guild Feud) | ? | object-identity-rest | 2026-12-13 |
 | open | Mana abilities | RestrictValid$ unreadable restrictions, Ward/unless cost overrides, and Webatrice restricted-mana pool tooltips | ? | W24-1 leftover | 2026-12-14 |
 | open | MayPlay statics | MayPlay non-mana alternate costs (discard/sacrifice alt costs; free-cast, plain-mana alt, and any-color landed in #908/#917/#1173) | ? | W24-2 leftover | 2026-12-14 |
 | open | Pump | UntilHostLeavesPlayOrEOT on spell-sourced pumps and Double off the battlefield (permanent pumps + PumpAll Double landed in #899) | ? | W24-3 leftover | 2026-12-14 |
-| open | Combat | combat damage from a commander with Infect stays manual (Toxic automated in #1295) | ? | PR #45 leftover | 2026-12-15 |
+| done #1521 | Combat | combat damage from a commander with Infect automated (`#1521`; Toxic in `#1295`) | ? | PR #45 leftover | 2026-12-18 |
 | done #1353/#1510 | Replacements | ChooseSource picker + next-damage Effect prevention (server handler, source-keyed once-shield) | ~66 | penance-choosesource-prevention | 2026-12-15 |
