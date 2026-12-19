@@ -1,86 +1,86 @@
-# Complete Remaining Blocking Rules (`commander-rules` `1090f7cf1`)
+# Complete Remaining Blocking Rules (`commander-rules` `c16ca65b3`)
 
-Generated from `coverage-dump.tsv` (`forge_coverage_test.exe` against `forge-cards`, `35,471` total faces: `29,448` fully automated / `83.0%`, `1,573` partly automated / `4.4%`, `4,450` manual / `12.5%`).
+Generated from `coverage-dump.tsv` (`forge_coverage_test.exe` against `forge-cards`, `35,471` total faces: `29,519` fully automated / `83.2%`, `1,554` partly automated / `4.4%`, `4,398` manual / `12.4%`).
 
 ## 1. Overview & Blocker-Count Distribution
 
-- **Total blocked faces:** **`6,023`** (`5,231` real Commander-eligible + `792` shelved non-Commander/Alchemy/Planechase/Archenemy/Un/Ante)
-- **Real Commander-eligible blocked faces:** **`5,231`** (`3,190` sole-blocker + `2,041` multi-blocker across **`3,855`** distinct blocking rules)
-- **Open `Still-Manual` items (`Still-Manual.md`):** **`359`** rows across **`180`** areas
+- **Total blocked faces:** **`5,952`** (`5,160` real Commander-eligible + `792` shelved non-Commander/Alchemy/Planechase/Archenemy/Un/Ante)
+- **Real Commander-eligible blocked faces:** **`5,160`** (`3,159` sole-blocker + `2,001` multi-blocker across **`3,823`** distinct blocking rules)
+- **Open `Still-Manual` items (`Still-Manual.md`):** **`376`** rows across **`180`** areas
 
 | Blockers on real face | Faces | % of real blocked |
 |---|---:|---:|
-| 1 | 3190 | 61.0% |
-| 2 | 1139 | 21.8% |
-| 3 | 495 | 9.5% |
-| 4 | 205 | 3.9% |
-| 5 | 96 | 1.8% |
-| 6 | 56 | 1.1% |
+| 1 | 3159 | 61.2% |
+| 2 | 1125 | 21.8% |
+| 3 | 479 | 9.3% |
+| 4 | 201 | 3.9% |
+| 5 | 96 | 1.9% |
+| 6 | 51 | 1.0% |
 | 7 | 28 | 0.5% |
-| 8+ (max 19) | 22 | 0.4% |
+| 8+ (max 19) | 21 | 0.4% |
 
 ### Concentration across Top N real rules
 
 | Top N rules | Unique real faces touched | % of real blocked | Faces completely cleared |
 |---:|---:|---:|---:|
-| Top 10 | 332 | 6.3% | 76 (1.5%) |
-| Top 25 | 581 | 11.1% | 145 (2.8%) |
-| Top 50 | 877 | 16.8% | 276 (5.3%) |
-| Top 100 | 1285 | 24.6% | 534 (10.2%) |
-| Top 250 | 2044 | 39.1% | 1064 (20.3%) |
-| Top 500 | 2787 | 53.3% | 1768 (33.8%) |
-| Top 3855 | 5231 | 100.0% | 5231 (100.0%) |
+| Top 10 | 314 | 6.1% | 65 (1.3%) |
+| Top 25 | 565 | 10.9% | 147 (2.8%) |
+| Top 50 | 848 | 16.4% | 278 (5.4%) |
+| Top 100 | 1256 | 24.3% | 530 (10.3%) |
+| Top 250 | 2010 | 39.0% | 1047 (20.3%) |
+| Top 500 | 2752 | 53.3% | 1751 (33.9%) |
+| Top 3823 | 5160 | 100.0% | 5160 (100.0%) |
 
 ## 2. Rollup by Architectural Pillar (Real Commander-Eligible Faces)
 
-Cross-cutting engine pillars **01–08** touch **`4,508 / 5,231` (`86.2%`)** of real blocked faces and **completely clear `3,763 / 5,231` (`71.9%`)** without adding any new niche `api:*`. Distinct unimplemented APIs (`09`) are only **`215`** sole faces (`4.1%`).
+Cross-cutting engine pillars **01–08** touch **`4,430 / 5,160` (`85.9%`)** of real blocked faces and **completely clear `3,699 / 5,160` (`71.7%`)** without adding any new niche `api:*`. Distinct unimplemented APIs (`09`) are only **`222`** sole faces (`4.3%`).
 
 | Pillar | Real Faces Touched | Sole-Pillar Faces | Distinct Tags Collapsed | Top 4 Tags |
 |---|---:|---:|---:|---|
-| **01. Condition & Activation Timing Gates** | 519 | 216 | 255 | `trigger-param:Phase.CheckSVar` (32), `trigger-param:Phase.IsPresent` (29), `static-param:Continuous.Condition` (23), `static-param:Continuous.IsPresent` (22) |
-| **02. Context: Remembered / LKI / Triggered** | 1002 | 454 | 578 | `replacement:remembered` (47), `trigger:remembered` (38), `param:Play.nothing-remembered` (25), `static:remembered` (19) |
-| **03. Continuous, Layers, Durations & Grants** | 464 | 183 | 191 | `static-param:Continuous.AddTrigger` (36), `static:mode.Continuous` (19), `zone:Continuous.AffectedZone.Stack` (18), `static-param:Continuous.CharacteristicDefining` (18) |
-| **04. Subjects, Selectors & Targets** | 1211 | 637 | 776 | `valid:Player` (39), `param:ChangeZone.DefinedPlayer` (32), `targets:none` (29), `targets:many` (20) |
-| **05. Expressions, Counts & Amounts** | 341 | 203 | 162 | `expr:Token.TokenAmount` (20), `expr:StoreSVar.CountSVar` (12), `expr:StoreSVar.Calculate` (9), `count:Teamwork` (8) |
-| **06. Zone-Move, Hidden Search & Play-Exile** | 568 | 270 | 222 | `param:ChangeZone.Hidden` (32), `param:ChangeZone.ChangeType` (25), `zone:ChangeZone.Origin.Exile` (24), `param:ChangeZone.GainControl` (23) |
-| **07. Triggers, Replacements & Delayed** | 927 | 646 | 460 | `trigger:Mutates` (32), `replacement:prevent:ValidTarget` (13), `replacement:DamageDone` (12), `replacement:DamageDone.SelflessDmg` (12) |
-| **08. Costs, Mana, Flow & Other Statics** | 679 | 411 | 377 | `static:combat` (22), `repeat:until.spliced-pass` (20), `static:mode.CantRegenerate` (18), `static:mode.CantBeActivated` (16) |
-| **09. Distinct Unimplemented APIs & Mechanics** | 381 | 215 | 169 | `choose:spell-reader` (19), `source:CopySpellAbility` (18), `attribute:Solved` (15), `api:Airbend` (12) |
-| **10. Other Per-API Parameters** | 913 | 438 | 512 | `param:Discard.Mode` (18), `param:Clone.CloneTarget` (17), `param:Discard.DefinedCards` (17), `param:Branch.BranchConditionSVar` (16) |
-| **11. Unclassified** | 263 | 52 | 153 | `Exile` (37), `Graveyard` (20), `choosenumber:defined` (14), `choosenumber:unused` (12) |
+| **01. Condition & Activation Timing Gates** | 507 | 213 | 254 | `trigger-param:Phase.IsPresent` (29), `trigger-param:Phase.CheckSVar` (25), `static-param:Continuous.Condition` (23), `static-param:Continuous.IsPresent` (22) |
+| **02. Context: Remembered / LKI / Triggered** | 977 | 449 | 573 | `replacement:remembered` (47), `trigger:remembered` (38), `static:remembered` (19), `valid:Remembered` (17) |
+| **03. Continuous, Layers, Durations & Grants** | 462 | 183 | 191 | `static-param:Continuous.AddTrigger` (34), `static:mode.Continuous` (19), `zone:Continuous.AffectedZone.Stack` (18), `static-param:Continuous.CharacteristicDefining` (18) |
+| **04. Subjects, Selectors & Targets** | 1192 | 633 | 767 | `valid:Player` (39), `param:ChangeZone.DefinedPlayer` (32), `targets:none` (29), `targets:many` (20) |
+| **05. Expressions, Counts & Amounts** | 314 | 186 | 155 | `expr:Token.TokenAmount` (19), `expr:StoreSVar.CountSVar` (12), `expr:StoreSVar.Calculate` (9), `expr:Surveil.Amount` (7) |
+| **06. Zone-Move, Hidden Search & Play-Exile** | 539 | 263 | 217 | `param:ChangeZone.Hidden` (32), `param:ChangeZone.ChangeType` (25), `zone:ChangeZone.Origin.Exile` (24), `param:ChangeZone.GainControl` (23) |
+| **07. Triggers, Replacements & Delayed** | 926 | 648 | 459 | `trigger:Mutates` (32), `replacement:prevent:ValidTarget` (13), `replacement:DamageDone` (12), `replacement:DamageDone.SelflessDmg` (12) |
+| **08. Costs, Mana, Flow & Other Statics** | 673 | 409 | 376 | `static:combat` (22), `repeat:until.spliced-pass` (20), `static:mode.CantRegenerate` (18), `static:mode.CantBeActivated` (16) |
+| **09. Distinct Unimplemented APIs & Mechanics** | 377 | 222 | 169 | `choose:spell-reader` (19), `source:CopySpellAbility` (18), `attribute:Solved` (15), `api:Airbend` (12) |
+| **10. Other Per-API Parameters** | 911 | 437 | 511 | `param:Discard.Mode` (18), `param:Clone.CloneTarget` (17), `param:Discard.DefinedCards` (17), `param:Branch.BranchConditionSVar` (16) |
+| **11. Unclassified** | 262 | 52 | 151 | `Exile` (37), `Graveyard` (20), `choosenumber:defined` (14), `choosenumber:unused` (12) |
 
 ## 3. Rollup by Reason Family (`prefix:`) — Real Faces
 
 | Rank | Family | Unique Faces Blocked | Faces Exclusively in Family | Distinct Rules | Top Sub-Reasons |
 |--:|---|--:|--:|--:|---|
-| 1 | `param:` | 1888 | 1065 | 1079 | `param:ChangeZone.Hidden` (32), `param:ChangeZone.DefinedPlayer` (32), `param:ChangeZone.ChangeType` (25), `param:Play.nothing-remembered` (25) |
-| 2 | `defined:` | 587 | 278 | 396 | `defined:Pump.TriggeredCard` (16), `defined:Animate.TriggeredCardLKICopy` (12), `defined:TriggeredAttackerLKICopy` (11), `defined:RevealHand.Targeted` (10) |
-| 3 | `valid:` | 515 | 282 | 306 | `valid:Player` (39), `valid:Remembered` (17), `valid:cmcEQX` (15), `valid:You` (11) |
-| 4 | `static:` | 471 | 306 | 249 | `static:combat` (22), `static:remembered` (19), `static:mode.Continuous` (19), `static:mode.CantRegenerate` (18) |
-| 5 | `trigger-param:` | 417 | 233 | 211 | `trigger-param:Phase.CheckSVar` (32), `trigger-param:Phase.IsPresent` (29), `trigger-param:Phase.ValidPlayer` (15), `trigger-param:Phase.Phase` (12) |
-| 6 | `replacement:` | 406 | 313 | 231 | `replacement:remembered` (47), `replacement:prevent:ValidTarget` (13), `replacement:DamageDone` (12), `replacement:DamageDone.SelflessDmg` (12) |
-| 7 | `trigger:` | 263 | 200 | 74 | `trigger:remembered` (38), `trigger:Mutates` (32), `trigger:endsEffect.mayPlay` (11), `trigger:DayTimeChanges` (10) |
+| 1 | `param:` | 1852 | 1051 | 1074 | `param:ChangeZone.Hidden` (32), `param:ChangeZone.DefinedPlayer` (32), `param:ChangeZone.ChangeType` (25), `param:ChangeZone.GainControl` (23) |
+| 2 | `defined:` | 578 | 278 | 390 | `defined:Pump.TriggeredCard` (16), `defined:Animate.TriggeredCardLKICopy` (12), `defined:TriggeredAttackerLKICopy` (11), `defined:RevealHand.Targeted` (10) |
+| 3 | `valid:` | 504 | 278 | 299 | `valid:Player` (39), `valid:Remembered` (17), `valid:cmcEQX` (15), `valid:You` (11) |
+| 4 | `static:` | 466 | 305 | 249 | `static:combat` (22), `static:remembered` (19), `static:mode.Continuous` (19), `static:mode.CantRegenerate` (18) |
+| 5 | `trigger-param:` | 407 | 226 | 209 | `trigger-param:Phase.IsPresent` (29), `trigger-param:Phase.CheckSVar` (25), `trigger-param:Phase.ValidPlayer` (13), `trigger-param:Phase.Phase` (12) |
+| 6 | `replacement:` | 406 | 316 | 231 | `replacement:remembered` (47), `replacement:prevent:ValidTarget` (13), `replacement:DamageDone` (12), `replacement:DamageDone.SelflessDmg` (12) |
+| 7 | `trigger:` | 263 | 201 | 74 | `trigger:remembered` (38), `trigger:Mutates` (32), `trigger:endsEffect.mayPlay` (11), `trigger:DayTimeChanges` (10) |
 | 8 | `zone:` | 229 | 39 | 42 | `zone:ChangeZone.Origin.Exile` (24), `zone:Continuous.AffectedZone.Stack` (18), `zone:ChangeZone.Origin.Sideboard` (18), `zone:ChangeZone.Origin.Graveyard` (16) |
-| 9 | `count:` | 219 | 141 | 115 | `count:Teamwork` (8), `count:ExiledWith` (7), `count:TargetedPlayer` (6), `count:TopOfLibraryCMC` (6) |
-| 10 | `static-param:` | 214 | 69 | 71 | `static-param:Continuous.AddTrigger` (36), `static-param:Continuous.Condition` (23), `static-param:Continuous.IsPresent` (22), `static-param:Continuous.CheckSVar` (18) |
+| 9 | `static-param:` | 209 | 69 | 71 | `static-param:Continuous.AddTrigger` (34), `static-param:Continuous.Condition` (23), `static-param:Continuous.IsPresent` (22), `static-param:Continuous.CharacteristicDefining` (18) |
+| 10 | `count:` | 189 | 122 | 109 | `count:ChosenCard` (6), `count:PlayerCountOpponents` (5), `count:AffectedX` (5), `count:Revealed` (5) |
 | 11 | `repeat:` | 187 | 111 | 149 | `repeat:until.spliced-pass` (20), `repeat:LoseLife.LifeAmount.expr` (9), `repeat:ChooseCard.Choices` (8), `repeat:DealDamage.NumDmg.expr` (6) |
 | 12 | `trigger-valid:` | 170 | 96 | 129 | `trigger-valid:Card.EffectSource` (9), `trigger-valid:Card.Self+kicked 1` (7), `trigger-valid:Card.Self+kicked 2` (7), `trigger-valid:Card.Self+bargained` (6) |
-| 13 | `expr:` | 150 | 72 | 58 | `expr:Token.TokenAmount` (20), `expr:StoreSVar.CountSVar` (12), `expr:StoreSVar.Calculate` (9), `expr:Surveil.Amount` (7) |
-| 14 | `api:` | 142 | 99 | 43 | `api:Airbend` (12), `api:VillainousChoice` (12), `api:Cloak` (11), `api:ControlPlayer` (8) |
+| 13 | `expr:` | 145 | 71 | 56 | `expr:Token.TokenAmount` (19), `expr:StoreSVar.CountSVar` (12), `expr:StoreSVar.Calculate` (9), `expr:Surveil.Amount` (7) |
+| 14 | `api:` | 142 | 101 | 43 | `api:Airbend` (12), `api:VillainousChoice` (12), `api:Cloak` (11), `api:ControlPlayer` (8) |
 | 15 | `(bare)` | 125 | 1 | 52 | `Exile` (37), `Graveyard` (20), `Hand` (11), `Stack` (11) |
-| 16 | `condition:` | 97 | 45 | 33 | `condition:after-changezone` (21), `condition:Remembered` (12), `condition:Optional` (8), `condition:after-destroy` (6) |
+| 16 | `condition:` | 97 | 46 | 33 | `condition:after-changezone` (21), `condition:Remembered` (12), `condition:Optional` (8), `condition:after-destroy` (6) |
 | 17 | `targets:` | 96 | 19 | 20 | `targets:none` (29), `targets:many` (20), `targets:ChangeZoneAll` (9), `targets:SacrificeAll` (6) |
-| 18 | `keyword:` | 86 | 60 | 71 | `keyword:Protection` (5), `keyword:Debuff.Indestructible` (4), `keyword:Equip:2` (3), `keyword:Equip:1` (3) |
+| 18 | `keyword:` | 86 | 61 | 71 | `keyword:Protection` (5), `keyword:Debuff.Indestructible` (4), `keyword:Equip:2` (3), `keyword:Equip:1` (3) |
 | 19 | `pump-param:` | 85 | 43 | 56 | `pump-param:KW.Suspend` (14), `pump-param:KW.HIDDEN CARDNAME can't attack.` (5), `pump-param:KW.Protection:Player.PlayerUID_ChosenPlayerUID:ChosenPlayerName` (3), `pump-param:KW.CARDNAME can't block.` (3) |
-| 20 | `unless:` | 73 | 54 | 52 | `unless:payer:TargetedController` (9), `unless:per-counter` (6), `unless:payer:Targeted` (6), `unless:payer:TriggeredTargetController` (3) |
-| 21 | `token-param:` | 59 | 44 | 33 | `token-param:TokenToughness` (9), `token-param:RememberOriginalTokens` (8), `token-param:ValidTgts` (8), `token-param:TokenPower` (7) |
+| 20 | `unless:` | 72 | 54 | 51 | `unless:payer:TargetedController` (9), `unless:per-counter` (6), `unless:payer:Targeted` (6), `unless:payer:TriggeredTargetController` (3) |
+| 21 | `token-param:` | 59 | 45 | 33 | `token-param:TokenToughness` (9), `token-param:RememberOriginalTokens` (8), `token-param:ValidTgts` (8), `token-param:TokenPower` (7) |
 | 22 | `trigger-cost:` | 51 | 45 | 38 | `trigger-cost:Forage` (5), `trigger-cost:ExileFromGrave<1/CARDNAME>` (3), `trigger-cost:CollectEvidence<4>` (3), `trigger-cost:X R` (3) |
-| 23 | `granted:` | 48 | 0 | 63 | `granted:trigger-param:Attacks.CheckSVar` (5), `granted:unless:cost:DefinedCost_Self` (3), `granted:defined:OriginalHost` (2), `granted:api:ManaReflected` (2) |
+| 23 | `granted:` | 47 | 0 | 61 | `granted:trigger-param:Attacks.CheckSVar` (5), `granted:unless:cost:DefinedCost_Self` (3), `granted:defined:OriginalHost` (2), `granted:api:ManaReflected` (2) |
 | 24 | `grants:` | 46 | 22 | 13 | `grants:Replacements` (11), `grants:staticAbilities` (9), `grants:Abilities.mana` (8), `grants:Triggers.zone:Exile` (4) |
 | 25 | `choosecard:` | 40 | 9 | 19 | `choosecard:validtgts` (8), `choosecard:defined` (7), `choosecard:zone.Graveyard` (6), `choosecard:reveal` (3) |
 | 26 | `prompt:` | 40 | 19 | 11 | `prompt:after-changezone` (14), `prompt:after-discard` (7), `prompt:after-token` (5), `prompt:after-sacrifice` (4) |
-| 27 | `choose:` | 39 | 12 | 10 | `choose:spell-reader` (19), `choose:name-reader` (9), `choose:defined` (4), `choose:type-shape` (3) |
-| 28 | `delayed:` | 36 | 13 | 27 | `delayed:ability-line` (5), `delayed:mode.ChangesController` (4), `delayed:RememberObjects.Execute.CopyPermanent` (3), `delayed:Condition` (3) |
+| 27 | `delayed:` | 36 | 13 | 27 | `delayed:ability-line` (5), `delayed:mode.ChangesController` (4), `delayed:RememberObjects.Execute.CopyPermanent` (3), `delayed:Condition` (3) |
+| 28 | `choose:` | 35 | 15 | 10 | `choose:spell-reader` (19), `choose:defined` (4), `choose:type-shape` (3), `choose:type-Land` (3) |
 | 29 | `source:` | 32 | 2 | 3 | `source:CopySpellAbility` (18), `source:Clone` (11), `source:CopyPermanent` (3) |
 | 30 | `attribute:` | 26 | 6 | 5 | `attribute:Solved` (15), `attribute:Plotted` (4), `attribute:Saddled` (3), `attribute:Commander` (2) |
 | 31 | `zone-keyword:` | 23 | 0 | 19 | `zone-keyword:Improvise` (3), `zone-keyword:Foretell` (2), `zone-keyword:Ninjutsu` (2), `zone-keyword:Miracle` (1) |
@@ -89,9 +89,9 @@ Cross-cutting engine pillars **01–08** touch **`4,508 / 5,231` (`86.2%`)** of 
 | 34 | `choosenumber:` | 19 | 3 | 3 | `choosenumber:defined` (14), `choosenumber:unused` (12), `choosenumber:bounds` (3) |
 | 35 | `newController:` | 19 | 6 | 15 | `newController:NextPlayerToYourRight` (2), `newController:TriggeredAttackingPlayer` (2), `newController:Player.withMostLife` (2), `newController:Targeted` (2) |
 | 36 | `trigger-mana:` | 16 | 12 | 12 | `trigger-mana:unread` (4), `trigger-mana:param:SubAbility` (3), `trigger-mana:param:IsPresent` (2), `trigger-mana:produced:Combo Any` (2) |
-| 37 | `dig:` | 14 | 5 | 5 | `dig:destination` (4), `dig:player` (3), `dig:library-position` (3), `dig:found-destination` (3) |
-| 38 | `token-owner:` | 13 | 7 | 9 | `token-owner:TriggeredTargetController` (2), `token-owner:Player.Opponent+controlsCreature.attacking Player.EnchantedBy` (2), `token-owner:TriggeredAttackingPlayer` (2), `token-owner:RememberedOwner` (2) |
-| 39 | `mana-cost:` | 12 | 12 | 12 | `mana-cost:untapYType<1/Land.OppCtrl/land>` (1), `mana-cost:CollectEvidence<3>` (1), `mana-cost:Exile<1/Creature>` (1), `mana-cost:tapXType<X/Card.token/token>` (1) |
+| 37 | `token-owner:` | 13 | 7 | 9 | `token-owner:TriggeredTargetController` (2), `token-owner:Player.Opponent+controlsCreature.attacking Player.EnchantedBy` (2), `token-owner:TriggeredAttackingPlayer` (2), `token-owner:RememberedOwner` (2) |
+| 38 | `mana-cost:` | 12 | 12 | 12 | `mana-cost:untapYType<1/Land.OppCtrl/land>` (1), `mana-cost:CollectEvidence<3>` (1), `mana-cost:Exile<1/Creature>` (1), `mana-cost:tapXType<X/Card.token/token>` (1) |
+| 39 | `dig:` | 11 | 3 | 4 | `dig:destination` (4), `dig:player` (3), `dig:found-destination` (3), `dig:revealed-destination` (1) |
 | 40 | `trigger-zone:` | 11 | 3 | 4 | `trigger-zone:TriggerZones.Exile` (5), `trigger-zone:TriggerZones.Battlefield` (3), `trigger-zone:TriggerZones.Stack` (3), `trigger-zone:TriggerZones.Hand` (1) |
 | 41 | `counter:` | 10 | 0 | 2 | `counter:PutCounter.type` (9), `counter:MoveCounter.type` (1) |
 | 42 | `attach:` | 9 | 6 | 5 | `attach:choices` (3), `attach:targets` (2), `attach:chooser` (2), `attach:choices-parent-target` (1) |
@@ -100,11 +100,11 @@ Cross-cutting engine pillars **01–08** touch **`4,508 / 5,231` (`86.2%`)** of 
 | 45 | `amount:` | 7 | 6 | 3 | `amount:X` (3), `amount:UrzaAmount` (3), `amount:PreventDamage.target` (1) |
 | 46 | `produced:` | 7 | 3 | 6 | `produced:Special LastNotedType` (2), `produced:Special EachColoredManaSymbol_Milled` (1), `produced:Combo ColorID` (1), `produced:Combo Chosen` (1) |
 | 47 | `shape:` | 7 | 1 | 3 | `shape:targetAndDefined` (4), `shape:noTarget` (2), `shape:exchangeTargetCount` (1) |
-| 48 | `target:` | 7 | 6 | 3 | `target:player` (6), `target:unexpected` (6), `target:ambiguous` (1) |
-| 49 | `targettype:` | 7 | 3 | 9 | `targettype:Sorcery.singleTarget` (1), `targettype:Instant.singleTarget` (1), `targettype:SpellAbility.numTargets EQ1` (1), `targettype:Spell.numTargets EQ1` (1) |
+| 48 | `target:` | 7 | 6 | 3 | `target:unexpected` (6), `target:player` (6), `target:ambiguous` (1) |
+| 49 | `targettype:` | 7 | 4 | 9 | `targettype:Sorcery.singleTarget` (1), `targettype:Instant.singleTarget` (1), `targettype:SpellAbility.numTargets EQ1` (1), `targettype:Spell.numTargets EQ1` (1) |
 | 50 | `value:` | 7 | 2 | 3 | `value:Clone.ChoiceZone` (5), `value:CopyPermanent.TokenAttacking` (1), `value:CopyPermanent.AddKeywords` (1) |
 | 51 | `affected:` | 6 | 0 | 1 | `affected:missing` (6) |
-| 52 | `unattach:` | 6 | 4 | 2 | `unattach:defined` (6), `unattach:not-an-ability` (6) |
+| 52 | `unattach:` | 6 | 4 | 2 | `unattach:not-an-ability` (6), `unattach:defined` (6) |
 | 53 | `loseControl:` | 5 | 0 | 4 | `loseControl:StaticCommandCheck` (2), `loseControl:UntilSourceUnattached` (1), `loseControl:EndOfCombat` (1), `loseControl:LoseControl` (1) |
 | 54 | `animate:` | 4 | 1 | 1 | `animate:target-count` (4) |
 | 55 | `cda:` | 4 | 3 | 3 | `cda:duplicate` (2), `cda:param.IsPresent` (1), `cda:param.ExcludeZone` (1) |
@@ -133,8 +133,8 @@ Several top rows here are **diagnostic masking** (`script_support.cpp` / `link_c
 
 | Rank | Parameter | Real Faces | APIs | Classification | Sample APIs |
 |--:|---|--:|--:|---|---|
-| 1 | `ValidTgts` | 64 | 20 | Shared `TargetSpec` / multi-API targeting gap | Blight, ChooseNumber, ChoosePlayer, ChooseType, Clash (+15) |
-| 2 | `Defined` | 48 | 17 | Per-API / Zone / Memory modifier | AddOrRemoveCounter, Amass, Assimilate, Branch, ChangeText (+12) |
+| 1 | `ValidTgts` | 62 | 20 | Shared `TargetSpec` / multi-API targeting gap | Blight, ChooseNumber, ChoosePlayer, ChooseType, Clash (+15) |
+| 2 | `Defined` | 44 | 17 | Per-API / Zone / Memory modifier | AddOrRemoveCounter, Amass, Assimilate, Branch, ChangeText (+12) |
 | 3 | `DefinedCards` | 37 | 4 | Per-API / Zone / Memory modifier | ChooseCard, Discard, Seek, TwoPiles |
 | 4 | `DefinedPlayer` | 37 | 5 | Per-API / Zone / Memory modifier | AddOrRemoveCounter, ChangeZone, ChangeZoneAll, Manifest, ManifestDread |
 | 5 | `Hidden` | 35 | 3 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, DestroyAll |
@@ -143,36 +143,36 @@ Several top rows here are **diagnostic masking** (`script_support.cpp` / `link_c
 | 8 | `ConditionCheckSVar` | 30 | 22 | Masked `CountExpr` / `TriggerEvent` gap (`script_support.cpp`) | AlterAttribute, Attach, ChangeZone, ChooseNumber, Clone (+17) |
 | 9 | `ChangeType` | 26 | 2 | Per-API / Zone / Memory modifier | ChangeZone, Dig |
 | 10 | `Random` | 25 | 7 | Per-API / Zone / Memory modifier | ChangeZoneAll, Charm, ChooseNumber, ChoosePlayer, DealDamage (+2) |
-| 11 | `nothing-remembered` | 25 | 1 | Per-API / Zone / Memory modifier | Play |
-| 12 | `Chooser` | 24 | 3 | Per-API / Zone / Memory modifier | ChangeZone, Charm, PutCounter |
-| 13 | `GainControl` | 24 | 2 | Per-API / Zone / Memory modifier | ChangeZone, Dig |
-| 14 | `IsPresent` | 24 | 12 | Per-API / Zone / Memory modifier | AddTurn, ChangeZone, ChangeZoneAll, CopySpellAbility, DelayedTrigger (+7) |
-| 15 | `AttachedTo` | 23 | 3 | Per-API / Zone / Memory modifier | ChangeZone, CopyPermanent, MakeCard |
-| 16 | `Condition` | 23 | 15 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, DealDamage, Destroy, Dig (+10) |
-| 17 | `AtRandom` | 22 | 2 | Per-API / Zone / Memory modifier | ChangeZone, GenericChoice |
-| 18 | `Mode` | 22 | 3 | Per-API / Zone / Memory modifier | Discard, Mill, Sacrifice |
-| 19 | `RememberLKI` | 22 | 4 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, Destroy, Effect |
-| 20 | `Choices` | 21 | 5 | Per-API / Zone / Memory modifier | Manifest, RemoveCounter, SetState, TargetOnly, Vote |
-| 21 | `Announce` | 20 | 10 | Per-API / Zone / Memory modifier | ChangeZone, Charm, DamageAll, DealDamage, Destroy (+5) |
-| 22 | `AtEOT` | 20 | 4 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, CopyPermanent, Effect |
-| 23 | `DamageSource` | 20 | 2 | Per-API / Zone / Memory modifier | DamageAll, DealDamage |
-| 24 | `RememberAmount` | 20 | 4 | Per-API / Zone / Memory modifier | DealDamage, PutCounter, PutCounterAll, RemoveCounter |
-| 25 | `RememberTargets` | 20 | 10 | Per-API / Zone / Memory modifier | AlterAttribute, ChangeZoneAll, DealDamage, Destroy, LoseLife (+5) |
-| 26 | `Reveal` | 20 | 2 | Per-API / Zone / Memory modifier | ChangeZone, Draw |
-| 27 | `StaticEffect` | 19 | 3 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, Dig |
-| 28 | `CloneTarget` | 17 | 1 | Per-API / Zone / Memory modifier | Clone |
-| 29 | `Secretly` | 17 | 5 | Per-API / Zone / Memory modifier | ChooseCard, ChooseNumber, ChoosePlayer, GenericChoice, Vote |
-| 30 | `Shuffle` | 17 | 3 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, Manifest |
-| 31 | `TargetType` | 17 | 6 | Per-API / Zone / Memory modifier | Branch, Effect, FlipCoin, GenericChoice, TargetOnly (+1) |
-| 32 | `BranchConditionSVar` | 16 | 1 | Per-API / Zone / Memory modifier | Branch |
-| 33 | `ChoiceTitle` | 16 | 3 | Per-API / Zone / Memory modifier | Clone, CopyPermanent, SetState |
-| 34 | `ExileFaceDown` | 16 | 2 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll |
-| 35 | `RememberDrawn` | 15 | 1 | Per-API / Zone / Memory modifier | Draw |
-| 36 | `WithCountersType` | 15 | 3 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, CopyPermanent |
-| 37 | `Controller` | 14 | 4 | Per-API / Zone / Memory modifier | CopyPermanent, CopySpellAbility, Play, SacrificeAll |
-| 38 | `EffectOwner` | 14 | 1 | Per-API / Zone / Memory modifier | Effect |
-| 39 | `SVarCompare` | 14 | 11 | Per-API / Zone / Memory modifier | ChangeZoneAll, ChooseColor, CopySpellAbility, Dig, Draw (+6) |
-| 40 | `TargetMin` | 14 | 6 | Per-API / Zone / Memory modifier | Attach, Branch, ChooseCard, DelayedTrigger, Play (+1) |
+| 11 | `Chooser` | 24 | 3 | Per-API / Zone / Memory modifier | ChangeZone, Charm, PutCounter |
+| 12 | `GainControl` | 24 | 2 | Per-API / Zone / Memory modifier | ChangeZone, Dig |
+| 13 | `IsPresent` | 24 | 12 | Per-API / Zone / Memory modifier | AddTurn, ChangeZone, ChangeZoneAll, CopySpellAbility, DelayedTrigger (+7) |
+| 14 | `AttachedTo` | 23 | 3 | Per-API / Zone / Memory modifier | ChangeZone, CopyPermanent, MakeCard |
+| 15 | `Condition` | 23 | 15 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, DealDamage, Destroy, Dig (+10) |
+| 16 | `AtRandom` | 22 | 2 | Per-API / Zone / Memory modifier | ChangeZone, GenericChoice |
+| 17 | `Mode` | 22 | 3 | Per-API / Zone / Memory modifier | Discard, Mill, Sacrifice |
+| 18 | `RememberLKI` | 22 | 4 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, Destroy, Effect |
+| 19 | `Choices` | 21 | 5 | Per-API / Zone / Memory modifier | Manifest, RemoveCounter, SetState, TargetOnly, Vote |
+| 20 | `Announce` | 20 | 10 | Per-API / Zone / Memory modifier | ChangeZone, Charm, DamageAll, DealDamage, Destroy (+5) |
+| 21 | `AtEOT` | 20 | 4 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, CopyPermanent, Effect |
+| 22 | `DamageSource` | 20 | 2 | Per-API / Zone / Memory modifier | DamageAll, DealDamage |
+| 23 | `RememberAmount` | 20 | 4 | Per-API / Zone / Memory modifier | DealDamage, PutCounter, PutCounterAll, RemoveCounter |
+| 24 | `RememberTargets` | 20 | 10 | Per-API / Zone / Memory modifier | AlterAttribute, ChangeZoneAll, DealDamage, Destroy, LoseLife (+5) |
+| 25 | `Reveal` | 20 | 2 | Per-API / Zone / Memory modifier | ChangeZone, Draw |
+| 26 | `StaticEffect` | 19 | 3 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, Dig |
+| 27 | `CloneTarget` | 17 | 1 | Per-API / Zone / Memory modifier | Clone |
+| 28 | `Secretly` | 17 | 5 | Per-API / Zone / Memory modifier | ChooseCard, ChooseNumber, ChoosePlayer, GenericChoice, Vote |
+| 29 | `Shuffle` | 17 | 3 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, Manifest |
+| 30 | `TargetType` | 17 | 6 | Per-API / Zone / Memory modifier | Branch, Effect, FlipCoin, GenericChoice, TargetOnly (+1) |
+| 31 | `BranchConditionSVar` | 16 | 1 | Per-API / Zone / Memory modifier | Branch |
+| 32 | `ChoiceTitle` | 16 | 3 | Per-API / Zone / Memory modifier | Clone, CopyPermanent, SetState |
+| 33 | `ExileFaceDown` | 16 | 2 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll |
+| 34 | `RememberDrawn` | 15 | 1 | Per-API / Zone / Memory modifier | Draw |
+| 35 | `WithCountersType` | 15 | 3 | Per-API / Zone / Memory modifier | ChangeZone, ChangeZoneAll, CopyPermanent |
+| 36 | `Controller` | 14 | 4 | Per-API / Zone / Memory modifier | CopyPermanent, CopySpellAbility, Play, SacrificeAll |
+| 37 | `EffectOwner` | 14 | 1 | Per-API / Zone / Memory modifier | Effect |
+| 38 | `SVarCompare` | 14 | 11 | Per-API / Zone / Memory modifier | ChangeZoneAll, ChooseColor, CopySpellAbility, Dig, Draw (+6) |
+| 39 | `TargetMin` | 14 | 6 | Per-API / Zone / Memory modifier | Attach, Branch, ChooseCard, DelayedTrigger, Play (+1) |
+| 40 | `RememberObjects` | 13 | 4 | Per-API / Zone / Memory modifier | ImmediateTrigger, Play, Regenerate, TargetOnly |
 
 ## 4b. Structural Pattern Collapse ("Hidden Giants")
 
@@ -181,55 +181,55 @@ Raw token counts hide structural seams when `script_support.cpp` emits literal S
 | Rank | Collapsed Family | Real Faces | Sole-Family | Raw Tags | Max Single Raw | Top Raw Examples |
 |--:|---|--:|--:|--:|--:|---|
 | 1 | `replacement:DamageDone.<SVar>` | 116 | 68 | 63 | 12 | `replacement:DamageDone.SelflessDmg` (12), `replacement:DamageDone.Counters` (9), `replacement:DamageDone.DmgTwice` (9) |
-| 2 | `replacement:Moved.<SVar>` | 115 | 83 | 58 | 11 | `replacement:Moved.DBExile` (11), `replacement:Moved.Exile` (10), `replacement:Moved.PayBeforeETB` (8) |
+| 2 | `replacement:Moved.<SVar>` | 115 | 84 | 58 | 11 | `replacement:Moved.DBExile` (11), `replacement:Moved.Exile` (10), `replacement:Moved.PayBeforeETB` (8) |
 | 3 | `cross-api-param:*.RememberObjects` | 94 | 15 | 47 | 7 | `param:Effect.RememberObjects.TriggeredTarget` (7), `param:Effect.RememberObjects.DelayTriggerRemembered` (6), `param:Effect.RememberObjects.TargetedSource` (6) |
-| 4 | `condition:after-*` | 77 | 34 | 27 | 21 | `condition:after-changezone` (21), `condition:after-destroy` (6), `condition:after-putcounter` (6) |
-| 5 | `cross-api-param:*.ValidTgts` | 64 | 8 | 20 | 17 | `param:Effect.ValidTgts` (17), `param:RepeatEach.ValidTgts` (9), `param:SacrificeAll.ValidTgts` (6) |
-| 6 | `cross-trigger-param:*.CheckSVar` | 55 | 31 | 10 | 32 | `trigger-param:Phase.CheckSVar` (32), `trigger-param:ChangesZone.CheckSVar` (10), `trigger-param:AttackersDeclared.CheckSVar` (5) |
-| 7 | `valid:<stat><cmp><val>` | 54 | 36 | 16 | 15 | `valid:cmcEQX` (15), `valid:cmcLEX` (8), `valid:cmcLEY` (6) |
-| 8 | `cross-api-param:*.Defined` | 48 | 6 | 17 | 6 | `param:ChangeZone.Defined` (6), `param:Manifest.Defined` (6), `param:ChangeText.Defined` (5) |
-| 9 | `cross-api-param:*.DefinedCards` | 45 | 6 | 9 | 17 | `param:Discard.DefinedCards` (17), `param:TwoPiles.DefinedCards` (13), `param:ChooseCard.DefinedCards` (5) |
+| 4 | `condition:after-*` | 77 | 35 | 27 | 21 | `condition:after-changezone` (21), `condition:after-destroy` (6), `condition:after-putcounter` (6) |
+| 5 | `cross-api-param:*.ValidTgts` | 62 | 8 | 20 | 17 | `param:Effect.ValidTgts` (17), `param:RepeatEach.ValidTgts` (9), `param:SacrificeAll.ValidTgts` (6) |
+| 6 | `valid:<stat><cmp><val>` | 54 | 36 | 16 | 15 | `valid:cmcEQX` (15), `valid:cmcLEX` (8), `valid:cmcLEY` (6) |
+| 7 | `cross-trigger-param:*.CheckSVar` | 47 | 25 | 9 | 25 | `trigger-param:Phase.CheckSVar` (25), `trigger-param:ChangesZone.CheckSVar` (10), `trigger-param:AttackersDeclared.CheckSVar` (5) |
+| 8 | `cross-api-param:*.DefinedCards` | 45 | 6 | 9 | 17 | `param:Discard.DefinedCards` (17), `param:TwoPiles.DefinedCards` (13), `param:ChooseCard.DefinedCards` (5) |
+| 9 | `cross-api-param:*.Defined` | 44 | 5 | 17 | 6 | `param:ChangeZone.Defined` (6), `param:ChangeText.Defined` (5), `param:AddOrRemoveCounter.Defined` (4) |
 | 10 | `cross-trigger-param:*.Static` | 43 | 2 | 9 | 11 | `trigger-param:Phase.Static` (11), `trigger-param:SpellCast.Static` (11), `trigger-param:ChangesZone.Static` (10) |
 | 11 | `prompt:after-*` | 40 | 19 | 11 | 14 | `prompt:after-changezone` (14), `prompt:after-discard` (7), `prompt:after-token` (5) |
-| 12 | `cross-api-defined:*.Targeted` | 40 | 10 | 15 | 10 | `defined:RevealHand.Targeted` (10), `defined:Counter.Targeted` (9), `defined:ChangeTargets.Targeted` (4) |
-| 13 | `cross-trigger-param:*.IsPresent` | 40 | 8 | 9 | 29 | `trigger-param:Phase.IsPresent` (29), `trigger-param:Always.IsPresent` (4), `trigger-param:AttackersDeclared.IsPresent` (3) |
-| 14 | `Continuous.AddAbility.<API>` | 38 | 13 | 17 | 7 | `static-param:Continuous.AddAbility.DealDamage` (7), `static-param:Continuous.AddAbility.Draw` (7), `static-param:Continuous.AddAbility.Mana` (7) |
+| 12 | `cross-trigger-param:*.IsPresent` | 40 | 8 | 9 | 29 | `trigger-param:Phase.IsPresent` (29), `trigger-param:Always.IsPresent` (4), `trigger-param:AttackersDeclared.IsPresent` (3) |
+| 13 | `Continuous.AddAbility.<API>` | 38 | 13 | 17 | 7 | `static-param:Continuous.AddAbility.DealDamage` (7), `static-param:Continuous.AddAbility.Draw` (7), `static-param:Continuous.AddAbility.Mana` (7) |
+| 14 | `cross-api-defined:*.Targeted` | 36 | 10 | 13 | 10 | `defined:RevealHand.Targeted` (10), `defined:Counter.Targeted` (9), `defined:Dig.Targeted` (3) |
 | 15 | `repeat:*.Defined` | 35 | 5 | 19 | 4 | `repeat:ChangeZone.Defined` (4), `repeat:CopyPermanent.Defined` (4), `repeat:Destroy.Defined` (4) |
 | 16 | `replacement:Draw.<SVar>` | 32 | 24 | 27 | 3 | `replacement:Draw.Prevent` (3), `replacement:Draw.DiscardOne` (2), `replacement:Draw.ExileTop` (2) |
 | 17 | `cross-api-param:*.CheckSVar` | 32 | 16 | 18 | 5 | `param:Effect.CheckSVar` (5), `param:ChangeZone.CheckSVar` (4), `param:Destroy.CheckSVar` (3) |
 | 18 | `cross-api-param:*.TgtZone` | 32 | 1 | 10 | 8 | `param:Effect.TgtZone` (8), `param:Pump.TgtZone` (8), `param:Assimilate.TgtZone` (4) |
-| 19 | `cross-api-param:*.ConditionCheckSVar` | 30 | 9 | 22 | 3 | `param:ChangeZone.ConditionCheckSVar` (3), `param:AlterAttribute.ConditionCheckSVar` (2), `param:NameCard.ConditionCheckSVar` (2) |
-| 20 | `cross-trigger-param:*.ValidPlayer` | 28 | 9 | 7 | 15 | `trigger-param:Phase.ValidPlayer` (15), `trigger-param:CounterAddedOnce.ValidPlayer` (4), `trigger-param:Taps.ValidPlayer` (4) |
-| 21 | `cross-api-param:*.RepeatPlayers` | 28 | 4 | 17 | 9 | `param:RepeatEach.RepeatPlayers:missing` (9), `param:RepeatEach.RepeatPlayers:Targeted` (3), `param:RepeatEach.RepeatPlayers:TargetedController` (2) |
+| 19 | `cross-api-param:*.ConditionCheckSVar` | 30 | 10 | 22 | 3 | `param:ChangeZone.ConditionCheckSVar` (3), `param:AlterAttribute.ConditionCheckSVar` (2), `param:NameCard.ConditionCheckSVar` (2) |
+| 20 | `cross-api-param:*.RepeatPlayers` | 28 | 4 | 17 | 9 | `param:RepeatEach.RepeatPlayers:missing` (9), `param:RepeatEach.RepeatPlayers:Targeted` (3), `param:RepeatEach.RepeatPlayers:TargetedController` (2) |
+| 21 | `cross-trigger-param:*.ValidPlayer` | 26 | 9 | 7 | 13 | `trigger-param:Phase.ValidPlayer` (13), `trigger-param:CounterAddedOnce.ValidPlayer` (4), `trigger-param:Taps.ValidPlayer` (4) |
 | 22 | `cross-api-param:*.Choices` | 26 | 2 | 6 | 8 | `param:RemoveCounter.Choices` (8), `param:PutCounter.Choices-with-subject` (5), `param:SetState.Choices` (5) |
 | 23 | `cross-api-param:*.Random` | 25 | 10 | 7 | 14 | `param:ChoosePlayer.Random` (14), `param:Charm.Random` (4), `param:ChooseNumber.Random` (4) |
 
 ## 5. Still-Manual Partial Leftovers (`Still-Manual.md`)
 
-- **Open Still-Manual items:** **359** across **180** areas (`~4,832` estimated faces on numeric rows + `182` `?` rows)
+- **Open Still-Manual items:** **376** across **180** areas (`~4,837` estimated faces on numeric rows + `198` `?` rows)
 
 | Area | Open Rows | Summed Est. Faces |
 |---|---:|---:|
-| ChangeZone | 19 | 87 |
+| ChangeZone | 21 | 93 |
 | Triggers | 17 | 176 |
 | Combat | 12 | 189 |
 | Attach | 11 | 119 |
 | Replacements | 11 | 81 |
 | Damage | 10 | 155 |
 | Mana | 9 | 26 |
+| Amount expressions | 9 | 160 |
+| Play | 7 | 1 |
 | Pump | 6 | 175 |
 | Trigger gates | 5 | 30 |
 | ChangeZoneAll | 4 | 17 |
 | Dig | 4 | 35 |
 | MayPlay statics | 4 | 192 |
+| Valid selectors | 4 | 15 |
 | GainControl | 4 | 28 |
 | Statics | 4 | 158 |
 | Turn structure | 4 | ? |
 | Foretell | 3 | 13 |
 | Enters as a copy | 3 | 29 |
-| Mana abilities | 3 | 7 |
-| Morph/Disguise | 3 | 40 |
-| Unless costs | 3 | 30 |
 
 ## 6. Keyword (`K:`) Parser Gaps & Unmodelled Keywords
 
@@ -371,39 +371,37 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | `param:MakeCard.SpellbookAmount` |
 | 1 | `valid:$StickerToughness` |
 
-## 8. All Remaining Real Blocking Rules >= 5 Faces (419 of 3855 rules)
+## 8. All Remaining Real Blocking Rules >= 5 Faces (406 of 3823 rules)
 
 | Faces | Sole | Pillar | Blocking Reason |
 |---:|---:|---|---|
 | 47 | 0 | 02. Context: Remembered / LKI / Triggered | `replacement:remembered` |
 | 39 | 5 | 04. Subjects, Selectors & Targets | `valid:Player` |
-| 38 | 7 | 02. Context: Remembered / LKI / Triggered | `trigger:remembered` |
+| 38 | 8 | 02. Context: Remembered / LKI / Triggered | `trigger:remembered` |
 | 37 | 0 | 11. Unclassified | `Exile` |
-| 36 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddTrigger` |
+| 34 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddTrigger` |
 | 32 | 32 | 07. Triggers, Replacements & Delayed | `trigger:Mutates` |
 | 32 | 3 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.Hidden` |
 | 32 | 8 | 04. Subjects, Selectors & Targets | `param:ChangeZone.DefinedPlayer` |
-| 32 | 16 | 01. Condition & Activation Timing Gates | `trigger-param:Phase.CheckSVar` |
 | 29 | 5 | 01. Condition & Activation Timing Gates | `trigger-param:Phase.IsPresent` |
 | 29 | 3 | 04. Subjects, Selectors & Targets | `targets:none` |
 | 25 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.ChangeType` |
-| 25 | 3 | 02. Context: Remembered / LKI / Triggered | `param:Play.nothing-remembered` |
+| 25 | 10 | 01. Condition & Activation Timing Gates | `trigger-param:Phase.CheckSVar` |
 | 24 | 9 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZone.Origin.Exile` |
 | 23 | 0 | 01. Condition & Activation Timing Gates | `static-param:Continuous.Condition` |
 | 23 | 4 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.GainControl` |
 | 22 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:combat` |
 | 22 | 0 | 01. Condition & Activation Timing Gates | `static-param:Continuous.IsPresent` |
 | 21 | 8 | 01. Condition & Activation Timing Gates | `condition:after-changezone` |
-| 20 | 9 | 05. Expressions, Counts & Amounts | `expr:Token.TokenAmount` |
 | 20 | 0 | 11. Unclassified | `Graveyard` |
 | 20 | 9 | 04. Subjects, Selectors & Targets | `targets:many` |
 | 20 | 5 | 08. Costs, Mana, Flow & Other Statics | `repeat:until.spliced-pass` |
 | 19 | 0 | 02. Context: Remembered / LKI / Triggered | `static:remembered` |
-| 19 | 9 | 09. Distinct Unimplemented APIs & Mechanics | `choose:spell-reader` |
+| 19 | 10 | 05. Expressions, Counts & Amounts | `expr:Token.TokenAmount` |
+| 19 | 11 | 09. Distinct Unimplemented APIs & Mechanics | `choose:spell-reader` |
 | 19 | 7 | 03. Continuous, Layers, Durations & Grants | `static:mode.Continuous` |
 | 18 | 1 | 03. Continuous, Layers, Durations & Grants | `zone:Continuous.AffectedZone.Stack` |
 | 18 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `source:CopySpellAbility` |
-| 18 | 0 | 01. Condition & Activation Timing Gates | `static-param:Continuous.CheckSVar` |
 | 18 | 8 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.AttachedTo` |
 | 18 | 0 | 10. Other Per-API Parameters | `param:Discard.Mode` |
 | 18 | 5 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.CharacteristicDefining` |
@@ -422,20 +420,19 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 16 | 4 | 02. Context: Remembered / LKI / Triggered | `defined:Pump.TriggeredCard` |
 | 15 | 7 | 02. Context: Remembered / LKI / Triggered | `param:Draw.RememberDrawn` |
 | 15 | 6 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:cond:Relative` |
-| 15 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:Phase.ValidPlayer` |
 | 15 | 12 | 04. Subjects, Selectors & Targets | `valid:cmcEQX` |
 | 15 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.Reveal` |
 | 15 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `attribute:Solved` |
 | 14 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.GainsAbilitiesOf` |
 | 14 | 5 | 10. Other Per-API Parameters | `param:ChoosePlayer.Random` |
 | 14 | 0 | 11. Unclassified | `choosenumber:defined` |
+| 14 | 0 | 01. Condition & Activation Timing Gates | `static-param:Continuous.CheckSVar` |
 | 14 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.SetPower` |
 | 14 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.SetToughness` |
 | 14 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZoneAll.Origin.Graveyard` |
 | 14 | 9 | 03. Continuous, Layers, Durations & Grants | `param:ChangeZone.StaticEffect` |
 | 14 | 11 | 08. Costs, Mana, Flow & Other Statics | `param:SubAbility` |
 | 14 | 4 | 10. Other Per-API Parameters | `param:Effect.EffectOwner` |
-| 14 | 0 | 01. Condition & Activation Timing Gates | `static-param:Continuous.SVarCompare` |
 | 14 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.EffectZone` |
 | 14 | 6 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Suspend` |
 | 14 | 9 | 06. Zone-Move, Hidden Search & Play-Exile | `prompt:after-changezone` |
@@ -443,13 +440,14 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 13 | 3 | 10. Other Per-API Parameters | `param:TwoPiles.DefinedCards` |
 | 13 | 11 | 10. Other Per-API Parameters | `param:AtEOT` |
 | 13 | 5 | 10. Other Per-API Parameters | `param:DealDamage.DamageSource` |
+| 13 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:Phase.ValidPlayer` |
 | 13 | 9 | 07. Triggers, Replacements & Delayed | `replacement:prevent:ValidTarget` |
 | 12 | 12 | 09. Distinct Unimplemented APIs & Mechanics | `api:Airbend` |
 | 12 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.GainsAbilitiesOfZones` |
 | 12 | 9 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone` |
 | 12 | 0 | 10. Other Per-API Parameters | `param:PutCounterAll.CounterType2` |
-| 12 | 1 | 11. Unclassified | `choosenumber:unused` |
 | 12 | 3 | 05. Expressions, Counts & Amounts | `expr:StoreSVar.CountSVar` |
+| 12 | 1 | 11. Unclassified | `choosenumber:unused` |
 | 12 | 3 | 02. Context: Remembered / LKI / Triggered | `param:RememberControlled` |
 | 12 | 5 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.SelflessDmg` |
 | 12 | 7 | 02. Context: Remembered / LKI / Triggered | `defined:Animate.TriggeredCardLKICopy` |
@@ -476,17 +474,16 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 11 | 10 | 10. Other Per-API Parameters | `param:TgtZone` |
 | 11 | 7 | 03. Continuous, Layers, Durations & Grants | `grants:Replacements` |
 | 11 | 0 | 10. Other Per-API Parameters | `param:Effect.Abilities` |
+| 11 | 0 | 01. Condition & Activation Timing Gates | `static-param:Continuous.SVarCompare` |
 | 11 | 11 | 07. Triggers, Replacements & Delayed | `trigger:endsEffect.mayPlay` |
 | 11 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:Phase.Static` |
-| 11 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.source` |
 | 11 | 0 | 11. Unclassified | `Stack` |
-| 11 | 8 | 07. Triggers, Replacements & Delayed | `replacement:Moved.DBExile` |
+| 11 | 9 | 07. Triggers, Replacements & Delayed | `replacement:Moved.DBExile` |
 | 10 | 4 | 07. Triggers, Replacements & Delayed | `replacement:Moved.Exile` |
 | 10 | 7 | 02. Context: Remembered / LKI / Triggered | `param:CopyPermanent.RememberTokens` |
 | 10 | 4 | 04. Subjects, Selectors & Targets | `defined:RevealHand.Targeted` |
 | 10 | 2 | 10. Other Per-API Parameters | `param:CopySpellAbility.CopyForEachCanTarget` |
 | 10 | 9 | 02. Context: Remembered / LKI / Triggered | `defined:Counter.TriggeredSourceSA` |
-| 10 | 4 | 04. Subjects, Selectors & Targets | `param:Play.Valid` |
 | 10 | 3 | 10. Other Per-API Parameters | `param:Optional` |
 | 10 | 1 | 01. Condition & Activation Timing Gates | `param:DelayedTrigger.IsPresent` |
 | 10 | 1 | 10. Other Per-API Parameters | `param:Pump.DefinedKW` |
@@ -507,6 +504,7 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 9 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.AlreadyRevealed` |
 | 9 | 0 | 03. Continuous, Layers, Durations & Grants | `static:count` |
 | 9 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `counter:PutCounter.type` |
+| 9 | 3 | 04. Subjects, Selectors & Targets | `param:Play.Valid` |
 | 9 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatPlayers:missing` |
 | 9 | 4 | 08. Costs, Mana, Flow & Other Statics | `repeat:LoseLife.LifeAmount.expr` |
 | 9 | 6 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DmgTwice` |
@@ -518,16 +516,15 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 9 | 3 | 03. Continuous, Layers, Durations & Grants | `grants:staticAbilities` |
 | 9 | 6 | 08. Costs, Mana, Flow & Other Statics | `unless:payer:TargetedController` |
 | 9 | 6 | 02. Context: Remembered / LKI / Triggered | `defined:Pump.TriggeredAttackers` |
-| 9 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.WithCounters` |
 | 9 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZone.Origin.Hand` |
+| 9 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.WithCounters` |
 | 9 | 0 | 10. Other Per-API Parameters | `param:CharacteristicDefining` |
 | 9 | 7 | 03. Continuous, Layers, Durations & Grants | `param:ChangeZone.AtEOT` |
 | 9 | 2 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:TokenToughness` |
 | 9 | 0 | 04. Subjects, Selectors & Targets | `defined:Counter.Targeted` |
-| 9 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `choose:name-reader` |
 | 9 | 0 | 11. Unclassified | `Library` |
-| 9 | 0 | 10. Other Per-API Parameters | `param:DelayedTrigger.DelayedTriggerDefinedPlayer` |
 | 9 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.DelayedTriggerDefinedPlayer` |
+| 9 | 0 | 10. Other Per-API Parameters | `param:DelayedTrigger.DelayedTriggerDefinedPlayer` |
 | 9 | 4 | 04. Subjects, Selectors & Targets | `targets:ChangeZoneAll` |
 | 9 | 2 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.EffectSource` |
 | 9 | 0 | 04. Subjects, Selectors & Targets | `param:RepeatEach.ValidTgts` |
@@ -541,7 +538,6 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 8 | 0 | 03. Continuous, Layers, Durations & Grants | `param:Pump.PumpZone` |
 | 8 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.ChooseFromDefined` |
 | 8 | 0 | 03. Continuous, Layers, Durations & Grants | `duration:Clone` |
-| 8 | 7 | 05. Expressions, Counts & Amounts | `count:Teamwork` |
 | 8 | 3 | 02. Context: Remembered / LKI / Triggered | `param:PutCounter.RememberAmount` |
 | 8 | 0 | 04. Subjects, Selectors & Targets | `defined:PutCounter.with-ValidTgts` |
 | 8 | 8 | 07. Triggers, Replacements & Delayed | `replacement:Moved.PayBeforeETB` |
@@ -551,16 +547,16 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 8 | 0 | 10. Other Per-API Parameters | `param:PutCounter.MinChoiceAmount` |
 | 8 | 5 | 07. Triggers, Replacements & Delayed | `trigger:LosesGame` |
 | 8 | 3 | 10. Other Per-API Parameters | `param:TargetOnly.TargetType` |
-| 8 | 2 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:ValidTgts` |
+| 8 | 3 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:ValidTgts` |
 | 8 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:Phase.SVarCompare` |
 | 8 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.PresentCompare` |
 | 8 | 3 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:mayplay:look-at` |
 | 8 | 7 | 07. Triggers, Replacements & Delayed | `trigger:FacesDilemma` |
-| 8 | 4 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.WithoutManaCost` |
 | 8 | 5 | 01. Condition & Activation Timing Gates | `condition:Optional` |
 | 8 | 0 | 11. Unclassified | `Command` |
 | 8 | 4 | 06. Zone-Move, Hidden Search & Play-Exile | `choosecard:validtgts` |
 | 8 | 5 | 09. Distinct Unimplemented APIs & Mechanics | `api:ControlPlayer` |
+| 8 | 2 | 02. Context: Remembered / LKI / Triggered | `param:Play.nothing-remembered` |
 | 8 | 4 | 02. Context: Remembered / LKI / Triggered | `param:Dig.RememberRevealed` |
 | 8 | 6 | 03. Continuous, Layers, Durations & Grants | `grants:Abilities.mana` |
 | 8 | 5 | 08. Costs, Mana, Flow & Other Statics | `static:keyword` |
@@ -574,8 +570,6 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 7 | 0 | 10. Other Per-API Parameters | `param:Repeat.RepeatOptional` |
 | 7 | 0 | 04. Subjects, Selectors & Targets | `valid:blockedBySource` |
 | 7 | 1 | 03. Continuous, Layers, Durations & Grants | `param:CopyPermanent.AtEOT` |
-| 7 | 4 | 02. Context: Remembered / LKI / Triggered | `count:ExiledWith` |
-| 7 | 5 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.PlayCost` |
 | 7 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Self+kicked 1` |
 | 7 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Self+kicked 2` |
 | 7 | 6 | 10. Other Per-API Parameters | `param:DamageAll.DamageSource` |
@@ -605,34 +599,32 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 7 | 0 | 02. Context: Remembered / LKI / Triggered | `param:TargetOnly.ImprintCards` |
 | 7 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.RemoveAllAbilities` |
 | 7 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `choosecard:defined` |
-| 7 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.CopyFromChosenName` |
 | 7 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `prompt:after-discard` |
 | 7 | 7 | 09. Distinct Unimplemented APIs & Mechanics | `api:Meld` |
 | 7 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.TriggeredTarget` |
 | 7 | 1 | 10. Other Per-API Parameters | `param:GenericChoice.FallbackAbility` |
 | 7 | 0 | 04. Subjects, Selectors & Targets | `param:RepeatEach.TargetMax` |
 | 7 | 0 | 04. Subjects, Selectors & Targets | `param:RepeatEach.TargetMin` |
-| 7 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatOptionalForEachPlayer` |
 | 7 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatOptionalMessage` |
+| 7 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatOptionalForEachPlayer` |
 | 6 | 6 | 08. Costs, Mana, Flow & Other Statics | `unless:per-counter` |
 | 6 | 3 | 10. Other Per-API Parameters | `param:AlterAttribute.Activate` |
 | 6 | 5 | 10. Other Per-API Parameters | `param:Pump.CanBlockAmount` |
 | 6 | 6 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Self+bargained` |
 | 6 | 0 | 10. Other Per-API Parameters | `param:PutCounterAll.ValidCards2` |
-| 6 | 0 | 11. Unclassified | `unattach:defined` |
 | 6 | 0 | 11. Unclassified | `unattach:not-an-ability` |
+| 6 | 0 | 11. Unclassified | `unattach:defined` |
 | 6 | 0 | 10. Other Per-API Parameters | `param:AddTurn.ExtraTurnDelayedTrigger` |
 | 6 | 0 | 10. Other Per-API Parameters | `param:AddTurn.ExtraTurnDelayedTriggerExecute` |
 | 6 | 3 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.Choser` |
 | 6 | 5 | 02. Context: Remembered / LKI / Triggered | `param:ImmediateTrigger.RememberSVarAmount` |
 | 6 | 0 | 04. Subjects, Selectors & Targets | `param:ChangeZone.Defined` |
 | 6 | 2 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.OptionalDecider` |
-| 6 | 5 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.ValidSA` |
 | 6 | 4 | 10. Other Per-API Parameters | `param:RemoveTypes` |
+| 6 | 0 | 04. Subjects, Selectors & Targets | `param:SacrificeAll.ValidTgts` |
+| 6 | 0 | 04. Subjects, Selectors & Targets | `targets:SacrificeAll` |
 | 6 | 0 | 04. Subjects, Selectors & Targets | `defined:SacrificeAll.Targeted-without-target` |
 | 6 | 0 | 04. Subjects, Selectors & Targets | `defined:SacrificeAll.with-ValidTgts` |
-| 6 | 0 | 04. Subjects, Selectors & Targets | `targets:SacrificeAll` |
-| 6 | 0 | 04. Subjects, Selectors & Targets | `param:SacrificeAll.ValidTgts` |
 | 6 | 3 | 07. Triggers, Replacements & Delayed | `replacement:Moved.ETBTapped` |
 | 6 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:mode.CantBeCast` |
 | 6 | 2 | 07. Triggers, Replacements & Delayed | `replacement:prevent:ValidSource` |
@@ -640,7 +632,7 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 6 | 4 | 04. Subjects, Selectors & Targets | `valid:cmcLEY` |
 | 6 | 2 | 01. Condition & Activation Timing Gates | `condition:after-destroy` |
 | 6 | 2 | 08. Costs, Mana, Flow & Other Statics | `repeat:DealDamage.NumDmg.expr` |
-| 6 | 4 | 04. Subjects, Selectors & Targets | `valid:Teamwork` |
+| 6 | 5 | 04. Subjects, Selectors & Targets | `valid:Teamwork` |
 | 6 | 1 | 07. Triggers, Replacements & Delayed | `trigger:TurnBegin` |
 | 6 | 4 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddReplacementEffect` |
 | 6 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellAbilityCast.ValidSA` |
@@ -659,14 +651,12 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 6 | 3 | 04. Subjects, Selectors & Targets | `defined:ChosenCard` |
 | 6 | 3 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZoneAll.Shuffle` |
 | 6 | 0 | 03. Continuous, Layers, Durations & Grants | `affected:missing` |
-| 6 | 3 | 05. Expressions, Counts & Amounts | `count:TargetedPlayer` |
 | 6 | 2 | 08. Costs, Mana, Flow & Other Statics | `static:mode.CantPlayLand` |
 | 6 | 5 | 07. Triggers, Replacements & Delayed | `trigger:Proliferate` |
-| 6 | 5 | 05. Expressions, Counts & Amounts | `count:TopOfLibraryCMC` |
 | 6 | 6 | 10. Other Per-API Parameters | `param:HiddenKeywords` |
 | 6 | 1 | 05. Expressions, Counts & Amounts | `count:ChosenCard` |
-| 6 | 0 | 04. Subjects, Selectors & Targets | `target:player` |
 | 6 | 0 | 04. Subjects, Selectors & Targets | `target:unexpected` |
+| 6 | 0 | 04. Subjects, Selectors & Targets | `target:player` |
 | 6 | 4 | 07. Triggers, Replacements & Delayed | `trigger:SpellCopy` |
 | 6 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `choosecard:zone.Graveyard` |
 | 6 | 1 | 02. Context: Remembered / LKI / Triggered | `param:ChangeZoneAll.RememberLKI` |
@@ -682,28 +672,26 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 6 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:payer:Targeted` |
 | 6 | 6 | 04. Subjects, Selectors & Targets | `defined:Sacrificed` |
 | 6 | 1 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.DelayTriggerRemembered` |
-| 6 | 3 | 04. Subjects, Selectors & Targets | `param:Manifest.Defined` |
-| 6 | 3 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:effect-condition` |
 | 6 | 2 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChangeZone.ChangeType` |
 | 6 | 4 | 04. Subjects, Selectors & Targets | `valid:withTypeCycling` |
 | 6 | 2 | 02. Context: Remembered / LKI / Triggered | `param:ImmediateTrigger.RememberObjects` |
 | 6 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.EnKorDmg` |
-| 6 | 5 | 08. Costs, Mana, Flow & Other Statics | `static:AlternativeCost:count:PlayerCountOpponents` |
+| 6 | 6 | 08. Costs, Mana, Flow & Other Statics | `static:AlternativeCost:count:PlayerCountOpponents` |
 | 6 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.TgtPrompt` |
 | 5 | 4 | 02. Context: Remembered / LKI / Triggered | `param:ChangeZone.RememberLKI` |
 | 5 | 0 | 10. Other Per-API Parameters | `param:Repeat.MaxRepeat:missing` |
-| 5 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `api:ControlSpell` |
+| 5 | 3 | 09. Distinct Unimplemented APIs & Mechanics | `api:ControlSpell` |
 | 5 | 1 | 08. Costs, Mana, Flow & Other Statics | `branch:after-changezone` |
 | 5 | 2 | 02. Context: Remembered / LKI / Triggered | `param:Destroy.RememberTargets` |
 | 5 | 0 | 01. Condition & Activation Timing Gates | `granted:trigger-param:Attacks.CheckSVar` |
 | 5 | 0 | 10. Other Per-API Parameters | `param:CopyPermanent.AddTriggers` |
 | 5 | 0 | 10. Other Per-API Parameters | `param:CopyPermanent.AddSVars` |
-| 5 | 3 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection` |
+| 5 | 4 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection` |
 | 5 | 2 | 09. Distinct Unimplemented APIs & Mechanics | `api:DayTime` |
 | 5 | 2 | 05. Expressions, Counts & Amounts | `count:PlayerCountOpponents` |
 | 5 | 0 | 10. Other Per-API Parameters | `param:Effect.ExileOnMoved.Graveyard` |
-| 5 | 1 | 11. Unclassified | `value:Clone.ChoiceZone` |
 | 5 | 0 | 03. Continuous, Layers, Durations & Grants | `duration:UntilUnattached` |
+| 5 | 1 | 11. Unclassified | `value:Clone.ChoiceZone` |
 | 5 | 3 | 08. Costs, Mana, Flow & Other Statics | `static:mode.CantTarget` |
 | 5 | 0 | 10. Other Per-API Parameters | `param:PutCounter.Choices-with-subject` |
 | 5 | 2 | 08. Costs, Mana, Flow & Other Statics | `static:pt` |
@@ -711,15 +699,15 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 5 | 4 | 07. Triggers, Replacements & Delayed | `trigger-param:Attacks.FirstCombat` |
 | 5 | 5 | 07. Triggers, Replacements & Delayed | `trigger:Exerted` |
 | 5 | 4 | 02. Context: Remembered / LKI / Triggered | `defined:DealDamage.TriggeredTargetController` |
-| 5 | 1 | 02. Context: Remembered / LKI / Triggered | `param:Play.ImprintPlayed` |
+| 5 | 2 | 02. Context: Remembered / LKI / Triggered | `param:Play.ImprintPlayed` |
 | 5 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellAbilityCast.HasXManaCost` |
 | 5 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.Announce` |
 | 5 | 4 | 05. Expressions, Counts & Amounts | `expr:Incubate.Amount` |
 | 5 | 3 | 07. Triggers, Replacements & Delayed | `replacement:Moved.MoveExile` |
 | 5 | 5 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidSource.Spell.Aura` |
 | 5 | 5 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:mayplay:valid-sa` |
-| 5 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZone.Origin.All` |
 | 5 | 1 | 02. Context: Remembered / LKI / Triggered | `param:TargetOnly.RememberObjects` |
+| 5 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZone.Origin.All` |
 | 5 | 4 | 05. Expressions, Counts & Amounts | `count:AffectedX` |
 | 5 | 4 | 11. Unclassified | `trigger-cost:Forage` |
 | 5 | 3 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZoneAll.Destination.Library` |
@@ -733,7 +721,7 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 5 | 3 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.HIDDEN CARDNAME can't attack.` |
 | 5 | 4 | 05. Expressions, Counts & Amounts | `count:Revealed` |
 | 5 | 5 | 09. Distinct Unimplemented APIs & Mechanics | `api:BecomesBlocked` |
-| 5 | 3 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.Attacking` |
+| 5 | 4 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.Attacking` |
 | 5 | 3 | 10. Other Per-API Parameters | `param:RemoveAllAbilities+grants` |
 | 5 | 0 | 10. Other Per-API Parameters | `param:Vote.Secretly` |
 | 5 | 0 | 10. Other Per-API Parameters | `param:Vote.Choices` |
@@ -744,13 +732,12 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 5 | 4 | 07. Triggers, Replacements & Delayed | `trigger:Shuffled` |
 | 5 | 5 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZone.ManaNotSpent` |
 | 5 | 5 | 04. Subjects, Selectors & Targets | `defined:Pump.AttachedBy Sacrificed & Valid Creature.sharesCreatureTypeWith AttachedBy Sacrificed` |
-| 5 | 0 | 04. Subjects, Selectors & Targets | `param:ChangeText.Defined` |
 | 5 | 0 | 04. Subjects, Selectors & Targets | `targets:ChangeText` |
+| 5 | 0 | 04. Subjects, Selectors & Targets | `param:ChangeText.Defined` |
 | 5 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.RemoveCreatureTypes` |
 | 5 | 3 | 07. Triggers, Replacements & Delayed | `trigger:BecomeMonarch` |
 | 5 | 0 | 10. Other Per-API Parameters | `param:TwoPiles.ValidCards` |
 | 5 | 2 | 01. Condition & Activation Timing Gates | `param:Effect.CheckSVar` |
-| 5 | 1 | 02. Context: Remembered / LKI / Triggered | `valid:OwnedBy TriggeredTarget` |
 | 5 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `prompt:after-token` |
 | 5 | 0 | 05. Expressions, Counts & Amounts | `zone:ChangeZone.ChangeNum` |
 | 5 | 3 | 01. Condition & Activation Timing Gates | `trigger-param:AttackersDeclared.CheckSVar` |
@@ -782,7 +769,7 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 5 | 5 | 07. Triggers, Replacements & Delayed | `replacement:Moved.Prevent` |
 | 5 | 2 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChangeZone.ChangeNum.expr` |
 | 5 | 4 | 08. Costs, Mana, Flow & Other Statics | `static:CantBlockBy` |
-| 5 | 2 | 07. Triggers, Replacements & Delayed | `replacement:LoseMana.ConvertMana` |
+| 5 | 4 | 07. Triggers, Replacements & Delayed | `replacement:LoseMana.ConvertMana` |
 | 5 | 0 | 10. Other Per-API Parameters | `param:SetState.ChoiceTitle` |
 | 5 | 0 | 10. Other Per-API Parameters | `param:SetState.Choices` |
 | 5 | 4 | 02. Context: Remembered / LKI / Triggered | `static:MayPlay:valid:ExiledWithEffectSource` |
@@ -795,7 +782,7 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 5 | 0 | 10. Other Per-API Parameters | `param:TargetOnly.TargetingPlayer` |
 | 5 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.ClearRemembered` |
 
-## 9. Long Tail: Real Blocking Rules Affecting 1–4 Faces (3436 rules)
+## 9. Long Tail: Real Blocking Rules Affecting 1–4 Faces (3417 rules)
 
 | Faces | Sole | Pillar | Blocking Reason |
 |---:|---:|---|---|
@@ -804,7 +791,6 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 4 | 0 | 10. Other Per-API Parameters | `param:PreventDamage.ShieldEffectTarget` |
 | 4 | 0 | 08. Costs, Mana, Flow & Other Statics | `param:PreventDamage.PreventionSubAbility` |
 | 4 | 4 | 08. Costs, Mana, Flow & Other Statics | `static:CanBlockIfShadow` |
-| 4 | 0 | 04. Subjects, Selectors & Targets | `defined:ChangeTargets.Targeted` |
 | 4 | 3 | 04. Subjects, Selectors & Targets | `trigger-param:CounterAddedOnce.ValidPlayer` |
 | 4 | 1 | 03. Continuous, Layers, Durations & Grants | `grants:Triggers.zone:Exile` |
 | 4 | 2 | 02. Context: Remembered / LKI / Triggered | `count:TriggeredDefendingPlayer` |
@@ -824,9 +810,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 4 | 1 | 02. Context: Remembered / LKI / Triggered | `param:RememberExchanged` |
 | 4 | 0 | 04. Subjects, Selectors & Targets | `valid:cmcChosenEvenOdd` |
 | 4 | 3 | 08. Costs, Mana, Flow & Other Statics | `repeat:Token.AttachedTo` |
-| 4 | 0 | 04. Subjects, Selectors & Targets | `param:Assimilate.TgtZone` |
 | 4 | 0 | 04. Subjects, Selectors & Targets | `targets:Assimilate` |
 | 4 | 0 | 04. Subjects, Selectors & Targets | `param:Assimilate.Defined` |
+| 4 | 0 | 04. Subjects, Selectors & Targets | `param:Assimilate.TgtZone` |
 | 4 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatTypesFrom` |
 | 4 | 2 | 04. Subjects, Selectors & Targets | `valid:AttachedTo Creature.EnchantedBy` |
 | 4 | 3 | 07. Triggers, Replacements & Delayed | `trigger-param:Attacks.FirstAttack` |
@@ -861,10 +847,10 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 4 | 3 | 08. Costs, Mana, Flow & Other Statics | `static:CantBeCast:param:Caster` |
 | 4 | 1 | 01. Condition & Activation Timing Gates | `trigger-param:Always.IsPresent` |
 | 4 | 4 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.Prevent` |
-| 4 | 0 | 04. Subjects, Selectors & Targets | `defined:ChangeZone.CorrectedSelf` |
-| 4 | 0 | 01. Condition & Activation Timing Gates | `condition:splice-reads-event` |
-| 4 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `api:GainOwnership` |
 | 4 | 0 | 01. Condition & Activation Timing Gates | `condition:after-genericchoice` |
+| 4 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `api:GainOwnership` |
+| 4 | 0 | 01. Condition & Activation Timing Gates | `condition:splice-reads-event` |
+| 4 | 0 | 04. Subjects, Selectors & Targets | `defined:ChangeZone.CorrectedSelf` |
 | 4 | 4 | 07. Triggers, Replacements & Delayed | `trigger-param:DamageDone.OptionalDecider` |
 | 4 | 3 | 07. Triggers, Replacements & Delayed | `trigger-mana:unread` |
 | 4 | 0 | 04. Subjects, Selectors & Targets | `param:Effect.Defined` |
@@ -880,20 +866,20 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 4 | 0 | 07. Triggers, Replacements & Delayed | `replacement:imprinted` |
 | 4 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.ThisDefinedAndTgts` |
 | 4 | 3 | 02. Context: Remembered / LKI / Triggered | `count:TriggeredBlocker` |
-| 4 | 0 | 01. Condition & Activation Timing Gates | `param:SVarCompare` |
 | 4 | 0 | 01. Condition & Activation Timing Gates | `param:CheckSVar` |
+| 4 | 0 | 01. Condition & Activation Timing Gates | `param:SVarCompare` |
 | 4 | 4 | 01. Condition & Activation Timing Gates | `param:ChangeZone.CheckSVar` |
 | 4 | 2 | 05. Expressions, Counts & Amounts | `expr:Play.Amount` |
 | 4 | 2 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:effect-cost-only` |
 | 4 | 2 | 07. Triggers, Replacements & Delayed | `trigger:BecomesTargetOnce` |
-| 4 | 0 | 10. Other Per-API Parameters | `param:PutCounter.UpTo` |
 | 4 | 0 | 10. Other Per-API Parameters | `param:PutCounter.MaxFromEffect` |
+| 4 | 0 | 10. Other Per-API Parameters | `param:PutCounter.UpTo` |
 | 4 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.Optional` |
 | 4 | 3 | 10. Other Per-API Parameters | `param:Charm.Announce` |
 | 4 | 1 | 07. Triggers, Replacements & Delayed | `replacement:ProduceMana.ProduceB` |
 | 4 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `choose:defined` |
 | 4 | 4 | 01. Condition & Activation Timing Gates | `token-param:Condition` |
-| 4 | 2 | 01. Condition & Activation Timing Gates | `condition:after-dig` |
+| 4 | 3 | 01. Condition & Activation Timing Gates | `condition:after-dig` |
 | 4 | 1 | 04. Subjects, Selectors & Targets | `shape:targetAndDefined` |
 | 4 | 3 | 10. Other Per-API Parameters | `param:Charm.Random` |
 | 4 | 0 | 04. Subjects, Selectors & Targets | `repeat:ChangeZone.Defined` |
@@ -969,12 +955,11 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 4 | 0 | 07. Triggers, Replacements & Delayed | `delayed:mode.ChangesController` |
 | 4 | 0 | 04. Subjects, Selectors & Targets | `param:TapAll.Defined` |
 | 4 | 4 | 05. Expressions, Counts & Amounts | `count:Devoured` |
-| 4 | 0 | 10. Other Per-API Parameters | `param:CopyPermanent.RandomCopied` |
 | 4 | 0 | 10. Other Per-API Parameters | `param:CopyPermanent.RandomNum` |
+| 4 | 0 | 10. Other Per-API Parameters | `param:CopyPermanent.RandomCopied` |
 | 4 | 0 | 10. Other Per-API Parameters | `param:CopyPermanent.ValidSupportedCopy` |
 | 4 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.ForgetOnPhasedIn` |
 | 4 | 0 | 10. Other Per-API Parameters | `param:Phases.PhaseInOrOut` |
-| 4 | 3 | 10. Other Per-API Parameters | `param:ReduceCost` |
 | 3 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-param:AbilityTriggered.ValidMode` |
 | 3 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-param:AbilityTriggered.ValidSpellAbility` |
 | 3 | 0 | 10. Other Per-API Parameters | `param:TwoPiles.Separator` |
@@ -984,8 +969,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 2 | 02. Context: Remembered / LKI / Triggered | `defined:Draw.RememberedController` |
 | 3 | 3 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.GameActivationLimit` |
 | 3 | 3 | 07. Triggers, Replacements & Delayed | `trigger:ExcessDamage` |
-| 3 | 0 | 04. Subjects, Selectors & Targets | `param:MoveCounter.ValidSource` |
 | 3 | 0 | 04. Subjects, Selectors & Targets | `targets:MoveCounter` |
+| 3 | 0 | 04. Subjects, Selectors & Targets | `param:MoveCounter.ValidSource` |
 | 3 | 2 | 05. Expressions, Counts & Amounts | `count:LastStateGraveyardWithFallback` |
 | 3 | 1 | 01. Condition & Activation Timing Gates | `param:ChangeZone.ConditionCheckSVar` |
 | 3 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:TriggeredBlockerLKICopy` |
@@ -1058,8 +1043,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 1 | 04. Subjects, Selectors & Targets | `defined:Debuff` |
 | 3 | 3 | 01. Condition & Activation Timing Gates | `condition:after-dealdamage` |
 | 3 | 1 | 04. Subjects, Selectors & Targets | `valid:cmcLTX` |
-| 3 | 0 | 10. Other Per-API Parameters | `param:ChooseCard.RevealTitle` |
 | 3 | 0 | 10. Other Per-API Parameters | `param:ChooseCard.Secretly` |
+| 3 | 0 | 10. Other Per-API Parameters | `param:ChooseCard.RevealTitle` |
 | 3 | 3 | 05. Expressions, Counts & Amounts | `count:Bargained` |
 | 3 | 0 | 10. Other Per-API Parameters | `param:PutCounter.CounterNumPerDefined` |
 | 3 | 3 | 07. Triggers, Replacements & Delayed | `trigger:Exiled` |
@@ -1107,7 +1092,6 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Continuous` |
 | 3 | 2 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DamageEventDmg` |
 | 3 | 3 | 02. Context: Remembered / LKI / Triggered | `unless:payer:TriggeredTargetController` |
-| 3 | 0 | 04. Subjects, Selectors & Targets | `param:Play.ValidTgts` |
 | 3 | 1 | 07. Triggers, Replacements & Delayed | `trigger-zone:TriggerZones.Stack` |
 | 3 | 2 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.ParentTarget` |
 | 3 | 1 | 10. Other Per-API Parameters | `param:Phases.AllValid` |
@@ -1116,12 +1100,11 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 2 | 04. Subjects, Selectors & Targets | `valid:EnchantedControllerCtrl` |
 | 3 | 3 | 07. Triggers, Replacements & Delayed | `trigger-param:Drawn.TriggerZones` |
 | 3 | 0 | 05. Expressions, Counts & Amounts | `expr:TargetMin` |
-| 3 | 0 | 03. Continuous, Layers, Durations & Grants | `param:CopySpellAbility.SetToughness` |
 | 3 | 1 | 10. Other Per-API Parameters | `param:CopySpellAbility.AddTypes` |
+| 3 | 0 | 03. Continuous, Layers, Durations & Grants | `param:CopySpellAbility.SetToughness` |
 | 3 | 0 | 03. Continuous, Layers, Durations & Grants | `param:CopySpellAbility.SetPower` |
 | 3 | 0 | 04. Subjects, Selectors & Targets | `param:TwoPiles.ValidTgts` |
 | 3 | 1 | 05. Expressions, Counts & Amounts | `count:Presence_Dragon` |
-| 3 | 3 | 04. Subjects, Selectors & Targets | `valid:OwnedBy TargetedPlayer` |
 | 3 | 1 | 04. Subjects, Selectors & Targets | `param:StoreSVar.ValidTgts` |
 | 3 | 3 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.MinTotalCMC` |
 | 3 | 3 | 04. Subjects, Selectors & Targets | `valid:leastPower` |
@@ -1158,13 +1141,11 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Sacrifice.Amount.expr` |
 | 3 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:ChangeZone.RememberChanged` |
 | 3 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Effect.StaticAbilities.expr` |
-| 3 | 1 | 04. Subjects, Selectors & Targets | `defined:Play.TopOfLibrary` |
 | 3 | 2 | 04. Subjects, Selectors & Targets | `valid:blockedThisTurn` |
 | 3 | 2 | 01. Condition & Activation Timing Gates | `condition:Remembered-without-producer` |
 | 3 | 2 | 08. Costs, Mana, Flow & Other Statics | `static:IgnoreHexproof` |
 | 3 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.Player.IsRemembered` |
 | 3 | 2 | 10. Other Per-API Parameters | `param:Incubate.Times` |
-| 3 | 1 | 05. Expressions, Counts & Amounts | `count:ManaPool:All` |
 | 3 | 3 | 10. Other Per-API Parameters | `param:ChooseCard.EachBasicType` |
 | 3 | 3 | 07. Triggers, Replacements & Delayed | `trigger:Connives` |
 | 3 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:PutCounter.TriggeredTarget` |
@@ -1185,8 +1166,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 3 | 08. Costs, Mana, Flow & Other Statics | `static:ManaRestriction` |
 | 3 | 2 | 04. Subjects, Selectors & Targets | `defined:PutCounter.TargetedCard` |
 | 3 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:TriggeredNewCardLKICopy` |
-| 3 | 0 | 05. Expressions, Counts & Amounts | `expr:Pump.NumAtt` |
 | 3 | 0 | 05. Expressions, Counts & Amounts | `expr:Pump.NumDef` |
+| 3 | 0 | 05. Expressions, Counts & Amounts | `expr:Pump.NumAtt` |
 | 3 | 0 | 10. Other Per-API Parameters | `param:ChangeTargets.ChangeSingleTarget` |
 | 3 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZoneAll.Origin.Hand` |
 | 3 | 3 | 09. Distinct Unimplemented APIs & Mechanics | `api:BidLife` |
@@ -1208,7 +1189,6 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 1 | 08. Costs, Mana, Flow & Other Statics | `repeat:Token.TokenAmount.expr` |
 | 3 | 2 | 10. Other Per-API Parameters | `param:Effect.Forecast` |
 | 3 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.GainsAbilitiesOfDefined` |
-| 3 | 1 | 05. Expressions, Counts & Amounts | `expr:PeekAndReveal.PeekAmount` |
 | 3 | 2 | 04. Subjects, Selectors & Targets | `defined:PreventDamage` |
 | 3 | 2 | 10. Other Per-API Parameters | `param:Sacrifice.ConditionNotPresent` |
 | 3 | 3 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:Counter.Destination.TopOfLibrary` |
@@ -1219,20 +1199,18 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 2 | 07. Triggers, Replacements & Delayed | `replacement:Draw.Prevent` |
 | 3 | 1 | 05. Expressions, Counts & Amounts | `count:StartingPlayer` |
 | 3 | 2 | 07. Triggers, Replacements & Delayed | `trigger:SeekAll` |
-| 3 | 0 | 10. Other Per-API Parameters | `param:Pump.SharedRestrictions` |
 | 3 | 0 | 10. Other Per-API Parameters | `param:Pump.SharedKeywordsZone` |
+| 3 | 0 | 10. Other Per-API Parameters | `param:Pump.SharedRestrictions` |
 | 3 | 0 | 05. Expressions, Counts & Amounts | `expr:Mana.Amount` |
-| 3 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `dig:library-position` |
 | 3 | 0 | 10. Other Per-API Parameters | `param:PutCounter.EachExistingCounter` |
 | 3 | 1 | 04. Subjects, Selectors & Targets | `valid:Spell` |
-| 3 | 0 | 10. Other Per-API Parameters | `param:ChangeTargets.TargetRestriction` |
 | 3 | 2 | 02. Context: Remembered / LKI / Triggered | `defined:CopyPermanent.Imprinted.ExiledWithSource` |
 | 3 | 3 | 07. Triggers, Replacements & Delayed | `replacement:Moved.PayLife` |
 | 3 | 2 | 07. Triggers, Replacements & Delayed | `trigger:MilledAll` |
 | 3 | 1 | 10. Other Per-API Parameters | `param:CopySpellAbility.TargetValidTargeting` |
 | 3 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Always.(none)` |
-| 3 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `source:CopyPermanent` |
 | 3 | 0 | 04. Subjects, Selectors & Targets | `defined:CopyPermanent.` |
+| 3 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `source:CopyPermanent` |
 | 3 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:ChangeZone.ForgetChanged` |
 | 3 | 1 | 04. Subjects, Selectors & Targets | `valid:hasManaAbility` |
 | 3 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:DealDamage.Remembered-without-producer` |
@@ -1242,8 +1220,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.NoLooking` |
 | 3 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `dig:found-destination` |
 | 3 | 1 | 02. Context: Remembered / LKI / Triggered | `count:Remembered$ChromaSource` |
-| 3 | 0 | 05. Expressions, Counts & Amounts | `trigger-param:Always.LifeAmount` |
 | 3 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Always.LifeTotal` |
+| 3 | 0 | 05. Expressions, Counts & Amounts | `trigger-param:Always.LifeAmount` |
 | 3 | 0 | 10. Other Per-API Parameters | `param:Phases.WontPhaseInNormal` |
 | 3 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:PeekAndReveal.RememberRevealed` |
 | 3 | 2 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DmgEnchanted` |
@@ -1253,6 +1231,7 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 1 | 01. Condition & Activation Timing Gates | `trigger-param:Attacks.CheckDefinedPlayer` |
 | 3 | 2 | 04. Subjects, Selectors & Targets | `valid:toughnessLTX` |
 | 3 | 0 | 04. Subjects, Selectors & Targets | `param:Clash.ValidTgts` |
+| 3 | 2 | 10. Other Per-API Parameters | `param:ReduceCost` |
 | 3 | 3 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.TargetsWithSameCreatureType` |
 | 3 | 3 | 10. Other Per-API Parameters | `param:AddPhase.ConditionFirstCombat` |
 | 3 | 2 | 05. Expressions, Counts & Amounts | `amount:X` |
@@ -1266,8 +1245,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 3 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:Drawn.ValidPlayer` |
 | 3 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.You` |
 | 3 | 3 | 05. Expressions, Counts & Amounts | `amount:UrzaAmount` |
-| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-param:AbilityTriggered.ValidDestination` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-param:AbilityTriggered.TriggeredOwnAbility` |
+| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-param:AbilityTriggered.ValidDestination` |
 | 2 | 2 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection:Player.Opponent:each of your opponents` |
 | 2 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:ManaConvert` |
 | 2 | 2 | 10. Other Per-API Parameters | `param:Pump.OptionQuestion` |
@@ -1279,8 +1258,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:CopySpellAbility.TriggeredSourceSA` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:RemoveCounterAll.ValidZone` |
 | 2 | 2 | 07. Triggers, Replacements & Delayed | `trigger-param:Sacrificed.TriggerZones` |
-| 2 | 0 | 01. Condition & Activation Timing Gates | `param:FlipCoin.ActivationPhases` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:FlipCoin.ActivationAfterBlockers` |
+| 2 | 0 | 01. Condition & Activation Timing Gates | `param:FlipCoin.ActivationPhases` |
 | 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.SetChosenPlayer` |
 | 2 | 2 | 07. Triggers, Replacements & Delayed | `trigger:BecomesPlotted` |
 | 2 | 1 | 05. Expressions, Counts & Amounts | `expr:Discover.Num` |
@@ -1315,8 +1294,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.ChosenCardStrict` |
 | 2 | 0 | 05. Expressions, Counts & Amounts | `param:LoseLife.NumCards` |
 | 2 | 2 | 10. Other Per-API Parameters | `param:ImmediateTrigger.Secondary` |
-| 2 | 0 | 10. Other Per-API Parameters | `param:TargetOnly.Origin` |
 | 2 | 0 | 04. Subjects, Selectors & Targets | `targets:TargetOnly.Origin` |
+| 2 | 0 | 10. Other Per-API Parameters | `param:TargetOnly.Origin` |
 | 2 | 1 | 10. Other Per-API Parameters | `param:Pump.ThisDefinedAndTgts` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:Effect.ExileOnMoved.remembers-player` |
 | 2 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:MayLookAt:maylookat:exile-alone` |
@@ -1326,9 +1305,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:SpellCast.CanTargetOtherCondition` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:attacking ChosenPlayer` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Destroy.Remembered-without-producer` |
-| 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:TwoPiles.UnchosenPile.expr` |
-| 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:TwoPiles.ChosenPile.expr` |
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChoosePlayer.Choices` |
+| 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:TwoPiles.ChosenPile.expr` |
+| 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:TwoPiles.UnchosenPile.expr` |
 | 2 | 0 | 03. Continuous, Layers, Durations & Grants | `expr:CopyPermanent.SetToughness` |
 | 2 | 0 | 03. Continuous, Layers, Durations & Grants | `expr:CopyPermanent.SetPower` |
 | 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.ReplaceGraveyard` |
@@ -1370,8 +1349,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 1 | 04. Subjects, Selectors & Targets | `param:Scry.ValidTgts` |
 | 2 | 2 | 10. Other Per-API Parameters | `param:Charm.ChoiceRestriction` |
 | 2 | 2 | 05. Expressions, Counts & Amounts | `count:ValidAll` |
-| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:greatestRememberedCMC` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Discard.TriggeredDefendingPlayer & You` |
+| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:greatestRememberedCMC` |
 | 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZoneAll.LibraryPosition` |
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:mode.CantSacrifice` |
 | 2 | 2 | 07. Triggers, Replacements & Delayed | `trigger:SacrificedOnce` |
@@ -1387,7 +1366,7 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Attach.AttachedTo TriggeredCardLKICopy.Equipment` |
 | 2 | 1 | 01. Condition & Activation Timing Gates | `param:Pump.ConditionCheckSVar` |
 | 2 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `api:GameDrawn` |
-| 2 | 0 | 01. Condition & Activation Timing Gates | `param:Shuffle.ConditionCheckSVar` |
+| 2 | 1 | 01. Condition & Activation Timing Gates | `param:Shuffle.ConditionCheckSVar` |
 | 2 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:AttachedTo` |
 | 2 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.FromBottom` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:cmcEQY` |
@@ -1410,9 +1389,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:mode.NumLoyaltyAct` |
 | 2 | 1 | 10. Other Per-API Parameters | `param:Effect.SetChosenNumber.amount` |
 | 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.ValidZone` |
-| 2 | 0 | 04. Subjects, Selectors & Targets | `param:ChooseCard.TgtZone` |
-| 2 | 0 | 04. Subjects, Selectors & Targets | `param:ChooseCard.TargetMin` |
 | 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `choosecard:targets` |
+| 2 | 0 | 04. Subjects, Selectors & Targets | `param:ChooseCard.TargetMin` |
+| 2 | 0 | 04. Subjects, Selectors & Targets | `param:ChooseCard.TgtZone` |
 | 2 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Protection` |
 | 2 | 1 | 04. Subjects, Selectors & Targets | `param:PumpAll.Defined` |
 | 2 | 2 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.ExiledCards` |
@@ -1437,9 +1416,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 1 | 02. Context: Remembered / LKI / Triggered | `token-owner:TriggeredAttackingPlayer` |
 | 2 | 1 | 04. Subjects, Selectors & Targets | `valid:AttachedTo Player.EnchantedBy` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:totalPT_LE5` |
+| 2 | 0 | 10. Other Per-API Parameters | `param:SetState.FaceDownSetType` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:SetState.FaceDownToughness` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:SetState.FaceDownPower` |
-| 2 | 0 | 10. Other Per-API Parameters | `param:SetState.FaceDownSetType` |
 | 2 | 1 | 04. Subjects, Selectors & Targets | `valid:ThisTurnCast` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:GainControl.TriggeredSpellAbilityTargets` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:TriggeredSpellAbilityTargets` |
@@ -1471,8 +1450,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 2 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellCast.Phase` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:DealDamage.ParentTargetedController` |
 | 2 | 1 | 10. Other Per-API Parameters | `param:DelayedTrigger.Secondary` |
-| 2 | 0 | 01. Condition & Activation Timing Gates | `condition:after-storesvar` |
 | 2 | 0 | 05. Expressions, Counts & Amounts | `expr:StoreSVar.Targeted` |
+| 2 | 0 | 01. Condition & Activation Timing Gates | `condition:after-storesvar` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:StoreSVar.XColor` |
 | 2 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `api:ActivateAbility` |
 | 2 | 2 | 10. Other Per-API Parameters | `param:AddOrRemoveCounter.EachExistingCounter` |
@@ -1482,13 +1461,12 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 1 | 10. Other Per-API Parameters | `param:Pump.LeaveBattlefield` |
 | 2 | 2 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:validSpell:Spell.isCastFaceDown` |
 | 2 | 0 | 11. Unclassified | `zone-keyword:Foretell` |
-| 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantTarget:source:Spell` |
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantTarget:zone:Stack` |
+| 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantTarget:source:Spell` |
 | 2 | 2 | 10. Other Per-API Parameters | `param:ChooseCard.StartingWith` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.ParentTarget & Targeted` |
 | 2 | 1 | 10. Other Per-API Parameters | `param:PutCounterAll.ValidZone` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:ControllerControlsIsland` |
-| 2 | 2 | 05. Expressions, Counts & Amounts | `expr:Dig.ChangeNum` |
 | 2 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Self+prowled` |
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:param:ValidZone` |
 | 2 | 1 | 01. Condition & Activation Timing Gates | `condition:after-token` |
@@ -1504,8 +1482,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 2 | 07. Triggers, Replacements & Delayed | `trigger:LifeLostAll` |
 | 2 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:ManaConvert:effect-zone.Command` |
 | 2 | 0 | 01. Condition & Activation Timing Gates | `param:Draw.SVarCompare` |
-| 2 | 0 | 04. Subjects, Selectors & Targets | `valid:powerGTY` |
 | 2 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.Other+YouCtrl+powerGTY` |
+| 2 | 0 | 04. Subjects, Selectors & Targets | `valid:powerGTY` |
 | 2 | 0 | 04. Subjects, Selectors & Targets | `defined:Pump.You` |
 | 2 | 1 | 01. Condition & Activation Timing Gates | `param:SacrificeAll.ConditionCheckSVar` |
 | 2 | 1 | 07. Triggers, Replacements & Delayed | `trigger:Investigated` |
@@ -1525,9 +1503,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 0 | 10. Other Per-API Parameters | `param:RemoveCreatureTypes` |
 | 2 | 1 | 02. Context: Remembered / LKI / Triggered | `repeat:Bookkeeping.ImprintCards` |
 | 2 | 1 | 04. Subjects, Selectors & Targets | `defined:DealDamage.TargetedPlayer` |
-| 2 | 0 | 10. Other Per-API Parameters | `param:PutCounter.DividedRandomly` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:DealDamage.Random` |
 | 2 | 0 | 05. Expressions, Counts & Amounts | `expr:ChooseCard.Amount` |
+| 2 | 0 | 10. Other Per-API Parameters | `param:PutCounter.DividedRandomly` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:PutCounter.ConditionNotPresent` |
 | 2 | 2 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.OppNonRememberedController` |
 | 2 | 2 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Melee` |
@@ -1537,10 +1515,10 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 2 | 08. Costs, Mana, Flow & Other Statics | `static:CantPreventDamage:damage-in-same-resolve` |
 | 2 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `prompt:after-destroy` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:blockingRemembered` |
-| 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:mode:DamageDoneOnce` |
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:mode:DamageDone` |
-| 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:RaiseCost:amount:IncreaseCost` |
+| 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:mode:DamageDoneOnce` |
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:RaiseCost:cond:Relative` |
+| 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:RaiseCost:amount:IncreaseCost` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Draw.TriggeredAttackingPlayer` |
 | 2 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:AttackersDeclared.AttackingPlayer` |
 | 2 | 2 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Firebending:2` |
@@ -1554,28 +1532,28 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 2 | 08. Costs, Mana, Flow & Other Statics | `static:MayLookAt:maylookat:zone.Battlefield` |
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Discard.NumCards.after-effect` |
 | 2 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.TriggerController` |
-| 2 | 0 | 04. Subjects, Selectors & Targets | `repeat:ChangeZone.DefinedPlayer` |
 | 2 | 0 | 04. Subjects, Selectors & Targets | `repeat:ChangeZone.Chooser` |
+| 2 | 0 | 04. Subjects, Selectors & Targets | `repeat:ChangeZone.DefinedPlayer` |
 | 2 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.LeaveBattlefield` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:Effect.RememberObjects` |
-| 2 | 0 | 04. Subjects, Selectors & Targets | `defined:TopOfLibrary` |
+| 2 | 1 | 04. Subjects, Selectors & Targets | `defined:TopOfLibrary` |
 | 2 | 1 | 04. Subjects, Selectors & Targets | `defined:Draw.CardOwner` |
 | 2 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidTarget.Creature+YouCtrl` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:TargetsWithSharedTypes` |
 | 2 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Equip:3` |
 | 2 | 2 | 09. Distinct Unimplemented APIs & Mechanics | `api:SwitchBlock` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `targets:Goad.defined` |
-| 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Manifest.Shuffle` |
-| 2 | 0 | 04. Subjects, Selectors & Targets | `newController:Player.withMostLife` |
+| 2 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Manifest.Shuffle` |
 | 2 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.APlayerHasMoreLifeThanEachOther` |
+| 2 | 0 | 04. Subjects, Selectors & Targets | `newController:Player.withMostLife` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:DelayedTrigger.RememberObjects` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:DiscardedThisTurn` |
 | 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZoneAll.WithCountersType` |
 | 2 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Decayed` |
 | 2 | 1 | 10. Other Per-API Parameters | `param:Sacrifice.StrictAmount` |
 | 2 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Landwalk:ChosenType` |
-| 2 | 0 | 01. Condition & Activation Timing Gates | `param:MakeCard.SVarCompare` |
 | 2 | 0 | 01. Condition & Activation Timing Gates | `param:MakeCard.CheckSVar` |
+| 2 | 0 | 01. Condition & Activation Timing Gates | `param:MakeCard.SVarCompare` |
 | 2 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `api:ChangeX` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `Triggered.OppCtrl` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChangeZoneAll.Imprint` |
@@ -1617,12 +1595,13 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 1 | 02. Context: Remembered / LKI / Triggered | `repeat:Bookkeeping.RememberObjects` |
 | 2 | 1 | 07. Triggers, Replacements & Delayed | `trigger:AttackerBlockedOnce` |
 | 2 | 2 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:valid:Adventure` |
+| 2 | 1 | 05. Expressions, Counts & Amounts | `count:TargetedPlayer` |
 | 2 | 0 | 04. Subjects, Selectors & Targets | `valid:CanEnchantEquippedBy` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Draw.Player.IsRemembered` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:ChooseCard.ForgetChosen` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:attackersBandedWith` |
-| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:PutCounter.RememberCostMana` |
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `produced:Special LastNotedType` |
+| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:PutCounter.RememberCostMana` |
 | 2 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.GainsTriggerAbsOf` |
 | 2 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.cmcEQX` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:OwnedBy TargetedController` |
@@ -1639,8 +1618,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 2 | 10. Other Per-API Parameters | `param:Draw.NonBasicSpell` |
 | 2 | 1 | 04. Subjects, Selectors & Targets | `defined:LoseLife.TargetedPlayer` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:Transformed` |
-| 2 | 0 | 10. Other Per-API Parameters | `param:FlipCoin.TargetType` |
 | 2 | 0 | 04. Subjects, Selectors & Targets | `param:FlipCoin.TgtZone` |
+| 2 | 0 | 10. Other Per-API Parameters | `param:FlipCoin.TargetType` |
 | 2 | 0 | 05. Expressions, Counts & Amounts | `param:RollDice.Amount` |
 | 2 | 2 | 10. Other Per-API Parameters | `param:CopySpellAbility.DefinedTarget` |
 | 2 | 0 | 01. Condition & Activation Timing Gates | `param:ActivationPhases` |
@@ -1648,18 +1627,19 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.WithMayLook` |
 | 2 | 1 | 04. Subjects, Selectors & Targets | `valid:AllColors` |
 | 2 | 0 | 07. Triggers, Replacements & Delayed | `delayed:mode.SpellAbilityCast` |
+| 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.source` |
 | 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.RandomCopied` |
 | 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.AnySupportedCard` |
 | 2 | 2 | 02. Context: Remembered / LKI / Triggered | `defined:PutCounter.TriggeredAttackers` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.TriggeredAttackers` |
 | 2 | 1 | 03. Continuous, Layers, Durations & Grants | `grants:staticAbilities.CantSacrifice` |
 | 2 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `prompt:after-copypermanent` |
-| 2 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.DBTap` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.ForgetOnMoved.Graveyard` |
+| 2 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.DBTap` |
 | 2 | 2 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DBTrigger` |
-| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Remembered` |
 | 2 | 0 | 04. Subjects, Selectors & Targets | `shape:noTarget` |
-| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Play.RememberPlayed` |
+| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Remembered` |
+| 2 | 1 | 02. Context: Remembered / LKI / Triggered | `param:Play.RememberPlayed` |
 | 2 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:SpellAbilityCast.ValidCard` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:sneaked` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:!dealtDamagetoAny` |
@@ -1677,8 +1657,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 1 | 04. Subjects, Selectors & Targets | `valid:$CardTypesPermanent` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.ImprintCards.ParentTarget` |
 | 2 | 2 | 05. Expressions, Counts & Amounts | `param:ChangeZone.NumCards` |
-| 2 | 0 | 10. Other Per-API Parameters | `param:Manifest.Choices` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:Manifest.ChoiceZone` |
+| 2 | 0 | 10. Other Per-API Parameters | `param:Manifest.Choices` |
 | 2 | 2 | 09. Distinct Unimplemented APIs & Mechanics | `attach:chooser` |
 | 2 | 2 | 05. Expressions, Counts & Amounts | `count:LeftBattlefieldThisTurn` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.YouCtrl+powerGTbasePower` |
@@ -1688,11 +1668,11 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 0 | 10. Other Per-API Parameters | `param:DelayedTrigger.UpcomingTurn` |
 | 2 | 2 | 10. Other Per-API Parameters | `param:DealDamage.NonBasicSpell` |
 | 2 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:DrawFromBottom` |
+| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:LoseLife.ForgetOtherTargets` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:LoseLife.RememberTargets` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:GainLife.Remembered` |
-| 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:LoseLife.ForgetOtherTargets` |
 | 2 | 2 | 03. Continuous, Layers, Durations & Grants | `grants:Abilities.cost` |
-| 2 | 0 | 05. Expressions, Counts & Amounts | `expr:Poison.Num` |
+| 2 | 1 | 05. Expressions, Counts & Amounts | `expr:Poison.Num` |
 | 2 | 1 | 10. Other Per-API Parameters | `param:GenericChoice.Guess` |
 | 2 | 0 | 07. Triggers, Replacements & Delayed | `replacement:GainLife.Draw` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `param:Pump.ValidCard` |
@@ -1720,14 +1700,14 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 1 | 05. Expressions, Counts & Amounts | `count:MostCardName` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:ChangeTargets.ConditionTargetsSingleTarget` |
 | 2 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Untaps.OneOff` |
-| 2 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:Attached.Static` |
 | 2 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `clonetarget:Enchanted` |
+| 2 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:Attached.Static` |
 | 2 | 2 | 08. Costs, Mana, Flow & Other Statics | `static:CountersRemain` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `valid:EACH Creature & Land` |
 | 2 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:Shuffle.ParentTarget` |
 | 2 | 0 | 04. Subjects, Selectors & Targets | `valid:BottomLibrary` |
-| 2 | 0 | 10. Other Per-API Parameters | `param:Tap.ConditionPlayerDefined` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:Tap.ConditionPlayerContains` |
+| 2 | 0 | 10. Other Per-API Parameters | `param:Tap.ConditionPlayerDefined` |
 | 2 | 2 | 07. Triggers, Replacements & Delayed | `replacement:ProduceMana.ProduceAny` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:CopyPermanent.RememberTokens` |
 | 2 | 0 | 01. Condition & Activation Timing Gates | `param:RepeatEach.ActivationPhases` |
@@ -1743,8 +1723,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 1 | 10. Other Per-API Parameters | `param:Activation` |
 | 2 | 2 | 04. Subjects, Selectors & Targets | `defined:Pump.Targeted.Creature` |
 | 2 | 0 | 01. Condition & Activation Timing Gates | `param:ChangeZone.OrOtherConditionSVarCompare` |
-| 2 | 0 | 07. Triggers, Replacements & Delayed | `replacement:ProduceMana.ProduceG` |
 | 2 | 0 | 07. Triggers, Replacements & Delayed | `replacement:ProduceMana.ProduceR` |
+| 2 | 0 | 07. Triggers, Replacements & Delayed | `replacement:ProduceMana.ProduceG` |
 | 2 | 2 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZone.ExcludedOrigins` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.Enchanted` |
 | 2 | 2 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DBImmediateTrigger` |
@@ -1754,12 +1734,13 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 2 | 07. Triggers, Replacements & Delayed | `replacement:ProduceMana.ProduceThrice` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:CopyPermanent.WithCountersAmount` |
 | 2 | 2 | 01. Condition & Activation Timing Gates | `param:PutCounter.ConditionPresent2` |
-| 2 | 0 | 01. Condition & Activation Timing Gates | `param:StaticCommandCheckSVar` |
 | 2 | 0 | 03. Continuous, Layers, Durations & Grants | `loseControl:StaticCommandCheck` |
 | 2 | 0 | 01. Condition & Activation Timing Gates | `param:StaticCommandSVarCompare` |
+| 2 | 0 | 01. Condition & Activation Timing Gates | `param:StaticCommandCheckSVar` |
 | 2 | 2 | 05. Expressions, Counts & Amounts | `count:Night` |
 | 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZoneAll.Origin.Battlefield` |
 | 2 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `choose:color-shape` |
+| 2 | 2 | 04. Subjects, Selectors & Targets | `param:Manifest.Defined` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:CopyPermanent.TriggeredSpellAbilityTargets` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:TriggeredSpellAbility` |
 | 2 | 2 | 10. Other Per-API Parameters | `param:GenericChoice.DamageMap` |
@@ -1769,9 +1750,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:PutCounter.Placer` |
 | 2 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:RaiseCost:validSpell:Spell` |
 | 2 | 2 | 10. Other Per-API Parameters | `param:Protection.Choser` |
+| 2 | 0 | 10. Other Per-API Parameters | `param:ChooseCard.AllCards` |
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:FlipCoin.Flipper` |
 | 2 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:FlipCoin.HeadsSubAbility.expr` |
-| 2 | 0 | 10. Other Per-API Parameters | `param:ChooseCard.AllCards` |
 | 2 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.FoundLibraryPosition` |
 | 2 | 2 | 01. Condition & Activation Timing Gates | `param:RepeatEach.ActivationZone` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:Sacrifice.SacEachValid` |
@@ -1786,6 +1767,7 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `param:PeekAndReveal.ImprintRevealed` |
 | 2 | 0 | 10. Other Per-API Parameters | `param:TapAll.TapperController` |
 | 2 | 1 | 10. Other Per-API Parameters | `param:TargetsAtRandom` |
+| 2 | 2 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.ValidSA` |
 | 2 | 1 | 08. Costs, Mana, Flow & Other Statics | `branch:after-putcounter` |
 | 2 | 2 | 02. Context: Remembered / LKI / Triggered | `param:ChangeZone.RememberSearcher` |
 | 2 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.Opponent.!IsRemembered` |
@@ -1886,8 +1868,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `api:ReverseTurnOrder` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:MultiplyCounter.You` |
 | 1 | 1 | 11. Unclassified | `trigger-cost:Return<1/CARDNAME>` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:NotedNameAetherSearcher` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZone.Destination.Hand` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:NotedNameAetherSearcher` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Afterlife:1` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Animate.TriggeredBlockerLKICopy` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:Taps.Teamwork` |
@@ -1903,21 +1885,21 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellCast.ActivatorThisTurnCastEach` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:AddTurn.NonBasicSpell` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:Play.Controller` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:DelayedTrigger.AttackingPlayer` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `delayed:mode.AttackersDeclared` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:DelayedTrigger.TriggerZones` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:DelayedTrigger.AttackingPlayer` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:CopyPermanent.ValidExile Card.Creature+YouOwn+counters_GE1_MEMORY` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:Devotion` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `condition:after-explore` |
 | 1 | 0 | 11. Unclassified | `zone-keyword:Miracle` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RemoveCounter.ChoiceZone` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `expr:Scry.ScryNum` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:LosesGame.Player.attackedBySourceThisTurn` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:GainLife.You & TriggeredTarget` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantChangeDayTime` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:LosesGame.Player.attackedBySourceThisTurn` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantBeCast:param:cmcGT` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Party` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantChangeDayTime` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Party` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Party` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:DestroyAll.RememberAllObjects` |
 | 1 | 0 | 11. Unclassified | `granted:valid:NotDefinedOriginalHost` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Untap.ConditionZone` |
@@ -1964,21 +1946,21 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Crew:1` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `choose:type-CreatureInTargetedDeck` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:ChooseType.ValidTgts` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Animate.Targeted-without-target` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `target:ambiguous` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Animate.Targeted-without-target` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Charm.XColor` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `count:Remembered$DifferentCardManaCost` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:PutCounter.TriggeredCardLKICopy.Spider` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:DealDamage.CardController` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:DealDamage.RelativeTarget` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:DealDamage.CardController` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `attach:choices-parent-target` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:Assembly-Worker` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:mode.IgnoreShroud` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:AbilityCast.ValidSAonCard` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger:ElementalBend` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `param:DealDamage.CounterNum` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.PutOnDefined` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.OnlyNewKind` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.PutOnDefined` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:ProtectionAll.Condition` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Cascade.DBLand` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:ValidLibrary` |
@@ -1986,14 +1968,15 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Annihilator:1` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:Amass.Defined` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Sacrifice.ConditionManaNotSpent` |
+| 1 | 1 | 02. Context: Remembered / LKI / Triggered | `count:ExiledWith$DifferentCardManaCost` |
 | 1 | 0 | 11. Unclassified | `trigger-cost:X W U U` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatPlayers:Player.YourTeam` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Targeted.Creature` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:PutCounter.Targeted.ChosenType` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Pump.Targeted.ChosenType` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:PutCounter.Targeted.ChosenType` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:LoseLife.XMax` |
-| 1 | 0 | 11. Unclassified | `Creature.blocking+IsGoaded` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.attacking+IsGoaded` |
+| 1 | 0 | 11. Unclassified | `Creature.blocking+IsGoaded` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Cumulative upkeep:1` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Vehicle.CrewedBySourceThisTurn` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:RollDice.PlusRoll` |
@@ -2011,8 +1994,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 10. Other Per-API Parameters | `param:Draw.AnnounceType` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:Pump.RememberedLKI` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:ControlledBy NextOpponentToYourLeft` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `token-owner:DelayTriggerRememberedController` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.Execute.SacrificeAll` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `token-owner:DelayTriggerRememberedController` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.Execute.Token` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Protection.Radiance` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:Attach.ParentTarget.attacking` |
@@ -2030,13 +2013,13 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 10. Other Per-API Parameters | `param:RollDice.IgnoreLower` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:RollDice.ActivationPhases` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:Play.Condition` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `static:Panharmonicon:condition:condition:EnduringStory` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `static:Panharmonicon:condition:param:Condition` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `static:Panharmonicon:condition:condition:EnduringStory` |
 | 1 | 0 | 11. Unclassified | `granted:param:Effect.EffectOwner` |
-| 1 | 0 | 11. Unclassified | `granted:valid:Mana.Player` |
 | 1 | 0 | 11. Unclassified | `granted:defined:Mana.Targeted` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:mode.CanAdapt` |
+| 1 | 0 | 11. Unclassified | `granted:valid:Mana.Player` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger:Adapt` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:mode.CanAdapt` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:RevealHand.Spawner>TriggeredTarget` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `valid:ControlledBy TriggeredSourceSAController` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:amount:Count$CountersRemovedThisTurn ENERGY You` |
@@ -2054,25 +2037,23 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.RemoveNonManaAbilities` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Equip:X:::XAlternative$ Number$ConvertedManaCost` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.EnterWithCounters` |
-| 1 | 0 | 11. Unclassified | `granted:param:Play.PlayCost` |
-| 1 | 0 | 11. Unclassified | `granted:param:Play.WithoutManaCost` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:CastWithFlash:valid_sa:Spell.Hero` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:PutCounter.TriggeredCard` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:CounterPlayerAddedAll.ValidObjectToSource` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidObject.` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:CounterPlayerAddedAll.ValidObjectToSource` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:ChangeTargets.ValidStack SpellAbility` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:RemoveCounter.Defined` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Draw.Player.controlsPermanent.namedBonder's Ornament` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `param:ChangeZoneAll.ChangeNum` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.ExileFromLibInstead` |
-| 1 | 0 | 11. Unclassified | `granted:static:CantRegenerate:card:DamagedBy` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `grants:staticAbilities.CantRegenerate` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.Card.NamedCard+OwnedBy Player.Chosen` |
+| 1 | 0 | 11. Unclassified | `granted:static:CantRegenerate:card:DamagedBy` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:DealDamage.Player.Chosen` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.Card.NamedCard+OwnedBy Player.Chosen` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Mill.UnlessAI` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.BorderColorBlack` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.BorderColorSilver` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.BorderColorWhite` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.BorderColorSilver` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.BorderColorBlack` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellCast.SnowSpentForCardsColor` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:CantBlock` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:mode.CantTransform` |
@@ -2094,8 +2075,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `count:PlayerCountDefinedTriggeredAttackedTarget` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:PutCounter.AltChoiceForEach` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `api:PermanentNoncreature` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:LosesGame.TargetedOwner` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:GenericChoice.TargetedOwner` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:LosesGame.TargetedOwner` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Clone.ChoiceOptional` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Mill.MillTwice` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:GenericChoice.ConditionCheckSVar` |
@@ -2135,16 +2116,16 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:Dig.IsPresent` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.Hellbent` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.Activation` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `targets:EachDamage.defined` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `selector:IsSolved` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `targets:EachDamage.defined` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:IsSolved` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `static:MayLookAt:maylookat:param.IsPresent` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:CreateToken.DBReplace` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ValidGraveyard Creature.YouOwn` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Animate.Activation` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ValidGraveyard Creature.YouOwn` |
 | 1 | 0 | 11. Unclassified | `zone-keyword:Rebound` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:RaiseCost:validSpell:Spell.Flashback` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:validSpell:Spell.Flashback` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:RaiseCost:validSpell:Spell.Flashback` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:DestroyAll.NoRegenValid` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:IsSaddled` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `branch:after-dig` |
@@ -2155,48 +2136,46 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 10. Other Per-API Parameters | `param:ChooseCard.EachDifferentPower` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:SetLife.TriggeredSourceController` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `count:PlayerCountDefinedTriggeredSourceController` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-valid:ValidCard.Land.sharesCardTypeWith ValidExile Card.ExiledWithSource` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:sharesCardTypeWith ValidExile Card.ExiledWithSource` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-valid:Card.sharesCardTypeWith ValidExile Card.ExiledWithSource` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-valid:ValidCard.Land.sharesCardTypeWith ValidExile Card.ExiledWithSource` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `static:MayPlay:valid:sharesCardTypeWith Imprinted.ExiledWithSource` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-valid:Card.sharesCardTypeWith Imprinted.ExiledWithSource` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-valid:ValidCard.Land.YouOwn+sharesCardTypeWith Imprinted.ExiledWithSource` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-valid:Card.sharesCardTypeWith Imprinted.ExiledWithSource` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:amount:AffectedX` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `count:MaxSameStoredRolls` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:RollDice.RerollResults` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RollDice.StoreResults` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:RollDice.RerollResults` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `count:DistinctUnlockedDoors` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Clone.AddStaticAbilities` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Debuff.Protection from black` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:DamageAll.Targeted` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.cmcEQY` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `svar-missing:+X` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `param:Blight.ValidTgts` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `targets:Blight` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `param:Blight.ValidTgts` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Blight` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DamageSourceInstead` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.Player.Opponent+IsRemembered` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:RollDice.Defined` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RollDice.RememberHighestPlayer` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.Player.Opponent+IsRemembered` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:Effect.ConditionSVarCompare` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.RepeatPlayers:ImprintedController` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `unless:payer:TriggeredCardLKIController` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `produced:Special EachColoredManaSymbol_Milled` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:ChangeTargets.RandomTargetRestriction` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:ChangeTargets.Remembered` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:DiscardedAll.Random` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger:FlippedCoinOnce` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.Notify` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:DiscardedAll.Random` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:ChooseNumber.ValidTgts` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:OwnedBy TriggeredDefendingPlayer` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.Notify` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.ChangeType` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `token-param:CheckSVar` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `trigger-valid:Card.Vampire+sharesNameWith Remembered.ExiledWithSource` |
 | 1 | 1 | 11. Unclassified | `unparsed` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RollDice.DifferentResults` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `static:CantBeCast:selector:sharesNameWith ValidExile Card.ExiledWithSource` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantBeCast:selector:setARN` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:setARN` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantBeCast:selector:setARN` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:DealDamage.TargetedOwner` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `expr:PutCounter.Monstrosity` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Destroy.StackDescription` |
@@ -2212,8 +2191,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZone.ConditionYouCastThisTurn` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Tap.ConditionPhases` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:blockingEnchanted` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChangeZoneAll.RememberChanged` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:DigUntil.RememberedOwner` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChangeZoneAll.RememberChanged` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `granted:trigger-param:Attacks.IsPresent` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `static:OptionalAttackCost:param:OptionalAttackCost.IsPresent` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DamageCreature` |
@@ -2229,15 +2208,15 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Unearth:5` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Proliferate.ActivationLimit` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:ChangeZone.Self & Spawner>TriggeredAttackerLKICopy` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.ConditionPhases` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.PutOnEachOther` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.ConditionPhases` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Dig.ChangeValid` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger:Forage` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:XMin` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.ConditionZone` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:AnnounceTitle` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `repeat:Destroy.ConditionCheckSVar` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `param:RemoveCounterAll.CounterNum` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `repeat:Destroy.ConditionCheckSVar` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `reflect-valid:Defined.ValidGraveyard Card.YouOwn` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Permanent.Transformed+YouCtrl` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `expr:StoreSVar.Count` |
@@ -2266,23 +2245,23 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:sharesCreatureTypeWithAll Tapped` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `produced:Combo ColorID` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:DamageAll.XColor` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.UniqueType` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.RandomType` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.UniqueType` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:lowestCMC` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `api:ExchangeControlVariant` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:Dig.TriggeredAttackingPlayer` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Discover.ActivationLimit` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Clone.Exiled` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Clone.AddSVars` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `count:CardBasePower` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Clone.Exiled` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:TargetOnly.Choices` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Embalm:CardManaCost` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Chosen` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `unless:payer:TriggeredAttackingPlayer` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.EnchantedPlayerCtr+!token` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:attacking EnchantedPlayer` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:TapOrUntap.Tapper` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:TapOrUntap.TargetingPlayer` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:TapOrUntap.Tapper` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Transform.Attach` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:NameNotEnchantingEnchantedPlayer` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:RaiseCost:activator:Player.EnchantedBy` |
@@ -2293,29 +2272,28 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 10. Other Per-API Parameters | `param:Vote.Zone` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:activated` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChangeZone.ShowCurrentCard` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.FaceDownSetType` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.FaceDownToughness` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.FaceDown` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.GainControl` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.FaceDownPower` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.GainControl` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.FaceDown` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.FaceDownToughness` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.FaceDownSetType` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Sacrifice.UnlessColor` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.Card.FortifiedBy` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:SharesColorWith TriggeredProduced` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.Card.FortifiedBy` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:ChoosePlayer.RememberChosen` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:GainControl.Defined` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Attach.DelayTriggerRememberedLKI` |
-| 1 | 0 | 11. Unclassified | `CantPlayLand` |
 | 1 | 0 | 11. Unclassified | `CantBeCast` |
+| 1 | 0 | 11. Unclassified | `CantPlayLand` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:ProduceMana.ProduceC` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:SacrificeAll.DirectRemembered` |
 | 1 | 0 | 11. Unclassified | `granted:trigger:CounterTypeAddedAll` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.Card.YouOwn+Dragon` |
-| 1 | 0 | 05. Expressions, Counts & Amounts | `count:YouSurveilThisTurn` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `api:ExchangeZone` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.Land.FortifiedBy` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:FortifiedBy` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Sacrifice.TriggeredAttackingPlayer` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:GenericChoice.NumRandomChoices` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Sacrifice.TriggeredAttackingPlayer` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Discard.TriggeredAttackingPlayer` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:ChoosePlayer.ChosenCardController` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.EnchantedBy Aura.YouCtrl` |
@@ -2323,16 +2301,15 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 10. Other Per-API Parameters | `param:Destroy.ConditionNoDifferentColors` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `token-owner:NonTargeted` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Pump.TargetingPlayer` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `granted:defined:ChangeZone.TriggeredNewCardLKICopy` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.ChangeZone` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.OptionPrompt` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `granted:defined:ChangeZone.TriggeredNewCardLKICopy` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:Clone.Defined` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.Optional` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.OptionPrompt` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Investigate.RememberedController` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:GainLife.Condition` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Cumulative upkeep:PayLife<1>:Pay 1 life.` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:PreventDamage.CombatDamage` |
-| 1 | 0 | 05. Expressions, Counts & Amounts | `count:CreaturesAttackedThisTurn` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `expr:Animate.Cost` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RemoveAllAbilities` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZoneAll.InvertValidCause` |
@@ -2353,27 +2330,28 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `trigger-cost:Sac<1/Card.TriggeredSources>` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:sharesCreatureTypeWith Valid Creature.YouCtrl` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Escape:CardManaCost ExileFromGrave<2/Card.Other/other>` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:cmcEven` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `count:Adamant` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:cmcEven` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:yardGreatestPower` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:Counter.Destination.Battlefield` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `produced:Combo Chosen` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:ChangeZone.Spawner>TriggeredCard` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.DefinedCards:Remembered.Plains` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Sacrifice.Player.TappedLandForManaThisTurn` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.DefinedCards:Remembered.Plains` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:YouScryThisTurn` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `condition:after-charm` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:mode.IgnoreHexproof` |
-| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Protection:Spell.Instant` |
 | 1 | 0 | 11. Unclassified | `Spell.Sorcery:instant spells and from sorcery spells` |
+| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Protection:Spell.Instant` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.DevourCreatsAndWalkers` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:Play.TargetsForEachPlayer` |
 | 1 | 0 | 11. Unclassified | `granted:trigger-cost:Sac<1/Artifact.NotDefinedOriginalHost/another artifact>` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:Unattach.ValidTgts` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantPhaseIn` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:SharesCMCWith Discarded` |
-| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `duration:UntilYourNextEndStep` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.ImprintCards.OriginalHost.inZoneBattlefield` |
+| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `duration:UntilYourNextEndStep` |
+| 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `choose:name-reader` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:Opponent.wasDealtDamageThisGameBy Self` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Disguise:CardManaCost` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:DamageAll.Player.controlsCreature.White_GE1` |
@@ -2396,8 +2374,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 01. Condition & Activation Timing Gates | `static:CastWithFlash:condition:Ferocious` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:CanBlockIfReach` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:$GreatestCardManaCost` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:Regenerate.CheckSVar` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:Regenerate.SVarCompare` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:Regenerate.CheckSVar` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.DBPump` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.Sac` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:mayplay:param.MayPlaySnowIgnoreColor` |
@@ -2408,12 +2386,12 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `newController:TriggeredActivator` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Counter.TargetsWithControllerProperty` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Destroy.TargetsWithControllerProperty` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `param:DelayedTrigger.TargetMin` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:ChangesZone.ValidTgts` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:ChangesZone.TargetMin` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:nonDoctor` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:ChangesZone.TargetMax` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:DelayedTrigger.TargetMax` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `param:DelayedTrigger.TargetMin` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:ChangesZone.ValidTgts` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Destroy.DBRemoveCounter` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:bargained` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChangeZone.ImprintLast` |
@@ -2448,8 +2426,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-mana:produced:G` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `amount:PreventDamage.target` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:OwnedBy TriggeredAttackingPlayer` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:nonBrushwagg` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `count:Targeted$AllTypes` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:nonBrushwagg` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:Drawn.GameActivationLimit` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.ConditionPhases` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:AlterAttribute.ConditionSVarCompare` |
@@ -2471,10 +2449,10 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DmgTwo` |
 | 1 | 0 | 11. Unclassified | `granted:param:Counter.ConditionWouldDestroy` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.Counter` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Artifact.YouCtrl` |
 | 1 | 0 | 11. Unclassified | `Permanent.Artificer+YouCtrl` |
-| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `loseControl:UntilSourceUnattached` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Artifact.YouCtrl` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Attached.TargetRelativeToSource` |
+| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `loseControl:UntilSourceUnattached` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:TargetType` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:CopySpellAbility.UseOriginalHost` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberSpell` |
@@ -2484,8 +2462,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:ProtectionColor` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:PlayerCountRegisteredOpponents` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.ForetoldCost` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:ChooseCard.TriggeredDefendingPlayer & You` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:CanBeSacrificedBy` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:ChooseCard.TriggeredDefendingPlayer & You` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:PresentCompare` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:WitherDamage` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:!sharesCreatureTypeWith Convoked` |
@@ -2495,11 +2473,11 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:RaiseCost:validSpell:Static.MorphUp` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:PutCounter.SpecifyCounter` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Dig.TriggeredTargetController` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:PutCounter.IsPresent` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:SetState.PresentDefined` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.PresentDefined` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:PutCounter.IsPresent` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ChooseNumber.TargetedAndYou` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.MatchedAbility` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ChooseNumber.TargetedAndYou` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.UnmatchedAbility` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `trigger-mana:defined:TriggeredCardController` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:valid:surveilledThisTurn` |
@@ -2511,13 +2489,13 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `api:TaporUntapAll` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:EnchantedBy Aura.Other` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:DealDamage.ConditionCheckSVar` |
-| 1 | 0 | 11. Unclassified | `controlsArtifact` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `token-owner:Player.controlsEnchantment` |
+| 1 | 0 | 11. Unclassified | `controlsArtifact` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:ChooseCard.LockInText` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:LockInText` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:ChooseCard.IncludeSpellsOnStack` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:GainLife.ChosenCardController` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:TapOrUntap.ChosenCard` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:LockInText` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:ChooseCard.IncludeSpellsOnStack` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:ProtectionAll.ConditionCheckSVar` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `zone:Continuous.EffectZone.All` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:DamagedBy` |
@@ -2543,15 +2521,15 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 04. Subjects, Selectors & Targets | `targets:TapAll` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:TapAll.RememberTargets` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:mode:DamageAll` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:param:CombatDamage` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:param:ValidSource` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:mode:DamageDealtOnce` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:param:ValidSource` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:param:CombatDamage` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:PutCounter.TriggeredBlockerLKICopy` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:ConditionLifeAmount` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:ConditionLifeTotal` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:DealDamage.ConditionOpponentTurn` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `newController:Opponent` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:GainControl.CorrectedSelf` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `newController:Opponent` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:CorrectedSelf` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Destroy.NonBasicSpell` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `valid:AttachedTo ParentTarget` |
@@ -2569,16 +2547,16 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:LifeGained.Spell` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:TargetedObjects` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.ToHand` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellCast.OneOff` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:LandPlayed.OneOff` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellCast.OneOff` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:Player.attackedWithCreaturesThisTurn` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Firebending:2` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Firebending:4` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.hadToAttackThisCombat` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:GainLife.ConditionCheckSVar` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Draw.LockInText` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:GainLife.LockInText` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `count:svar-depth` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Draw.LockInText` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.TargetedOrController` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:hasKeywordCARDNAME count as Flame Burst.` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ChooseCard.TargetedOrController` |
@@ -2587,9 +2565,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:CastWithFlash:valid_sa:Spell.IsTargeting Valid Permanent.YouCtrl` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `condition:after-changezoneall` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:RememberTargets` |
+| 1 | 0 | 11. Unclassified | `Card.baseLoyaltyEQX` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.powerEQX` |
 | 1 | 0 | 11. Unclassified | `Card.toughnessEQX` |
-| 1 | 0 | 11. Unclassified | `Card.baseLoyaltyEQX` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Draw.ReduceAmount` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger:Fight` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:AlternativeCost:cost:several-picks` |
@@ -2607,19 +2585,18 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.ExileCreature` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:AlterAttribute.RememberAltered` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `choosecard:definedcards.TriggeredCards` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:ChangesZoneAll.CheckSVar` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:EnchantedPlayerOwn` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.FlipCoin` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.(none)` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Untap.RepRemoveCounter` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.(none)` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:Untap.RememberTargets` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:EachDamage.Targeted.YouCtrl` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `repeat:Shuffle.ConditionCheckSVar.expr` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:CastSa Spell.Warp` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:GainControl.AttachedTo Targeted.Aura` |
 | 1 | 0 | 11. Unclassified | `Equipment` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Attach.AttachedTo Targeted.Aura` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:AttachedTo Targeted.Aura` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:GainControl.AttachedTo Targeted.Aura` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Attach.AttachedTo Targeted.Aura` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Bushido:X` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Self+gotBlockedThisTurn` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Rampage:3` |
@@ -2629,7 +2606,7 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 10. Other Per-API Parameters | `param:Repeat.RepeatOptionalDecider` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:DraftNotesHighest` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `repeat:StoreSVar.ConditionCheckSVar.expr` |
-| 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `choose:name-excludechosen` |
+| 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `choose:name-excludechosen` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.ETBYourCtrl` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:AttachedTo Card.IsRemembered` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:CopySpellAbility.ActivationZone` |
@@ -2650,40 +2627,41 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.GideonSac` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:TurnFaceUp.DBAttach` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChooseCard.ControlledByPlayer` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:CantFizzle` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `shape:exchangeTargetCount` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:CantFizzle` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:!equalPT` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Counter.ValidStack Spell.OppCtrl` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Counter.RememberCounteredSA` |
 | 1 | 0 | 11. Unclassified | `Activated.OppCtrl` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Counter.ValidStack Spell.OppCtrl` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Valid Incubator.token+YouCtrl` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.Exile` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:LosesGame.SourceController` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChoosePlayer.RememberChosen` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:PutCounter.ChosenPlayer` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:ChoosePlayer.Player.!IsRemembered` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChoosePlayer.RememberChosen` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:OwnedBy Player.Active` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Sacrifice.FlippedTails` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:FlipCoin.RememberResult` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Sacrifice.FlippedTails` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.RollDamage` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidBlocker.Card.EffectSource` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `param:ChooseNumber.ChooseNumberSubAbility` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.Lowest` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `param:ChooseNumber.ChooseNumberSubAbility` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:blockingSelf` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Tap.TargetsAtRandom` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Tap.AnnounceTitle` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Tap.XColor` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Tap.Announce` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Tap.XColor` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Tap.AnnounceTitle` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:effect-condition` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.Self & Targeted` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `choosecard:definedcards.TriggeredBlockers` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `choosecard:definedcards.TriggeredAttackers` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:CopySpellAbility.CantCopy` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:MostProminentColor black` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Attach.Choices` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:Attach.RememberAttached` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Attach.Choices` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:setATQ` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Effect.Unique` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:DamageDone.Static` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Effect.Unique` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:LoseLife.Opponent.HasCardsInCommand_Effect.namedDamaged by Gollum; Obsessed Stalker_GE1` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.cmcChosenEvenOdd` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `branch:after-rearrangetopoflibrary` |
@@ -2691,14 +2669,14 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `token-owner:Player.controlsCreature_EQX` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:ChooseColor.Forecast` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `cda:param.IsPresent` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChooseNumber.Max.expr` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:LoseLife.LifeAmount.after-effect` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChooseNumber.Max.expr` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Self+madness` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Warp:0` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:AddPhase.ConditionPhases` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:ChangeZone.DestAltSVarCompare` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:DigMultiple.ImprintRest` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:DigMultiple.ChangeLater` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:ChangeZone.DestAltSVarCompare` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.ImprintCards.Valid Creature.Horror+YouCtrl` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `choosecard:controlledby` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ChangeZone.BottomOfLibrary` |
@@ -2712,8 +2690,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:CopyPermanent.CounterPutCards` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantAttach:param:ValidCardToTarget` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantGainControl` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:Play.Controller` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:DigUntil.RememberRevealed` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:Play.Controller` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:Play.Defined` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:DigUntil.Defined` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:Fight.ConditionCheckSVar` |
@@ -2725,8 +2703,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:cmcM20` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantBeCast:zone:Graveyard` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:AttachedTo Card.Self` |
-| 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection:Card.cmcNEChosenNumber` |
 | 1 | 0 | 11. Unclassified | `Emblem:each mana value other than ChosenNumber` |
+| 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection:Card.cmcNEChosenNumber` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:MostProminentColor red` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `count:Spawner>TriggeredCard` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `duration:UntilTheEndOfYourNextUpkeep` |
@@ -2734,22 +2712,21 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:ChooseColor.TriggeredPlayer` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:ProduceMana.ProduceChosen` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:mode:RoomEntered` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Debuff.AllSuffixKeywords` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Debuff.Keywords` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Debuff.AllSuffixKeywords` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `granted:expr:DealDamage.NumDmg` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Fight.Remembered-without-producer` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.LifeTotal` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:nonArchon` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Destroy.HarmoniousEgress` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Play.Targeted` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `grants:staticAbilities.ReduceCost` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Zone` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:ProduceMana.HarvestProduce` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `count:TriggeredCard$AttachedTo Aura` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PresentCompare` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `branch:after-choosetype` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:SetState.ValidNewFace` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:SetState.RevealFirst` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:SetState.ValidNewFace` |
 | 1 | 1 | 11. Unclassified | `trigger-cost:Mana<1\NumTimes>` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.HazduhrDmg` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `mana-cost:tapXType<X/Card.token/token>` |
@@ -2760,8 +2737,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:blockedByThisTurn` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Draw.TapCreaturesForMana` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.RemoveCounter` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `static:grant:granted:trigger-valid:Player.OriginalHostRemembered` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.Caster & Valid Permanent.OppCtrl` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `static:grant:granted:trigger-valid:Player.OriginalHostRemembered` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:HasDevoured` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `valid:Artifact.ControlledBy TriggeredTarget` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `condition:after-repeat` |
@@ -2771,23 +2748,23 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:validSpell:Spell.Blitz` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:GainControl<1/Land.YouDontCtrl/land you don't control>` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:DamageDoneOnce.FirstTime` |
-| 1 | 0 | 11. Unclassified | `trigger-cost:ExileFromHand<1/All>` |
 | 1 | 0 | 11. Unclassified | `zone-keyword:Emerge` |
+| 1 | 0 | 11. Unclassified | `trigger-cost:ExileFromHand<1/All>` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Bookkeeping.ShowCurrentCard` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Effect.Stackable.False.remembers` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Player.wasDealtDamageThisTurnBySource GE10` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Unearth:CardManaCost` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:RaiseCost:amount:X` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Counter.DestinationChoice` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Discard.Remembered` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:Cleanup.ForgetDefined` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `repeat:Cleanup.ConditionPresent` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Discard.Remembered` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:!sharesLandTypeWith Valid Land.YouCtrl` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:CopyPermanent.TokenRemembered` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `granted:param:SacrificeAll.Controller` |
+| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.SacrificeAll` |
 | 1 | 0 | 11. Unclassified | `granted:defined:Draw.OriginalHostController` |
 | 1 | 0 | 11. Unclassified | `granted:defined:SacrificeAll.OriginalHost` |
-| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.SacrificeAll` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `granted:param:SacrificeAll.Controller` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:attacking Player` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:MakeCard.AdditionalActivationZone` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DealDamage` |
@@ -2799,8 +2776,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:IsGoaded` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:SpellCast.ConditionCheckSVar` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:DelayedTrigger.ConditionCheckSVar` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:toughnessGTZ` |
 | 1 | 0 | 11. Unclassified | `Creature.Other+YouCtrl+toughnessGTZ` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:toughnessGTZ` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Draw.RepTreasure` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `targettype:Sorcery.singleTarget` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `targettype:Instant.singleTarget` |
@@ -2808,8 +2785,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 11. Unclassified | `granted:count:YourExtraTurns` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:valid:!OwnedBy ActivePlayer` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:DealDamage.TriggeredBlockers` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `unless:cost:DefinedSACost_TriggeredSpellAbility` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `unless:payer:NonTriggeredCardController` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `unless:cost:DefinedSACost_TriggeredSpellAbility` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:RollPlanarDice.PlusRoll` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:Draw.Condition` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.ReplaceIlluMask` |
@@ -2821,13 +2798,13 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ImmediateTrigger.RememberDiscarded` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:CantTransform` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.ChangeZone` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:DamageDone.TargetRelativeToCause` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:DamageDone.ValidCause` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:DamageDone.TargetRelativeToCause` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:SingleMaxDamageThisTurn` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatPlayers:Player.Allies` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:CopyPermanent.TriggeredSourceLKICopy` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Counter.TriggeredSpellAbility` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:RemoveFromCombat.TriggeredBlockerLKICopy` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Counter.TriggeredSpellAbility` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Tap.TriggeredBlockerLKICopy` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RemoveFromCombat.UnblockCreaturesBlockedOnlyBy` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Pump.Self & ValidLibrary Creature.YouOwn+TopLibrary_Creature.withoutFlying` |
@@ -2839,21 +2816,21 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:DigUntil.RememberFound` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Shuffle.ParentTargetedController` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Storm` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `param:Effect.AddSVar` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Effect.CounterType` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `param:Effect.CounterNum` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `param:Effect.AddSVar` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Mobilize:X` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:B PayLife<1>` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Sacrifice..Chosen` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatPlayers:.Chosen` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Sacrifice..Chosen` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:AlternativeCost:count:NumDamageThisTurn` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Destroy.Spawner>TriggeredBlockerLKICopy` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.Spawner>TriggeredAttacker` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Destroy.Spawner>TriggeredAttackerLKICopy` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.Spawner>TriggeredBlocker` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.Spawner>TriggeredAttacker` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Destroy.Spawner>TriggeredBlockerLKICopy` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:validSpell:Static.Unlock` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `granted:param:GenericChoice.TargetMin` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.Station` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `granted:param:GenericChoice.TargetMin` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `granted:param:GenericChoice.TargetMax` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Draw..Chosen` |
 | 1 | 1 | 11. Unclassified | `trigger-cost:Mana<1 W\NumTimes>` |
@@ -2886,8 +2863,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Saddle:2` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:PutCounter.Targeted-without-target` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:mode.CantBecomeMonarch` |
-| 1 | 0 | 11. Unclassified | `Mutant.YouCtrl+powerNOTbasePower` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Zombie.YouCtrl+powerNOTbasePower` |
+| 1 | 0 | 11. Unclassified | `Mutant.YouCtrl+powerNOTbasePower` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.JayaMoveExile` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.ExtraCounter` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:sharesNameWith MovedToGrave` |
@@ -2911,8 +2888,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.EnterWithP1P1` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:Reveal.RememberRevealed` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:LoseLife.ReduceAmount` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.TriggeredAttackingPlayer & You` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Draw.TriggeredAttackingPlayer & You` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.TriggeredAttackingPlayer & You` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.ValidCards` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `condition:after-makecard` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.ConditionZone` |
@@ -2926,8 +2903,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.YouCtrl+EquippedByValid Equipment.Legendary` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:CastSA` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:XMin` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.SharedKeywordsZone` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.SharedRestrictions` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.SharedKeywordsZone` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.SharedKeywords` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.YouCtrl+turnedFaceUpThisTurn` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:CreateToken` |
@@ -2941,8 +2918,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.RepeatPlayers:ImprintedOwner` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Equip:1` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Scry.ScryP1` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:AlternativeCost:validSA:Spell.Samurai` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:AlternativeCost:param:XAlternative` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:AlternativeCost:validSA:Spell.Samurai` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ValidGraveyard Card.Legendary+YouOwn` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.ChoosePlayer` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CastWithFlash:selector:powerOdd` |
@@ -2966,17 +2943,16 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 10. Other Per-API Parameters | `param:CalcKeywordN` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.CalcKeywordN` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Soulshift:N` |
-| 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZone.NotThisAbility` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:DealDamage.CheckSVar` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:amount:SacrificedPermanentsTypes` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `param:Manifest.DefinedPlayer` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `targets:Manifest` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `param:Manifest.DefinedPlayer` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:FlipCoinDoubler` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:PutCounter.AttachedBy Returned` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger:Devoured` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Pump.TriggeredObjectLKICopy` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Goad.TriggeredObjectLKICopy` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Tap.TriggeredObjectLKICopy` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Goad.TriggeredObjectLKICopy` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Pump.TriggeredObjectLKICopy` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:PayLifeInsteadOf:B` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `unless:payer:Player.targetedBy` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:Draw<4/Player.targetedBy>` |
@@ -2992,8 +2968,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 10. Other Per-API Parameters | `param:PutCounter.DividedUpTo` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:AddOrRemoveCounter.DefinedPlayer` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `condition:after-addorremovecounter` |
-| 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection:Card.cmcChosenEvenOdd` |
 | 1 | 0 | 11. Unclassified | `Emblem.cmcChosenEvenOdd:each mana value of chosenEvenOdd.` |
+| 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection:Card.cmcChosenEvenOdd` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:DealDamage.NoRedirection` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:Clone.Remembered.Creature` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZoneAll.Destination.Command` |
@@ -3002,8 +2978,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 10. Other Per-API Parameters | `param:Destroy.Radiance` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:MayLookAt:maylookat:zone.Library` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Self+sneaked` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:IgnoreEffectCost` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.IgnoreEffectCost` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:IgnoreEffectCost` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.Tap` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Connive.Convoked` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:ImmediateTrigger.XAnnounceTitle` |
@@ -3022,15 +2998,15 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:doesNotShareNameWith Aura.YouCtrl` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Effect.ConditionZone` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.TriggeredBlockerLKICopy` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:DealDamage.Max` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:DealDamage.AnnounceType` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:DealDamage.Min` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:DealDamage.AnnounceType` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:DealDamage.Max` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:Library` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:RollDice.ActivationZone` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:powerEQX` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.ETBAddExtraCounter` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:ChoosePlayer.ConditionNotPresent` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.TargetedOwner & ChosenPlayer` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:ChoosePlayer.ConditionNotPresent` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Untap.TriggeredSpellAbilityTargets` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidSource.Ability.YouCtrl` |
 | 1 | 0 | 11. Unclassified | `Sorcery.cmcLEX` |
@@ -3043,18 +3019,17 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:ChoosePlayer.Player.withLowestLife` |
 | 1 | 0 | 11. Unclassified | `Dragon` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.TriggeredCard` |
-| 1 | 0 | 11. Unclassified | `Sorcery.Adventure` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Instant.Adventure` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:WinsGame.ConditionCheckSVar` |
+| 1 | 0 | 11. Unclassified | `Sorcery.Adventure` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RollDice.MaxRollsResults` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:OwnedBy Opponent` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:WinsGame.ConditionCheckSVar` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `cost:unknown` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Transform.Copy` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:PlayerCountDefinedRegistered` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:amount:XGrave` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:CantTarget:selector:!blockedThisTurn` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:MustBlock.SVarCompare` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:MustBlock.CheckSVar` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:MustBlock.SVarCompare` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:mode.Panharmonicon` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `repeat:Mill.NumCards.after-effect` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:ChoosePlayer.Player.Opponent+!EnchantedBy` |
@@ -3064,9 +3039,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:hasAbility Activated.hasTapCost` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `count:TriggeredCard$Converge` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger:ExcessDamageAll` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZone.PresentCompare` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:ChangesZone.IsPresent` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:ChangesZone.PresentZone` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZone.PresentCompare` |
 | 1 | 1 | 11. Unclassified | `trigger-cost:SubCounter<X/REPR>` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:SacrificeAll.Remembered-without-producer` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.IsUnearthed` |
@@ -3075,9 +3050,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:CantBeCast:selector:SharesColorWith LastCastThisTurn` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:ProduceMana.ProduceTwice` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:canProduceSameManaTypeWith` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZone.BoonAmount` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZone.ValidCards` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:(none)` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZone.ValidCards` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:ChangesZone.BoonAmount` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantDraw:zone:Command` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `choose:type-Nonbasic Land` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:TargetOnly.Announce` |
@@ -3085,10 +3060,10 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.AnnounceTitle` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.AnnounceTitle` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.Announce` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Phases.AnnounceTitle` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Phases.Announce` |
-| 1 | 0 | 11. Unclassified | `granted:param:RemoveCounter.Choices` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Phases.AnnounceTitle` |
 | 1 | 0 | 11. Unclassified | `granted:param:RemoveCounter.ChoiceZone` |
+| 1 | 0 | 11. Unclassified | `granted:param:RemoveCounter.Choices` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.Targeted & TargetedController` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:mode.AlternativeCost` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `param:Effect.Amount` |
@@ -3099,26 +3074,25 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Connive.TriggeredSourceLKICopy` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Connive.ConniveNum` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:ImprintCards` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:SetLife.TriggeredDefender` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `duration:UntilHostLeavesPlayOrEndOfCombat` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:AttackerUnblocked.ValidDefender` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:SetLife.TriggeredDefender` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:DealDamage.DividerOnResolution` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Servo` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Thopter` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Servo` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:grant:granted:zone:ChangeZone.Origin.Command` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:DamageDealtOnce.AtLeastOneInstance` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Pump.ConditionPlayerDefined` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Pump.ConditionPlayerContains` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.ImprintCards.Remembered` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.ExiledCards.Other` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.ImprintCards.Remembered` |
 | 1 | 0 | 11. Unclassified | `Spell.Sorcery` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:validSpell:Spell.Instant` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:AddCounter.OnlyOnePoison` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:validSpell:Spell.Buyback` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:OwnedBy Spawner>TriggeredDefendingPlayer` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:CollectEvidence<9>` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.ConditionPlayerContains` |
+| 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:CollectEvidence<9>` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.ConditionPlayerDefined` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.ConditionPlayerContains` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChooseNumber.RememberHighest` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Creature+!sharesCreatureTypeWith ValidLibrary Creature.YouOwn` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:hasKeywordLandwalk:Island` |
@@ -3127,41 +3101,40 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 10. Other Per-API Parameters | `param:RemoveCounter.Activator` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:Branch.PlayerTurn` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:!hasManaAbility` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:OwnedBy ThisTargetedPlayer` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:ControlledBy ThisTargetedPlayer` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Effect.sVars` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.DBChangeZone` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:inRealZone Graveyard` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:Counter.RememberSplicedOntoCounteredSpell` |
-| 1 | 0 | 05. Expressions, Counts & Amounts | `count:ValidStack` |
+| 1 | 0 | 05. Expressions, Counts & Amounts | `expr:PeekAndReveal.PeekAmount` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `valid:sharesNameWith ValidExile Card.ExiledWithSource` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Draw.You.!CardsInHandAtBeginningOfTurn` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:DealDamage.You.CardsInHandAtBeginningOfTurn` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Draw.You.!CardsInHandAtBeginningOfTurn` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `repeat:Discard.RememberDiscarded` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZoneAll.Random` |
 | 1 | 0 | 11. Unclassified | `granted:param:CopyPermanent.RemoveKeywords` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `granted:param:CopyPermanent.AtEOT` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:MilledAll.ActivationLimit` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:powerLTCount$CardPower` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:ChooseCard.TriggeredAttackingPlayer` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:AttackersDeclared.PresentCompare` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:mode.BlockRestrict` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:ChooseCard.TriggeredAttackingPlayer` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `static:AttackRestrict:param:IsPresent` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:mode.BlockRestrict` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:DigUntil.CardOwner` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `expr:CopyPermanent.NumCopies` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:CopyPermanent.TokenBlocking` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidSource.Ability.Backup` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:DealDamage.ChoosingPlayer` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Ward:Sac<1/Permanent>` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:Always.CheckDefinedPlayer` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Player.counters_EQ0_Contract` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:Always.CheckDefinedPlayer` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger:Championed` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.EffDBChangeZone` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:ChangeZone.AdditionalActivationZone` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:ExchangeLife.RememberOwnLoss` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAllCreatureTypes` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Instant.cmcGTX` |
 | 1 | 0 | 11. Unclassified | `Sorcery.cmcGTX` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Instant.cmcGTX` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatPlayers:You` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `condition:after-exchangecontrol` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:Stack` |
@@ -3170,29 +3143,29 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:valid:nonLemur` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:Token.ActivationPhases` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger:Stationed` |
-| 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Toxic:9` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Sphere` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Locus` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Sphere` |
+| 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Toxic:9` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Valid Creature.Human` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `static:ReduceCost:cond:condition:Night` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `static:ReduceCost:cond:param:Condition` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `static:ReduceCost:cond:condition:Night` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.WithTotalPower` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Discarded` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:XMax` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:inRealZoneBattlefield` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:Draw.OrOtherConditionSVarCompare` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:Scry.OrOtherConditionSVarCompare` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:ChoosePlayer.OrOtherConditionSVarCompare` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:Scry.OrOtherConditionSVarCompare` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.DBChooseBasic` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:1 PayLife<1>` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:GainControl.AttachedTo Targeted.Equipment` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:AttachedTo Targeted.Equipment` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:GainControl.AttachedTo Targeted.Equipment` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:hasKeywordCARDNAME count as Muscle Burst.` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:destroy this creature unless you pay {1} for each music counter on it` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:withoutAt the beginning of your upkeep` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:FlipCoin.ForEachPlayer` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:RemoveCounter.with-ValidTgts` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:RemoveCounter.Targeted-without-target` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:RemoveCounter.with-ValidTgts` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.DBPutCounter` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.ShareLandType` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Landwalk:Island` |
@@ -3202,8 +3175,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 10. Other Per-API Parameters | `param:ChooseCard.ConditionManaNotSpent` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:attacking TriggeredDefender` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.nonCreature+ManaCostPartialBlue` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellCast.Stackable` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:DelayedTrigger.Stackable` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellCast.Stackable` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:Draw.PlayerTurn` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:BeginPhase` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:Any.wasDealtDamageThisTurn` |
@@ -3217,30 +3190,30 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 10. Other Per-API Parameters | `param:OpponentTurn` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:ChooseCard.TriggeredTarget` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger:FightOnce` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.TriggeredAttackerOwner` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:ImmediateTrigger.RememberObjects` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ImmediateTrigger.Execute.expr` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.TriggeredAttackerOwner` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChooseCard.ChoiceTitleAppend` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ImmediateTrigger.Execute.expr` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `duration:UntilNextEndStep` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `branch:after-peekandreveal` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:$DifferentColorPair` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.ForEachColorPair` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:ManaSpent EQ0` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:NotedNameNobleBanneret` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `selector:NotedNameNobleBanneret` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:NotedNameNobleBanneret` |
 | 1 | 0 | 11. Unclassified | `granted:param:PutCounterAll.Placer` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `granted:repeat:ChooseCard.Defined` |
 | 1 | 0 | 11. Unclassified | `granted:defined:Pump.You` |
-| 1 | 0 | 11. Unclassified | `granted:param:Pump.DefinedKW` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `granted:repeat:ChooseCard.Defined` |
 | 1 | 0 | 11. Unclassified | `granted:pump-param:KW.Protection:Player.PlayerUID_ChosenPlayerUID:ChosenPlayerName` |
+| 1 | 0 | 11. Unclassified | `granted:param:Pump.DefinedKW` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Poison.TriggeredAttackingPlayer` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:TargetOnly.staticAbilities` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.ForgetOnCast.IsRemembered` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:amount:CostReduction` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Effect.TargetingPlayer` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:DisableTriggers` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:mode:(none)` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:param:ValidTrigger` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:mode:(none)` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:Poison.TriggeredBlockerController` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Investigate.Player.withMostTypeCreature` |
 | 1 | 1 | 11. Unclassified | `trigger-cost:X X` |
@@ -3253,58 +3226,56 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `param:EndTurn.Defined` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Draw.TargetedOwner` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:ControlledBy Player.EnchantedController` |
-| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `duration:UntilYourNextTurn` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `duration:CopyPermanent` |
+| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `duration:UntilYourNextTurn` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.NonTriggeredCardOwner` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.PlayRaiseCost` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `count:TriggerRemembered$CardManaCostLKI` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.PlayRaiseCost` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `trigger-cost:Sac<1/Card.TriggeredSource>` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `expr:DigMultiple.DigNum` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `expr:Manifest.Amount` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.cmcEQCount$ChosenNumber` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `api:ManaReflected` |
-| 1 | 1 | 05. Expressions, Counts & Amounts | `count:ManaPool:green` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:AlternativeCost:count:YouCastThisGame` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:mayplay:top-library-mixed` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection from red` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `param:Protection.Duration` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Mana.Each` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `mana-produced:Combo AnyDifferent` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Mana.Each` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.XMax` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Moved.RepExile` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.ControlOpponentsSearchingLibrary` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `param:DelayedTrigger.ValidSource` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Moved.RepExile` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:DelayedTrigger.CombatDamage` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `delayed:mode.DamageDone` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `param:DelayedTrigger.ValidSource` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:DelayedTrigger.ValidTarget` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:Dig.CheckSVar` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `delayed:mode.DamageDone` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:Dig.SVarCompare` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:Dig.CheckSVar` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.RandomNumTargets` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.TargetsAtRandom` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Dig.RandomChange` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `choosecard:definedcards.ExiledWith` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Mana.Amount.expr` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatPlayers:NonOpponent` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Mana.Amount.expr` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Draw.AddCounters` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:IsTargeting Valid Permanent.YouCtrl~Other` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.ChosenCardController` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Play.TriggeredCard` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Phases.Tapped` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:DealDamage.Player.!MaxSpeed` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Draw.Reanimate` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:Y:valid:EnchantedPlayerCtrl` |
 | 1 | 1 | 11. Unclassified | `trigger-cost:RemoveAnyCounter<3/QUEST/Permanent/permanents>` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:PutCounter.CounterNum.expr` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantBeActivated:param:Activator` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantBeActivated:valid_sa:Activated.!ManaAbility+!Loyalty` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:PeekAndReveal.PeekAmount.expr` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantBeActivated:param:Activator` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:PeekAndReveal.Defined` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:PeekAndReveal.PeekAmount.expr` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Player.attackedYouTheirLastTurn` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.You & Targeted` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Attached.ChooseCard` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `clonetarget:Equipped` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `produced:Combo NotedColors` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `condition:Add one mana of any color chosen as you drafted cards named CARDNAME.` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `produced:Combo NotedColors` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:NotedTypes` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:Panharmonicon:param:ValidTurned` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DBPutCounter` |
@@ -3329,8 +3300,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:AddTurn.Promised` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:MakeCard.none` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:MakeCard.AttachedTo` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Sacrifice.Mandatory` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Artifact & Creature.nonArtifact` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Sacrifice.Mandatory` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Effect.Activator` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `count:PlayerCountDefinedTriggeredCardOwner` |
 | 1 | 0 | 11. Unclassified | `zone-keyword:Deathtouch` |
@@ -3349,10 +3320,10 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:Discard.NonRememberedController` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Surveil.PresentCompare` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:Scry.IsPresent` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Scry.PresentDefined` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Surveil.PresentDefined` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:Surveil.IsPresent` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Scry.PresentCompare` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Surveil.PresentDefined` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Scry.PresentDefined` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:Play.Remembered.!ChosenCard` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `param:FlipCoin.ValidTgts` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection:Card.ColorsYouCtrl:colorsYouCtrl:Card.CardUID_HostCardUID` |
@@ -3378,17 +3349,17 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 10. Other Per-API Parameters | `param:Destroy.AnnounceTitle` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Destroy.Announce` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `condition:after-peekandreveal` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Destroy.ThisTargetedCard-without-target` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Destroy.with-ValidTgts` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Destroy.ThisTargetedCard-without-target` |
 | 1 | 0 | 11. Unclassified | `zone-keyword:Storm` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.BarricadePumped` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.Forecast` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZoneAll.AbilityCount` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:ExchangeLife.RememberDifference` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:BecomesTargetOnce.ActivationLimit` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:SacrificeAll.ValidCards` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:PutCounter.Choices` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:PutCounter.RememberCards` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:SacrificeAll.ValidCards` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.Execute.PutCounter` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.DBCopy` |
 | 1 | 1 | 11. Unclassified | `choosesource:choices` |
@@ -3399,8 +3370,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.TriggeredCauseController` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Discard.Targeted` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Equip:0` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:DiscardedAll.ValidCause` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:ChangeZone.TriggeredCards` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:DiscardedAll.ValidCause` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:leastToughness` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Draw.Counter` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Destroy.RemoveDamage` |
@@ -3422,18 +3393,18 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Self+spectacle` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.CostsPhyrexianMana` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.YouCtrl+hasManaAbility` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:TwoPiles.LeftRightPile` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.RepeatPlayers:TriggeredAttackedTarget` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW."Right" pile` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:TwoPiles.LeftRightPile` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW."Left" pile` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.RepeatPlayers:TriggeredAttackedTarget` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ValidCommand Effect.namedRaging River Left` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ValidCommand Effect.namedRaging River Right` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:RevealHand.PlayerTurn` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Tap.ChoiceAmount` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChooseCard.Amount.expr` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Tap.CardChoices` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Tap.Tapper` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:Tap.RememberTapped` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Tap.Tapper` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChooseCard.Amount.expr` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Tap.ChoiceAmount` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Tap.CardChoices` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:CastSa Spell.ManaFromTreasure` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:nonImp` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Untap.Radiance` |
@@ -3458,17 +3429,17 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Attacks.PresentCompare` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:Attacks.PresentZone` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:Poison.TriggeredSourceController` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:KeywordDefined` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection from EachCMCAmongDefined` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.KeywordDefined` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:KeywordDefined` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:SetLife.RememberedOwner` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.DefinedCards:RememberedCard` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Draw.DrawFour` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `targettype:Spell.singleTarget+IsTargeting You` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.Targeted & TargetedOwner` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `static:CantBeCast:selector:sharesNameWith RememberedLKI` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-mana:param:CheckDefinedPlayer` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:TapsForMana.CheckDefinedPlayer` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-mana:param:CheckDefinedPlayer` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:NotedColor` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `valid:sharesOwnerWith TriggeredCard` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Creature.TargetedPlayerCtrl` |
@@ -3478,8 +3449,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:AttachedTo Creature.attacking` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.numTypesGE2` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.Land.numTypesGE2+YouCtrl` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:Phase.TgtZone` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:DelayedTrigger.TgtZone` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:Phase.TgtZone` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:tapXType<1/Creature>` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:UntapAll.OpponentTurn` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:RolledDie.Number` |
@@ -3527,14 +3498,14 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:AlternativeCost:validCard:Card.Rune` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Moved.RuneswordExile` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:!dealtCombatDamagetoAny` |
-| 1 | 0 | 05. Expressions, Counts & Amounts | `expr:LoseLife.LifeAmount` |
-| 1 | 0 | 05. Expressions, Counts & Amounts | `expr:Discard.NumCards` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `expr:Sacrifice.Amount` |
+| 1 | 0 | 05. Expressions, Counts & Amounts | `expr:Discard.NumCards` |
+| 1 | 0 | 05. Expressions, Counts & Amounts | `expr:LoseLife.LifeAmount` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:AssignCombatDamageAsUnblocked` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:LoseLife.AnnounceType` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:LoseLife.Max` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:LoseLife.Min` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:LoseLife.AnnounceType` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `static:MayPlay:mayplay:param.ActivationZone` |
+| 1 | 1 | 01. Condition & Activation Timing Gates | `static:MayPlay:mayplay:param.ActivationZone` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `choosecard:definedcards.Remembered` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:ImmediateTrigger.PresentZone` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Poison.Remembered` |
@@ -3549,17 +3520,17 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 05. Expressions, Counts & Amounts | `svar-missing:Count$YourSpeed` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Attached.ChooseColor` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:CantBeCast:selector:cmcEQChosen` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:CastSa Spell.Mayhem` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:!CastSa Spell.Mayhem` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:CastSa Spell.Mayhem` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellCast.GameActivationLimit` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:Activator` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Effect.ConditionPlayerDefined` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Effect.ConditionPlayerContains` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Effect.ConditionPlayerDefined` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.Revolt` |
 | 1 | 1 | 11. Unclassified | `trigger-cost:Behold<1/Dragon>` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:ConditionChosenColor` |
-| 1 | 0 | 11. Unclassified | `Creature.YouCtrl+!token+CastSa Spell.ManaSpent EQ0` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCards.Creature.YouCtrl+!token+!wasCast` |
+| 1 | 0 | 11. Unclassified | `Creature.YouCtrl+!token+CastSa Spell.ManaSpent EQ0` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:CopyPermanent.AtEOTCondition` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:Charm.PlayerTurn` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.SavingGraceDmg` |
@@ -3567,10 +3538,10 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `trigger-cost:Sac<1/Permanent.Other+NotDefinedTriggeredAttacker/permanent other than the triggered attacker or CARDNAME>` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:CopyPermanent.RememberedLKI` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Fight.TargetsAtRandom` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:totalPT_GE5` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:totalPT_LE8` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:totalPT_LE4` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:totalPT_GE9` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:totalPT_LE4` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:totalPT_GE5` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidTarget.Dragon+YouCtrl` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.AddExtraCounter` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Debuff.Landwalk:Forest` |
@@ -3590,6 +3561,7 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:SecondSpellCastThisTurn` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Effect.TargetsWithSameCreatureType` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:AddTurn.PlayerTurn` |
+| 1 | 1 | 05. Expressions, Counts & Amounts | `expr:Dig.ChangeNum` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:AttackerBlocked.ValidBlockerAmount` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.Creature.attacking Opponent` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.SekkiCounters` |
@@ -3599,8 +3571,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.DelayTriggerRememberedLKI` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RemoveCounter.CounterNumShared` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Bushido:1` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.EffectZone` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.FirstUpkeepThisGame` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.EffectZone` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:TriggerObjectsCurrentCastSpells` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:AttackerUnblocked.TriggerZones` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:mayplay:zone.Hand` |
@@ -3608,8 +3580,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:Attacks.DefendingPlayerPoisoned` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.Execute.DelayedTrigger` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `api:ExchangePower` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Shuffle.RememberedOwner` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZone.Origin.Stack` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Shuffle.RememberedOwner` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Goad.NoLonger` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `trigger-param:DamageDone.CheckDefinedPlayer` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `condition:after-effect` |
@@ -3617,9 +3589,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 10. Other Per-API Parameters | `param:Clone.ConditionZone` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:CastSa Spell.ManaFromArtifact` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger:PayEcho` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.PrecostDesc` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:RepeatEach.CheckSVar` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:RepeatEach.SVarCompare` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:RepeatEach.CheckSVar` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.PrecostDesc` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:LandPlayed.ValidActivatingPlayer` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Draw.XMax` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Draw.DBChooseOpp` |
@@ -3630,8 +3602,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:ControllerControlsLand_LE3` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.TargetedPlayer & ThisTargetedCard` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:PutCounter.Targeted.Creature` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:IsTargeting Player` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:IsTargeting Valid Permanent` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:IsTargeting Player` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.TrigSac` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.RepeatPlayers:OppNonTriggeredDefender` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `expr:Untap.Amount` |
@@ -3642,17 +3614,17 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:exploited` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:CastWithFlash:valid_sa:Spell.XCostLE3` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.Targeted & TriggeredTarget` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `targettype:SpellAbility.numTargets EQ1+IsTargeting Self` |
+| 1 | 1 | 04. Subjects, Selectors & Targets | `targettype:SpellAbility.numTargets EQ1+IsTargeting Self` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:MakeCard.DefinedName` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.Untap` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Discard.StackDescription` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:TapsForMana.TriggerZones` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-mana:param:TriggerZones` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:TapsForMana.TriggerZones` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:blockingCreatureYouCtrl` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Valid Creature.YouCtrl+Other` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:$GreatestCardPower` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:SetState.NewState` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `mode:missing` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:SetState.NewState` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidSource.Ability.Land+namedLabyrinth of Skophos+YouCtrl` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `repeat:LoseLife.LifeAmount` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.RepeatPlayers:OppNonRememberedController` |
@@ -3673,13 +3645,13 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Play.ExiledWithSource` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:NotedNameSmugglerCaptain` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:DamageAll.Opponent.IsRemembered` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-mana:param:RestrictValid` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-mana:param:OptionalDecider` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:TapsForMana.OptionalDecider` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-mana:param:RestrictValid` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.APlayerHasMostCardsInHand` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `newController:Player.withMostCardsInHand` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Regenerate.RememberObjects` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Phase.APlayerHasMostCardsInHand` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `targets:Regenerate.defined` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Regenerate.RememberObjects` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `prompt:after-seek` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DamageGuerrillasCreature` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.OptionalNoDestination` |
@@ -3687,9 +3659,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Discard.Player.IsRemembered` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.ValidExile Card.ExiledWithSource` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Moved.ReplaceHand` |
-| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AffectedDefined` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:SharedRestrictions` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddKeyword` |
+| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AffectedDefined` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:LoseLife.AttackingPlayer` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `count:xColorPaid` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:DamageAll.XMax` |
@@ -3701,8 +3673,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:Recruit.ConditionCheckSVar` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:PutCounter.Valid Creature.YouCtrl+powerGTbasePower` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:LoseLife.Player.Chosen` |
-| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:DamageDoneOnce.ActiveZones` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Player.Chosen` |
+| 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:DamageDoneOnce.ActiveZones` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Firebending:5` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `api:ChooseSector` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:ChosenSector` |
@@ -3714,14 +3686,13 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Casualty:2` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Play.ValidExile Card.IsImprinted+!sharesNameWith TriggeredCard` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Play.ValidExile Card.IsImprinted` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Attach.ChoiceZone` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Play.Enchanted` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:Attach.ConditionCheckSVar` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Attach.ChoiceZone` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:Counter.Destination.BottomOfLibrary` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:ExileFromGrave<4/Card.namedSphinx's Approach> ExileFromStack<1/Card.Self>` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:GainLife.ConditionPhases` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Shuffle.TriggeredTarget` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:NameCard.TriggeredTarget` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Shuffle.TriggeredTarget` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Self+wasCast+webSlinged` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `count:TriggeredAttacker$CardCounters` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Counter` |
@@ -3734,8 +3705,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `choosecard:definedcards.TriggeredCards.Artifact` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `repeat:DealDamage.ConditionCheckSVar.expr` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:DealDamage.TriggeredCardOwner` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Vote.TargetType` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:Vote.ValidTgts` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Vote.TargetType` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:Vote.TgtZone` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounter.AnnounceType` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.Token` |
@@ -3743,10 +3714,10 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:$LeastCardPower` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddNames` |
 | 1 | 0 | 11. Unclassified | `Creature.toughnessEQChosen` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:powerEQChosen` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.powerEQChosen` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:toughnessEQChosen` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:TriggeredAttackers` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:toughnessEQChosen` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:powerEQChosen` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `reflect-valid:Defined.Sacrificed` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:mayplay:effect-zone.Exile` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:mayplay:zone.Exile` |
@@ -3759,23 +3730,23 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 01. Condition & Activation Timing Gates | `trigger-param:Drawn.CheckDefinedPlayer` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Moved.LandTapped` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:Surveil.RememberKept` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DestroyAll.Hidden` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:ControlledBy Player.wasDealtCombatDamageThisTurnBySource` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DestroyAll.Hidden` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:CopySpellAbility.CheckSVar` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:CopySpellAbility.SVarCompare` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `repeat:DealDamage.ShowCurrentCard` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `choosecard:zone.Command` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `selector:blockingValid Orc` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `selector:blockingValid Creature.EquippedBy` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `selector:blockingValid Goblin` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `selector:blockingValid Orc` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:TapPowerValue:ValidCard$ Creature.YouCtrl` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCards.Card.!token+!copiedSpell` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:CopyPermanent.AttachAfter` |
 | 1 | 0 | 11. Unclassified | `Land` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:OnlyUntapChosen:Artifact` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `granted:condition:after-makecard` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `granted:param:MakeCard.Tapped` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `granted:defined:ChangeCombatants.Remembered` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `granted:param:MakeCard.Tapped` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:Discarded$CardMulticolor` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `param:Destroy.TargetsWithDefinedController` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:check:missing` |
@@ -3789,27 +3760,27 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DamageEffectYou` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:HasPropertycontrols` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:MostProminentColor green` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:TapPowerValue:Value$ X` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:TapPowerValue:ValidSA$ Activated.Station+Spacecraft` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZoneAll.Origin.Stack` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:TapPowerValue:Value$ X` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Counter.ValidStack Activated` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZoneAll.Origin.Stack` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-zone:TriggerZones.Hand` |
-| 1 | 0 | 11. Unclassified | `granted:param:ChangeZone.Attacking` |
 | 1 | 0 | 11. Unclassified | `granted:zone:ChangeZone.Origin.Hand` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:Play.ShowCards` |
+| 1 | 0 | 11. Unclassified | `granted:param:ChangeZone.Attacking` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `produced:Special EachColorAmong_ExiledWith` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `count:ExiledWith$Colors` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:mode.CantPutCounter` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:Adamant_7` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:SetState.Mandatory` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:ChooseColor.CheckSVar` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:ChooseColor.SVarCompare` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:ChooseColor.CheckSVar` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Attach.TriggeredBlockerLKICopy` |
-| 1 | 0 | 05. Expressions, Counts & Amounts | `count:MaxSpeed` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:withStart your engines` |
+| 1 | 0 | 05. Expressions, Counts & Amounts | `count:MaxSpeed` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Effect.ExileOnLost` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:prevent:ActiveZones` |
-| 1 | 0 | 11. Unclassified | `Spell.Creature+YouCtrl` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidTarget.Creature.YouCtrl` |
+| 1 | 0 | 11. Unclassified | `Spell.Creature+YouCtrl` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:GainLife.ParentTarget` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:PutCounter.Tapped` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.DBDraw` |
@@ -3822,9 +3793,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:ChangeZone.SacrificedCards` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:TapOrUntap.Equipped` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:PutCounter.ParentTarget.Creature` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Spell.Instant+YouCtrl` |
 | 1 | 0 | 11. Unclassified | `Card.Self` |
 | 1 | 0 | 11. Unclassified | `Spell.Sorcery+YouCtrl` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Spell.Instant+YouCtrl` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Equip:0:Creature.YouCtrl+Knight:Knight` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:PutCounter.Targeted.Spacecraft` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.CountersAndMill` |
@@ -3838,8 +3809,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:PutCardToLibFromHand<1/0/Card>` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatPlayers:Player.HasCardsInHand_Card_LTX` |
 | 1 | 0 | 11. Unclassified | `granted:trigger-param:Taps.FirstTime` |
-| 1 | 0 | 11. Unclassified | `Card.powerEQChosen` |
 | 1 | 0 | 11. Unclassified | `Card.toughnessEQChosen` |
+| 1 | 0 | 11. Unclassified | `Card.powerEQChosen` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:hasKeywordEnchant:Creature` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantDiscard` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Tap.TriggeredSources` |
@@ -3853,8 +3824,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCard.Card.OwnedBy Opponent.!Active` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.Remembered & ExiledCards` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:CastWithFlash:zone:Command` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.WithNotedCounters` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Effect.NoteCounterDefined` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.WithNotedCounters` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:Compare` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-param:Attacks.ValidSource` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Sacrifice.Player.withMostTypeLand` |
@@ -3872,9 +3843,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:LifeTotalHalfUp` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Prevent all damage that would be dealt by CARDNAME.` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:PutCounterAll.ValidCards` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:CopySpellAbility.Controller` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:CopySpellAbility.RememberCopies` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:RepeatEach.TgtZone` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:CopySpellAbility.RememberCopies` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:CopySpellAbility.Controller` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:CopyPermanent.ParentTarget` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Draw.TriggeredPlayer & You` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Token.TokenOwner` |
@@ -3885,23 +3856,23 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 11. Unclassified | `Artifact.Other+DoubleFaced+YouCtrl` |
 | 1 | 0 | 11. Unclassified | `zone-keyword:Delve` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Taps.ValidActivatingPlayer` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:PutCounter.Targeted.Artifact+Creature` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Targeted.!Creature` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.FaceDownToughness` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:PutCounter.Targeted.Artifact+Creature` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.FaceDownPower` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.FaceDownToughness` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:Attach.TargetMax` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `param:Attach.TargetMin` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `clonetarget:ThisTargetedCard` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:DamageDone.TargetRelativeToSource` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:ChoosePlayer.Player.withMostLife` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.ChosenPlayer & Targeted` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:ChoosePlayer.Player.withMostLife` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:AddTriggersFrom` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:TwoPiles.TriggeredDefendingPlayer` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `count:NumPiledGuessedSA` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Tapped` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:LosesGame.RememberedOwner` |
-| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.ControlPlayer` |
 | 1 | 0 | 11. Unclassified | `granted:api:ControlPlayer` |
+| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.ControlPlayer` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.TargetedOwner & RememberedLKI` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Clone.TriggeredCardLKICopy` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Clone.Sacrificed` |
@@ -3920,23 +3891,22 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.TriggeredCards` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `defined:CopyPermanent.TriggeredCardLKICopy` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:MustBeBlockedBy Creature` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantExile` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `static:CantSacrifice:cause:Triggered.YouCtrl` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantExile` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger:UntapAll` |
 | 1 | 0 | 11. Unclassified | `zone-keyword:Dredge` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:Untaps.Phase` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.RedSource+YouCtrl` |
-| 1 | 1 | 02. Context: Remembered / LKI / Triggered | `valid:OwnedBy Spawner>TriggeredTarget` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `count:YouRollThisTurn` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:Attacks.TargetMax` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:Attacks.TargetMin` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:Scry.ToBottom` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `param:TimeTravel.Amount` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChooseNumber.RememberChosen` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.Guesser` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.GuessCorrect` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.RemoveChoices` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.GuessWrong` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.Guesser` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.RemoveChoices` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChooseNumber.RememberChosen` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.GuessCorrect` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:AttachedTo Player.You` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AdditionalVillainousChoice` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:ValidCards.Card.Other+!token+!copiedSpell` |
@@ -3952,19 +3922,19 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:LoseLife.Player.Opponent+controlsElf_EQ0` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `mana-cost:Forage` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `newController:Player.withMostTypeWizardOnly` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.MaxRevealed` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `prompt:after-diguntil` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.MaxRevealed` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:ExileFromTop<1/Card>` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-valid:Card.SharesCMCWith Imprinted.ExiledWithSource` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `Card.SharesColorWith Imprinted.ExiledWithSource` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-valid:Card.SharesCMCWith Imprinted.ExiledWithSource` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.DifferentPower` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:CopyPermanent.AttachedTo` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Draw.ManaRestriction` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:GenericChoice.TargetType` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:ChangeZoneAll.Condition` |
 | 1 | 0 | 11. Unclassified | `Creature.Unicorn` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.Pegasus` |
 | 1 | 0 | 11. Unclassified | `Creature.Horse` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.Pegasus` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Draw.OrString` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:PumpAll.ShowCurrentCard` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger:BlockersDeclared` |
@@ -3983,11 +3953,9 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Debuff.Banding` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:ChangeZone.AlternativeDecider` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:LoseLife.TriggeredAttackingPlayer` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `expr:TargetOnly.TargetMax` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `expr:TargetOnly.TargetMin` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Explore.Explore1` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:PhaseReversed` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:TurnReversed` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:PhaseReversed` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `targettype:Spell.numTargets EQ1+IsTargeting Self` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `count:Bargain` |
 | 1 | 0 | 11. Unclassified | `granted:replacement:DamageDone.DBReplace` |
@@ -3995,8 +3963,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `trigger-valid:Creature.DamagedBy RememberedLKI` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `param:SetState.Amount` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:SetState.MinAmount` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:RemoveNonManaAbilities` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:Sac<1/CARDNAME>` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:RemoveNonManaAbilities` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Draw.Targeted` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ChooseNumber.Targeted` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Landwalk:Land.nonBasic:Nonbasic land` |
@@ -4004,30 +3972,30 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 11. Unclassified | `trigger-cost:Mana<G\NumTimes>` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.Mandatory` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `valid:Trap` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Vote.RememberVotedObjects` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:PutCounter.Defined` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:Tap.Defined` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Vote.RememberVotedObjects` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `dig:revealed-destination` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:ChangeZoneAll.IsPresent` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Creature.EnchantedPlayerCtrl` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:Sac<3/Creature> PayLife<3> Draw<3/Player.targetedBy>` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChangeZoneAll.RememberTargets` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:isBlockedByRemembered` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:ChangeZoneAll.RememberTargets` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Pump.Targeted.!ChosenCard` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:SetCost` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:LosesGame.Player.lifeEQ13` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Protection:Player.PlayerUID_ChosenPlayerUID:ChosenPlayerName` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.NoMoveFound` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.NoneFoundLibraryPosition` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:DigUntil.ShuffleCondition` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.NoneFoundDestination` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.NoneFoundLibraryPosition` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:DigUntil.NoMoveFound` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-valid:Player.controlsLand.counters\_GE1\_CONTESTED` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `api:TapOrUntapAll` |
-| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZoneAll.Origin.Library` |
 | 1 | 0 | 11. Unclassified | `Sideboard` |
+| 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `zone:ChangeZoneAll.Origin.Library` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `expr:ChangeZone.TargetMax` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:AddTurn.IsPresent` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:AddTurn.PresentCompare` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:AddTurn.IsPresent` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:CopySpell.AddOneMore` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Bloodthirst:2` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Explore.DBScry` |
@@ -4035,8 +4003,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 10. Other Per-API Parameters | `param:Charm.RandomCompareSVar` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Charm.RandomCompare` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Sacrifice.Random` |
-| 1 | 0 | 11. Unclassified | `granted:trigger-param:AbilityResolves.ValidSpellAbility` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `granted:count:TriggeredSpellAbility` |
+| 1 | 0 | 11. Unclassified | `granted:trigger-param:AbilityResolves.ValidSpellAbility` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `mana-cost:AddCounter<0/LOYALTY>` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:ChangeZone.RememberedLKI` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:CopySpellAbility.ValidStack Ability.YouCtrl+otherAbility` |
@@ -4045,11 +4013,11 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 01. Condition & Activation Timing Gates | `condition:after-damageall` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:ChromaInGrave` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:SpellCast.HasXManaCost` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:PumpAll.ConditionPhases` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PutCounterAll.ConditionPhases` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:PumpAll.ConditionPhases` |
 | 1 | 0 | 05. Expressions, Counts & Amounts | `expr:ChangeZone.LibraryPosition` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Pump.ConditionZone` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Pump.TargetedSource` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Pump.ConditionZone` |
 | 1 | 0 | 11. Unclassified | `Card.Sphinx+Other+YouCtrl` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `param:ManifestDread.DefinedPlayer` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `replacement:Draw.DBDig` |
@@ -4059,10 +4027,10 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Debuff.Landwalk:Swamp` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:ReduceCost:validSpell:Spell.MayPlaySource` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `prompt:after-dealdamage` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Phases.with-ValidTgts` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Phases.Self & Targeted-without-target` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:LoseLife.Defined` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Phases.with-ValidTgts` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:AlterAttribute.Defined` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `repeat:LoseLife.Defined` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `trigger-param:ChangesZone.CheckDefinedPlayer` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.DefinedCards:RememberedLKI` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:LifeLost.ValidPlayer` |
@@ -4072,8 +4040,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:Cycled.FirstTime` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:Clone.Choices` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:MayLookAt:maylookat:param.GameStage` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `param:Seek.OrOtherConditionSVarCompare` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `param:Sacrifice.OrOtherConditionSVarCompare` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `param:Seek.OrOtherConditionSVarCompare` |
 | 1 | 1 | 10. Other Per-API Parameters | `param:Destroy.TargetsWithEqualToughness` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Landwalk:Land.Artifact:artifact land` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:TapOrUntap.Targeted` |
@@ -4105,8 +4073,8 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 11. Unclassified | `Creature.blockingSource` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `repeat:Token.TokenAmount.after-iteration` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.OpponentTurn` |
-| 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:AttackerBlocked.IsPresent` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger-param:AttackerBlocked.PresentCompare2` |
+| 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:AttackerBlocked.IsPresent` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `trigger-param:AttackerBlocked.IsPresent2` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `delayed:RememberObjects.Execute.Pump` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:ChangeZone.Valid Creature.blockedBySource` |
@@ -4123,35 +4091,34 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-param:CounterRemoved.ValidPlayer` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:Waterbend<2>` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `trigger-valid:Card.Self+dealtCombatDamageThisTurn Player` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.DefinedCards:DirectRemembered.Land` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Shuffle.Player.IsRemembered` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:RepeatEach.DefinedCards:DirectRemembered.Land` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `repeat:ChangeZone.RememberSearcher` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.Mobilize:1` |
-| 1 | 0 | 11. Unclassified | `granted:delayed:ability-line` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.AddAbility.DelayedTrigger` |
+| 1 | 0 | 11. Unclassified | `granted:delayed:ability-line` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:Pump.Targeted.Vampire` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `trigger-param:LifeGained.ValidPlayer` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.ShuffleCreature` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:MayPlay:valid:ControlledBy Player.Active` |
-| 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `unless:cost:X:count:Teamwork` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:ChooseNumber.NotLowest` |
 | 1 | 1 | 06. Zone-Move, Hidden Search & Play-Exile | `replacement:Moved.Reveal` |
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:Pump.ConditionPresent2` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:PreventDamage.CardChoices` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:PreventDamage.PlayerChoices` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:PreventDamage.Random` |
-| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:GainLife.RememberedController-without-producer` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `token-param:LockInText` |
+| 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:GainLife.RememberedController-without-producer` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:PreventDamage.CardChoices` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:PreventDamage.Random` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `api:MultiplePiles` |
+| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `grants:staticAbilities.CantBlockUnless` |
+| 1 | 0 | 11. Unclassified | `granted:static:CantBlockUnless` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `grants:staticAbilities.CantAttackUnless` |
 | 1 | 0 | 11. Unclassified | `granted:static:CantAttackUnless` |
-| 1 | 0 | 11. Unclassified | `granted:static:CantBlockUnless` |
-| 1 | 0 | 03. Continuous, Layers, Durations & Grants | `grants:staticAbilities.CantBlockUnless` |
 | 1 | 1 | 05. Expressions, Counts & Amounts | `count:Targeted$TotalDamageReceivedThisTurn` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `static:CantPreventDamage:param:Affected` |
 | 1 | 0 | 03. Continuous, Layers, Durations & Grants | `pump-param:KW.HIDDEN Damage that would be dealt to CARDNAME can't be redirected.` |
-| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Counter.StackDescription` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.RepeatSpellAbilities` |
+| 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Counter.StackDescription` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:Counter.UnlessPayer` |
 | 1 | 1 | 07. Triggers, Replacements & Delayed | `trigger-param:Surveil.FirstTime` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:Effect.AffectedZone` |
@@ -4170,10 +4137,10 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 1 | 01. Condition & Activation Timing Gates | `param:Play.PlayerTurn` |
 | 1 | 1 | 04. Subjects, Selectors & Targets | `defined:ChangeCombatants.Valid Creature.attacking` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.Equipped` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.IsCurse` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:DelayedTrigger.Execute.expr` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.XMax` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.IsCurse` |
 | 1 | 0 | 01. Condition & Activation Timing Gates | `repeat:DelayedTrigger.ConditionDefined` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:RepeatEach.XMax` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `param:Tap.RememberTargets` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.WithTotalCardTypes` |
 | 1 | 1 | 02. Context: Remembered / LKI / Triggered | `valid:leastPowerControlledByTriggeredDefendingPlayer` |
@@ -4196,18 +4163,19 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:ChangeZone.ValidHand Card.nonChosenCard` |
 | 1 | 0 | 10. Other Per-API Parameters | `param:AddPhase.BeforeFirstPostCombatMainEnd` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `trigger:AddPhase.ExtraPhaseDelayedTrigger.stack` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:Sacrifice.SacValid-missing` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Sacrifice.Card.Self` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:Sacrifice.SacValid-missing` |
 | 1 | 1 | 08. Costs, Mana, Flow & Other Statics | `static:zone-keyword` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `valid:OwnedBy Player.TriggeredTarget` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `param:Play.ValidTgts` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `count:TriggeredAttacker$Valid Card` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `defined:LoseLife.CardController` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:Effect.RememberObjects.TriggeredDefendingPlayer` |
 | 1 | 1 | 09. Distinct Unimplemented APIs & Mechanics | `keyword:Debuff.Hexproof` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `branch:after-effect` |
 | 1 | 1 | 11. Unclassified | `trigger-cost:ExileFromGrave<2/card>` |
-| 1 | 0 | 10. Other Per-API Parameters | `param:AlterAttribute.IncludeAllComponentCards` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `param:AlterAttribute.RememberTargets` |
+| 1 | 0 | 10. Other Per-API Parameters | `param:AlterAttribute.IncludeAllComponentCards` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:blockedValidThisTurn Creature.Legendary` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:blockedByValidThisTurn Creature.Legendary` |
 | 1 | 0 | 11. Unclassified | `phase:AddPhase.AfterPhase` |
@@ -4225,12 +4193,12 @@ Total shelved faces: **`792`** (Alchemy, Planechase, Archenemy, Un-sets, Ante, B
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Transform.DBChoose` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:DamageDone.ZhalfirinDmg` |
 | 1 | 1 | 03. Continuous, Layers, Durations & Grants | `static-param:Continuous.LethalDamageByPower` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:powerOdd` |
 | 1 | 0 | 04. Subjects, Selectors & Targets | `valid:powerEven` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `valid:powerOdd` |
 | 1 | 0 | 08. Costs, Mana, Flow & Other Statics | `repeat:check:after-pass` |
 | 1 | 0 | 11. Unclassified | `zone-keyword:Offspring` |
-| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Discover.TargetedOwner` |
 | 1 | 0 | 09. Distinct Unimplemented APIs & Mechanics | `discover:player` |
+| 1 | 0 | 04. Subjects, Selectors & Targets | `defined:Discover.TargetedOwner` |
 | 1 | 0 | 06. Zone-Move, Hidden Search & Play-Exile | `param:ChangeZone.Tapped` |
 | 1 | 0 | 07. Triggers, Replacements & Delayed | `replacement:Draw.RevealTop` |
 | 1 | 0 | 02. Context: Remembered / LKI / Triggered | `defined:Draw.TriggeredAttackedTarget & You` |
