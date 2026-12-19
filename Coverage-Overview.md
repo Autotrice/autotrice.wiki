@@ -2,25 +2,25 @@
 
 Human-readable summary of card automation across `Autotrice/autotrice` (`commander-rules`).
 
-> **Latest Baseline (`95cb3d6bb`, PR `#1677`, 2026-12-17):** **`28,667 / 35,471`** faces fully automated (**`80.8%`**), `27,961` with anything automated (`78.8%`). Priority decks (`73` deduplicated: `22` submitted + `51` seed) hit **`65 / 65` commanders full (`100%`)**, with **`5,972 / 6,720` weighted deck-slots full (`88.9%`)**.
+> **Latest Baseline (`1090f7cf1`, PR `#1823`, 2026-12-19):** **`29,448 / 35,471`** faces fully automated (**`83.0%`**), `28,634` with anything automated (`80.7%`). Priority decks (`73` deduplicated: `22` submitted + `51` seed) hit **`65 / 65` commanders full (`100%`)**, with **`5,972 / 6,720` weighted deck-slots full (`88.9%`)**.
 
 ---
 
-## 1. Latest Full Baseline (`95cb3d6bb`, PR `#1677`)
+## 1. Latest Full Baseline (`1090f7cf1`, PR `#1823`)
 
 ### All Magic Cards (`34,482` cards / `35,471` faces)
 
-| Metric | Count | Share | Delta vs `53a5eb8c8` (`#1573`) |
+| Metric | Count | Share | Delta vs `95cb3d6bb` (`#1677`) |
 |---|---:|---:|---:|
-| **Fully automated** | **28,667** | **80.8%** | **+599 (+1.7 pts)** |
-| **Partly automated** | **1,684** | **4.7%** | -128 (-0.4 pts) |
-| **Manual** | **5,120** | **14.4%** | -471 (-1.4 pts) |
-| **Anything automated** | **27,961** | **78.8%** | **+471 (+1.3 pts)** |
-| **Faces with abilities, all automated** | **26,283** | **74.1%** | **+599 (+1.7 pts)** |
-| **Abilities supported** | **30,470 / 37,214** | **81.9%** | **+630 (+1.7 pts)** |
-| **Spell abilities (`SP$`) supported** | **6,196 / 7,774** | **79.7%** | **+169 (+2.2 pts)** |
-| **Vanilla / no-ability faces** | 2,384 | 6.7% | — |
-| **Vetoed by static/replacement** | 1,211 | 3.4% | -65 (-0.2 pts) |
+| **Fully automated** | **29,448** | **83.0%** | +781 (+2.2 pts) |
+| **Partly automated** | **1,573** | **4.4%** | -111 (-0.3 pts) |
+| **Manual** | **4,450** | **12.5%** | -670 (-1.9 pts) |
+| **Anything automated** | **28,634** | **80.7%** | +673 (+1.9 pts) |
+| **Faces with abilities, all automated** | **27,064** | **76.3%** | +781 (+2.2 pts) |
+| **Abilities supported** | **31,189 / 37,214** | **83.8%** | +719 (+1.9 pts) |
+| **Spell abilities (`SP$`) supported** | **6,368 / 7,774** | **81.9%** | +172 (+2.2 pts) |
+| **Vanilla / no-ability faces** | **2,384** | **6.7%** | +0 (+0.0 pts) |
+| **Vetoed by static/replacement** | **943** | **2.7%** | -268 (-0.7 pts) |
 
 *Note:* `14,395 / 14,577` `ValidTgts$` values (`98.8%`) also parse as supported selectors in the informational audit (`182` unsupported).
 
@@ -30,7 +30,7 @@ Human-readable summary of card automation across `Autotrice/autotrice` (`command
 |---|---|---:|---:|---:|---|
 | **Baseline (Dec 11)** | `4a120c029` (`#871`) | `24,645 / 35,471` (`69.5%`) | `60 / 65` (`92.3%`) | `5,325 / 6,720` (`79.2%`) | Early Wave 19 baseline (`24 / 24` submitted commanders full) |
 | **Mid-Wave (Dec 17)** | `53a5eb8c8` (`#1573`) | `28,068 / 35,471` (`79.1%`) | **`65 / 65` (`100%`)** | `5,908 / 6,720` (`87.9%`) | Waves 19–24 + Train Phase 0 start (`+3,423` full faces) |
-| **Current (Dec 17)** | **`95cb3d6bb` (`#1677`)** | **`28,667 / 35,471` (`80.8%`)** | **`65 / 65` (`100%`)** | **`5,972 / 6,720` (`88.9%`)** | Phase 0 + Trains `P`/`Q`/`R`/`S` + Battles (`T1b`) + Morph (`T6`) |
+| **Current (2026-12-19)** | **`1090f7cf1` (`#1823`)** | **`29,448 / 35,471` (`83.0%`)** | **`65 / 65` (`100%`)** | **`5,972 / 6,720` (`88.9%`)** | Coverage regen |
 
 See **[[Roadmap]]** and **[[Remaining-Slices]]** for what remains (`Q2a–d`, `R3b2-rest`, `R4a-rest`, `S2a–c`, `S4c1`, `Train T`, and Webatrice `Train U`).
 
@@ -75,7 +75,7 @@ Cross-cutting engine pillars **01–08** touch **`5,267 / 6,013` (`87.6%`)** of 
 | **10. Other Per-API Parameters** | 1,044 | 434 | 531 | `param:DealDamage.ExcessSVar` (22), `param:Branch.BranchConditionSVar` (20), `param:Effect.Boon` (20), `param:Effect.ExileOnMoved.Stack` (19) |
 | **11. Unclassified** | 313 | 68 | 174 | `Graveyard` (41), `Exile` (37), `Library` (13), `Hand` (13) |
 
-See [[remaining-blockers-full]] for the full pillar tables, cross-API parameter breakdown, and per-tag counts, [[Still-Manual]] for the `372` silent partial-automation items, and [[Remaining-Slices]] / [[Roadmap]] for ready-to-claim collaborator work.
+See [[remaining-blockers-full]] for the full pillar tables, cross-API parameter breakdown, and per-tag counts, [[Still-Manual]] for the `359` silent partial-automation items, and [[Remaining-Slices]] / [[Roadmap]] for ready-to-claim collaborator work.
 
 ---
 

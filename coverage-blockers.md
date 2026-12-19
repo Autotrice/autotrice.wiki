@@ -1,29 +1,29 @@
 # Coverage blockers: top 25 refusal reasons by card face
 
-Generated 2026-12-17 from commander-rules 95cb3d6bb
+Generated 2026-12-19 from commander-rules 1090f7cf1
 
 158  trigger:ChaosEnsues
 124  duration:Perpetual
-85  replacement:remembered
 84  trigger:SetInMotion
-78  static-param:Continuous.EffectZone
-67  makecard:name
+68  makecard:name
 58  api:Bookkeeping
-58  param:ChangeZone.DefinedPlayer
 58  trigger:PlaneswalkedTo
-54  static:mode.Continuous
-54  targets:none
-49  param:ChangeZone.ChangeType
-45  static-param:Continuous.AddTrigger
+48  replacement:remembered
 45  trigger:CrankContraption
 44  trigger:remembered
-44  zone:ChangeZone.Origin.Command
-43  valid:Player
 42  trigger:Specializes
 41  param:MakeCard.DefinedName
-40  param:ChangeZone.Hidden
-40  static-param:Continuous.IsPresent
-40  trigger-param:Phase.IsPresent
+40  valid:Player
 39  api:Draft
-37  trigger-param:SpellCast.Static
+37  static-param:Continuous.AddTrigger
+35  param:ChangeZone.DefinedPlayer
 35  trigger-param:Phase.CheckSVar
+34  api:PutSticker
+33  param:ChangeZone.Hidden
+32  trigger:Mutates
+31  defined:ChosenCard
+30  targets:none
+29  trigger-param:Phase.IsPresent
+27  static-param:Continuous.IsPresent
+26  param:ChangeZone.ChangeType
+26  param:Play.nothing-remembered
