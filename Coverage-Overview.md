@@ -2,25 +2,25 @@
 
 Human-readable summary of card automation across `Autotrice/autotrice` (`commander-rules`).
 
-> **Latest Baseline (`06a2def19`, PR `#1950`, 2026-12-20):** **`30,280 / 35,471`** faces fully automated (**`85.4%`**), `29,250` with anything automated (`82.5%`). Priority decks (`73` deduplicated: `22` submitted + `51` seed) hit **`65 / 65` commanders full (`100%`)**, with **`5,972 / 6,720` weighted deck-slots full (`88.9%`)**.
+> **Latest Baseline (`9995c4a2a`, PR `#1997`, 2026-12-20):** **`30,561 / 35,471`** faces fully automated (**`86.2%`**), `29,437` with anything automated (`83.0%`). Priority decks (`73` deduplicated: `22` submitted + `51` seed) hit **`65 / 65` commanders full (`100%`)**, with **`5,972 / 6,720` weighted deck-slots full (`88.9%`)**.
 
 ---
 
-## 1. Latest Full Baseline (`06a2def19`, PR `#1950`)
+## 1. Latest Full Baseline (`9995c4a2a`, PR `#1997`)
 
 ### All Magic Cards (`34,482` cards / `35,471` faces)
 
-| Metric | Count | Share | Delta vs `c16ca65b3` (`#1847`) |
+| Metric | Count | Share | Delta vs `06a2def19` (`#1950`) |
 |---|---:|---:|---:|
-| **Fully automated** | **30,280** | **85.4%** | +761 (+2.2 pts) |
-| **Partly automated** | **1,357** | **3.8%** | -197 (-0.6 pts) |
-| **Manual** | **3,834** | **10.8%** | -564 (-1.6 pts) |
-| **Anything automated** | **29,250** | **82.5%** | +564 (+1.6 pts) |
-| **Faces with abilities, all automated** | **27,896** | **78.6%** | +761 (+2.1 pts) |
-| **Abilities supported** | **32,077 / 37,214** | **86.2%** | +819 (+2.2 pts) |
-| **Spell abilities (`SP$`) supported** | **6,620 / 7,774** | **85.2%** | +231 (+3.0 pts) |
+| **Fully automated** | **30,561** | **86.2%** | +281 (+0.8 pts) |
+| **Partly automated** | **1,263** | **3.6%** | -94 (-0.2 pts) |
+| **Manual** | **3,647** | **10.3%** | -187 (-0.5 pts) |
+| **Anything automated** | **29,437** | **83.0%** | +187 (+0.5 pts) |
+| **Faces with abilities, all automated** | **28,177** | **79.4%** | +281 (+0.8 pts) |
+| **Abilities supported** | **32,367 / 37,214** | **87.0%** | +290 (+0.8 pts) |
+| **Spell abilities (`SP$`) supported** | **6,676 / 7,774** | **85.9%** | +56 (+0.7 pts) |
 | **Vanilla / no-ability faces** | **2,384** | **6.7%** | +0 (+0.0 pts) |
-| **Vetoed by static/replacement** | **908** | **2.6%** | -28 (+0.0 pts) |
+| **Vetoed by static/replacement** | **874** | **2.5%** | -34 (-0.1 pts) |
 
 *Note:* `14,395 / 14,577` `ValidTgts$` values (`98.8%`) also parse as supported selectors in the informational audit (`182` unsupported).
 
@@ -30,7 +30,7 @@ Human-readable summary of card automation across `Autotrice/autotrice` (`command
 |---|---|---:|---:|---:|---|
 | **Baseline (Dec 11)** | `4a120c029` (`#871`) | `24,645 / 35,471` (`69.5%`) | `60 / 65` (`92.3%`) | `5,325 / 6,720` (`79.2%`) | Early Wave 19 baseline (`24 / 24` submitted commanders full) |
 | **Mid-Wave (Dec 17)** | `53a5eb8c8` (`#1573`) | `28,068 / 35,471` (`79.1%`) | **`65 / 65` (`100%`)** | `5,908 / 6,720` (`87.9%`) | Waves 19–24 + Train Phase 0 start (`+3,423` full faces) |
-| **Current (2026-12-20)** | **`06a2def19` (`#1950`)** | **`30,280 / 35,471` (`85.4%`)** | **`65 / 65` (`100%`)** | **`5,972 / 6,720` (`88.9%`)** | Coverage regen |
+| **Current (2026-12-20)** | **`9995c4a2a` (`#1997`)** | **`30,561 / 35,471` (`86.2%`)** | **`65 / 65` (`100%`)** | **`5,972 / 6,720` (`88.9%`)** | Coverage regen |
 
 See **[[Roadmap]]** and **[[Remaining-Slices]]** for what remains (`Q2a–d`, `R3b2-rest`, `R4a-rest`, `S2a–c`, `S4c1`, `Train T`, and Webatrice `Train U`).
 
