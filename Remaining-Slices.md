@@ -1,5 +1,7 @@
 # Remaining Slices & Collaborator Pickup Guide
 
+> **Status 2026-12-19:** almost every slice on this page has merged into `develop` since it was written. Live status and the next work are tracked in GitHub issues: [roadmap tracker #1897](https://github.com/Autotrice/autotrice/issues/1897) (sub-issues [#1894](https://github.com/Autotrice/autotrice/issues/1894) wiki refresh, [#1895](https://github.com/Autotrice/autotrice/issues/1895) T2 cast-undo leftover, [#1896](https://github.com/Autotrice/autotrice/issues/1896) next trains). Auth epic: [autotrice-web#316](https://github.com/Autotrice/autotrice-web/issues/316). Versioning: [autotrice-web#552](https://github.com/Autotrice/autotrice-web/issues/552), [#550](https://github.com/Autotrice/autotrice-web/issues/550).
+
 > **Updated:** 2026-12-17 against `Autotrice/autotrice` (`commander-rules` `95cb3d6bb`, PR `#1677`, **`80.8%`** full / `28,667 / 35,471` faces) and `Autotrice/autotrice-web` (`main`). See [[Coverage-Overview]] and [[Roadmap]] for high-level stats, [[Still-Manual]] for silent gameplay gaps, [[remaining-blockers-full]] for the raw blocker-tag breakdown, and [[deck-audit]] for priority Commander decks.
 
 The automated `overnight-queue.json` pending backlog has been dequeued so human collaborators can pick up remaining slices directly via normal feature-branch PRs.
