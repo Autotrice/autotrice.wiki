@@ -1,6 +1,7 @@
 ### Start Here
 - [[Home]]
 - [[Roadmap]]
+- [[Mechanism-Slices]]
 - [[Remaining-Slices]]
 - [[Coverage-Overview]]
 - [[Current-Priorities]]

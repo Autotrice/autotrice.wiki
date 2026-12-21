@@ -4,6 +4,7 @@
 
 ## Start Here (Most Relevant)
 - **[[Roadmap]]** — Current post-wave engine & client roadmap (`commander-rules`, `Train P–U`), open PRs, and long-tail cutoff.
+- **[[Mechanism-Slices]]** — What is left for full automation at `89.8%`, cut by shared mechanism: 180 slices in payoff order, which are queued, and the parked long tail.
 - **[[Remaining-Slices]]** — Self-contained collaborator pickup guide with exact scopes, card examples, expected files, dependencies, and tests for every unqueued slice.
 - **[[Coverage-Overview]]** — Measured automation breakdown at `95cb3d6bb` (**`89.8%`** full, **`65 / 65` commanders full**), 73 priority Commander decks, and architectural pillar progress.
 - **[[Current-Priorities]]** — Live P0–P5 priorities across `commander-rules` and Webatrice, ranked per [[Prioritization-Methodology]].
