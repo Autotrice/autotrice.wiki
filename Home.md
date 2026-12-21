@@ -5,7 +5,7 @@
 ## Start Here (Most Relevant)
 - **[[Roadmap]]** — Current post-wave engine & client roadmap (`commander-rules`, `Train P–U`), open PRs, and long-tail cutoff.
 - **[[Remaining-Slices]]** — Self-contained collaborator pickup guide with exact scopes, card examples, expected files, dependencies, and tests for every unqueued slice.
-- **[[Coverage-Overview]]** — Measured automation breakdown at `95cb3d6bb` (**`87.5%`** full, **`65 / 65` commanders full**), 73 priority Commander decks, and architectural pillar progress.
+- **[[Coverage-Overview]]** — Measured automation breakdown at `95cb3d6bb` (**`89.8%`** full, **`65 / 65` commanders full**), 73 priority Commander decks, and architectural pillar progress.
 - **[[Current-Priorities]]** — Live P0–P5 priorities across `commander-rules` and Webatrice, ranked per [[Prioritization-Methodology]].
 - **[[Prioritization-Methodology]]** — How work is ranked (`docs/forge-coverage.md` + `FORGE_COVERAGE_DUMP` co-occurrence bundles + [[deck-audit]] tie-breakers + [[Still-Manual]]).
 - **[[Agent-Rules]]** — Standing engineering, worktree, ownership, state-symmetry, and token-budget rules.

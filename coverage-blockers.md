@@ -1,6 +1,6 @@
 # Coverage blockers: top 25 refusal reasons by card face
 
-Generated 2026-12-20 from commander-rules 5c822b3a6
+Generated 2026-12-21 from commander-rules 5566f1b22
 
 158  trigger:ChaosEnsues
 125  duration:Perpetual
@@ -12,18 +12,18 @@ Generated 2026-12-20 from commander-rules 5c822b3a6
 42  trigger:Specializes
 41  param:MakeCard.DefinedName
 40  api:Draft
-36  valid:Player
+39  valid:Player
 34  api:PutSticker
-33  param:ChangeZone.DefinedPlayer
-32  defined:ChosenCard
-32  trigger:Mutates
-30  targets:none
+28  param:ChangeZone.DefinedPlayer
 28  zone:ChangeZone.Origin.Exile
-26  param:ChangeZone.ChangeType
-24  static-param:Continuous.AddTrigger
+23  static-param:Continuous.AddTrigger
 23  zone:ChangeZone.Origin.Graveyard
 21  api:OpenAttraction
 21  condition:Remembered
 21  zone:ChangeZoneAll.Origin.Graveyard
 20  api:Intensify
-20  grants:staticAbilities.ReduceCost
+20  param:AnimateAll.Zone
+20  param:ChangeZone.GainControl
+20  repeat:until.spliced-pass
+19  api:AssembleContraption
+19  param:MakeCard.Spellbook
