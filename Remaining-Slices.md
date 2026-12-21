@@ -1,6 +1,6 @@
 # Remaining Slices & Collaborator Pickup Guide
 
-> **Status 2026-12-21:** the remaining engine work is now planned by shared mechanism on [[Mechanism-Slices]] (180 slices over 2,629 rules; 101 queued). Use that page for what to build next.
+> **Status 2026-12-21:** the remaining engine work is now planned by shared mechanism on [[Mechanism-Slices]] (180 slices over 2,629 rules, all queued). Use that page for what to build next.
 
 > **Status 2026-12-19:** almost every slice on this page has merged into `develop` since it was written. Live status and the next work are tracked in GitHub issues: [roadmap tracker #1897](https://github.com/Autotrice/autotrice/issues/1897) (sub-issues [#1894](https://github.com/Autotrice/autotrice/issues/1894) wiki refresh, [#1895](https://github.com/Autotrice/autotrice/issues/1895) T2 cast-undo leftover, [#1896](https://github.com/Autotrice/autotrice/issues/1896) next trains). Auth epic: [autotrice-web#316](https://github.com/Autotrice/autotrice-web/issues/316). Versioning: [autotrice-web#552](https://github.com/Autotrice/autotrice-web/issues/552), [#550](https://github.com/Autotrice/autotrice-web/issues/550).
 
