@@ -5,7 +5,7 @@
 ## Start Here (Most Relevant)
 - **[[Roadmap]]** — Current post-wave engine & client roadmap (`commander-rules`, `Train P–U`), open PRs, and long-tail cutoff.
 - **[[Remaining-Slices]]** — Self-contained collaborator pickup guide with exact scopes, card examples, expected files, dependencies, and tests for every unqueued slice.
-- **[[Coverage-Overview]]** — Measured automation breakdown at `95cb3d6bb` (**`87.0%`** full, **`65 / 65` commanders full**), 73 priority Commander decks, and architectural pillar progress.
+- **[[Coverage-Overview]]** — Measured automation breakdown at `95cb3d6bb` (**`87.5%`** full, **`65 / 65` commanders full**), 73 priority Commander decks, and architectural pillar progress.
 - **[[Current-Priorities]]** — Live P0–P5 priorities across `commander-rules` and Webatrice, ranked per [[Prioritization-Methodology]].
 - **[[Prioritization-Methodology]]** — How work is ranked (`docs/forge-coverage.md` + `FORGE_COVERAGE_DUMP` co-occurrence bundles + [[deck-audit]] tie-breakers + [[Still-Manual]]).
 - **[[Agent-Rules]]** — Standing engineering, worktree, ownership, state-symmetry, and token-budget rules.
@@ -18,7 +18,7 @@
 | File / Area | Approx Size | Why / How to Access Instead |
 |---|---|---|
 | [[remaining-blockers-full]] | ~395 KB | Full `FORGE_COVERAGE_DUMP` bundle table (`95cb3d6bb`). Never read whole — use targeted `grep` or line-range reads on sections 1–3. |
-| [[Still-Manual]] | ~85 KB | Append-only silent-gap ledger (`376` open rows). Never read whole — use `manual-gap.sh` or `grep` by area. |
+| [[Still-Manual]] | ~85 KB | Append-only silent-gap ledger (`516` open rows). Never read whole — use `manual-gap.sh` or `grep` by area. |
 | `archive/Plan-Log-Archive-*.md` (3 files) | ~190 KB total | Historical log archives (`2026-12-04` to `2026-12-07`). Do not load unless auditing old PR merges. |
 | [[Plan]] | `< 20 KB` | Decisions, issues, and log — prefer `bash C:/Users/Dan/projects/cockatrice-plans/plan.sh toc\|issues\|log\|claims`. |
 | [[Archive]] (`archive/*`) | — | Archived waves (`Wave 3`–`Wave 24`), Fable plans, and Dec 5–6 shape snapshots — superseded by [[Roadmap]], [[Remaining-Slices]], [[Coverage-Overview]], and [[Current-Priorities]]. |
