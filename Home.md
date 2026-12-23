@@ -4,9 +4,9 @@
 
 ## Start Here (Most Relevant)
 - **[[Roadmap]]** — Current post-wave engine & client roadmap (`commander-rules`, `Train P–U`), open PRs, and long-tail cutoff.
-- **[[Mechanism-Slices]]** — What is left for full automation at `89.8%`, cut by shared mechanism: 180 slices in payoff order, which are queued, and the parked long tail.
+- **[[Mechanism-Slices]]** — What is left for full automation at `91.6%`, cut by shared mechanism: 192 open slices of 397, and the parked long tail.
 - **[[Remaining-Slices]]** — Self-contained collaborator pickup guide with exact scopes, card examples, expected files, dependencies, and tests for every unqueued slice.
-- **[[Coverage-Overview]]** — Measured automation breakdown at `95cb3d6bb` (**`89.8%`** full, **`65 / 65` commanders full**), 73 priority Commander decks, and architectural pillar progress.
+- **[[Coverage-Overview]]** — Measured automation breakdown at `c07404464` (**`91.6%`** full, **`65 / 65` commanders full**), 73 priority Commander decks, and architectural pillar progress.
 - **[[Current-Priorities]]** — Live P0–P5 priorities across `commander-rules` and Webatrice, ranked per [[Prioritization-Methodology]].
 - **[[Prioritization-Methodology]]** — How work is ranked (`docs/forge-coverage.md` + `FORGE_COVERAGE_DUMP` co-occurrence bundles + [[deck-audit]] tie-breakers + [[Still-Manual]]).
 - **[[Agent-Rules]]** — Standing engineering, worktree, ownership, state-symmetry, and token-budget rules.
@@ -28,9 +28,9 @@
 ---
 
 ## Active Operations & Reference
-- **[[coverage-blockers]]** — Top 25 refusal reasons by card face (`95cb3d6bb`).
+- **[[coverage-blockers]]** — Top 25 refusal reasons by card face (`c07404464`).
 - **[[proto-numbers]]** — Reserved protobuf field/command/event numbers across parallel branches.
-- **[[deck-audit]]** — Priority Commander deck coverage audit (`73` deduplicated decks: `22` submitted + `51` seed, updated at `95cb3d6bb`).
+- **[[deck-audit]]** — Priority Commander deck coverage audit (`73` deduplicated decks: `22` submitted + `51` seed, updated at `c07404464`).
 - **[[Still-Manual]]** — Silent partial-automation gaps tracked via `manual-gap.sh`.
 - **[[Archive]]** — Superseded Wave 3–24 plans, Fable milestones, Dec 5–6 audits, and log archives moved under `archive/`.
 
